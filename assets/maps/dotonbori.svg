@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600">
+<rect width="1280" height="600" fill="#f7fafb"/><defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#285d74" stroke-width="1.5"/></marker></defs>
+<g font-family="Microsoft JhengHei, sans-serif" font-size="32" fill="#202830">
+<text x="35" y="46" font-weight="bold">道頓堀周邊　含 HANDS 採買的步行順序</text><text x="35" y="90">示意非比例｜08:00 出門、午餐店家選去</text>
+<g fill="#e9f2f6" stroke="#80a5b6" stroke-width="2"><rect x="30" y="125" width="370" height="145" rx="10"/><rect x="455" y="125" width="370" height="145" rx="10"/><rect x="880" y="125" width="370" height="145" rx="10"/><rect x="880" y="365" width="370" height="145" rx="10"/><rect x="455" y="365" width="370" height="145" rx="10"/></g>
+<text x="48" y="168" font-weight="bold">① Glico Sign／戎橋</text><text x="48" y="212">08:25–09:30 早拍</text><text x="48" y="251">戶外河邊注意防風</text>
+<text x="473" y="168" font-weight="bold">② 大丸心齋橋 9F</text><text x="473" y="212">Pokémon Osaka DX</text><text x="473" y="251">10:00–10:30</text>
+<text x="898" y="168" font-weight="bold">③ PARCO 6F</text><text x="898" y="212">哥吉拉商店 Osaka</text><text x="898" y="251">10:40–11:05</text>
+<text x="898" y="408" font-weight="bold">④ 同棟 HANDS 10F</text><text x="898" y="451">11:05–11:40 買鞋墊</text><text x="898" y="490">含上樓、試放與結帳</text>
+<text x="473" y="408" font-weight="bold">⑤ 午餐餐廳(選去)</text><text x="473" y="451">約12:00–13:10 用餐</text><text x="473" y="490">13:10 前離開商圈</text>
+<g fill="none" stroke="#285d74" stroke-width="4" marker-end="url(#a)"><path d="M405 194 L450 194"/><path d="M830 194 L875 194"/><path d="M1060 277 L1060 355"/><path d="M874 438 L835 438"/></g>
+<text x="35" y="316">①→② 約12–15分　②→③ 約5–10分　③→④ 約5–10分</text>
+<text x="35" y="551">④→⑤ 先下樓5–10分，再步行3–25分；依選店距離提早離開</text>
+</g></svg>

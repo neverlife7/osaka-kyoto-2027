@@ -1,0 +1,35 @@
+[
+  {
+    "id": "castle",
+    "src": "assets/images/osaka-castle.jpg",
+    "alt": "大阪城天守閣與石垣的日間實景",
+    "author": "Otto Domes",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Japan.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "使用 Wikimedia 提供的 1280 像素縮圖；網站版面可能以 CSS 裁切顯示，未變更照片內容。",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "inari",
+    "src": "assets/images/fushimi-inari.jpg",
+    "alt": "京都伏見稻荷大社千本鳥居的真實景色",
+    "author": "Otto Domes",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-Taisha_Schrein.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "使用 Wikimedia 提供的 1280 像素縮圖；網站版面可能以 CSS 裁切顯示，未變更照片內容。",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "city",
+    "src": "assets/images/dotonbori-night.jpg",
+    "alt": "大阪道頓堀周邊霓虹招牌與街道人潮的夜間實景",
+    "author": "Tokumeigakarinoaoshima",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dotombori_at_night.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "使用 Wikimedia 提供的 1280 像素縮圖；網站版面可能以 CSS 裁切顯示，未變更照片內容。",
+    "verifiedAt": "2026-12-10"
+  }
+]

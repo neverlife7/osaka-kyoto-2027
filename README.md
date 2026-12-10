@@ -1,5 +1,47 @@
 # 大阪・京都 2027 自由行手冊
 
-根據V32製作的手機優先旅遊網站。資料核對至2026/12/7。每日行程、交通、退稅、穿搭與行李速查。
+手機優先的四天三夜旅遊網站，根據 V32 手冊轉製，資料核對至 **2026/12/7**。網站整理於 2026/12/10；2027 指定日班表、票價與入場規則仍須行前確認。
 
-網站程式碼與授權照片將於下一筆提交加入。
+## 網站內容
+
+- 出發前、第一至第四天、備用行程、行程與穿搭速查。
+- 62 節旅遊內容、交通表格、全文搜尋、章節目錄與官方來源連結。
+- HARUKA、ICOCA、購物取券、退稅與第一次出國操作。
+- Google 地圖導航總表、日期篩選及店名搜尋；每日章節的主要地點可直接點選，選擇步行或搭車路線。
+- 每日穿搭與每人衣物件數；僅存在裝置上的行前清單。
+- 首次載入後的離線文字備援。首次開站、照片及外部官方網站仍可能需要網路；瀏覽器快取不是永久離線保證。
+
+## GitHub Pages
+
+GitHub 儲存庫根目錄是可直接發布的靜態成品，不需要安裝 npm 套件，也不需要 GitHub Actions。
+
+在 **Settings → Pages** 設定 **Deploy from a branch → main → /(root)**，儲存後等待 GitHub 發布。
+
+網址：<https://neverlife7.github.io/osaka-kyoto-2027/>。
+
+[GitHub 官方發布設定說明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+## 修改內容
+
+- 旅遊資料：`assets/data/handbook.json`。
+- 網頁版面：`index.html`、`styles.css`、`layout.css`。
+- 網頁互動：`app.js`；離線快取：`sw.js`。
+- 照片署名：`assets/data/photo-credits.json`。
+- 導航地點：`assets/data/places.json`；分店／入口需寫清楚，勿加入住家等私人位置。
+- `complete.html` 為不使用 JavaScript 的完整文字備案。
+
+更新重要內容時，也請調整 `sw.js` 的快取版本，讓裝置取得新內容。推送 main 後會再次發布。
+
+本機完整原始碼另含 `scripts/check.mjs`、`scripts/build.mjs`、`scripts/serve.mjs`：用 Node.js 20+ 執行 `npm test`、`npm run build`、`npm start` 可預覽。請只上傳 `dist/` 裡的公開成品，不上傳私人來源檔。
+
+## 公開版隱私與授權
+
+**GitHub Pages 是公開網站。** 已移除團員姓名、住家資訊、訂單、房間訂位及個別付款明細；原始 Word、PDF、付款截圖與私人確認單不可提交。`noindex` 與 `robots.txt` 只減少搜尋收錄，不是密碼保護。
+
+網友貼文、Google 街景與其他未確認公開重製授權的截圖，沒有重新上傳，保留參考連結。風景照片依 Wikimedia Commons 的 **CC BY-SA 4.0** 授權使用，作者、來源、變更與授權連結見網站授權頁及 `photo-credits.json`。照片是歷史實景，不代表 2027 冬季當日天氣。
+
+其餘程式碼與內容未另行授予開源授權，照片授權不代表整個專案都採 CC 授權。無訪客追蹤、登入或伺服器資料庫。
+
+## 地圖導航
+
+Google 地圖以公開的地點名稱與地址（御旅社使用指定入口座標）查路線，不在網站取得定位。起點留空，由 Google 地圖依裝置定位或旅客輸入決定。有安裝 App 時通常開啟 App，否則使用網頁；可能先顯示預覽，需再按開始。導航不代表可入館／入店，也不取代取券、樓層與班次資訊。使用方式見 [Google 官方說明](https://developers.google.com/maps/documentation/urls/get-started)。

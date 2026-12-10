@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="810" viewBox="0 0 1280 810">
+<rect width="1280" height="810" fill="#fff"/>
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8" fill="none" stroke="#285d74" stroke-width="1.5"/></marker></defs>
+<g font-family="Microsoft JhengHei, sans-serif" font-size="32" fill="#202830">
+<text x="36" y="45" font-weight="bold">梅田周邊　南北分棟步行示意</text>
+<text x="1020" y="45">北 ↑</text>
+<rect x="760" y="85" width="480" height="95" rx="10" fill="#f5efe2" stroke="#c2a665" stroke-width="2"/>
+<text x="780" y="125" font-weight="bold">① 御旅社(恢復後選去)</text><text x="780" y="163">缺貨暫停；恢復日期未定</text>
+<rect x="35" y="240" width="460" height="170" rx="10" fill="#eef3f7" stroke="#8aa9bb" stroke-width="2"/>
+<text x="55" y="282" font-weight="bold">北側 LUCUA／LUCUA1100</text><text x="55" y="328">3COINS+plus　LUCUA 8F</text><text x="55" y="375">○ 另行分流，不是 SOUTH</text>
+<rect x="760" y="240" width="480" height="170" rx="10" fill="#eef3f7" stroke="#8aa9bb" stroke-width="2"/>
+<text x="780" y="280" font-weight="bold">③ LINKS／Yodobashi／飯店</text><text x="780" y="324">UNIQLO 1–2F／Harves 超市</text><text x="780" y="369">B1F｜18:40 超市入口回報</text>
+<rect x="35" y="452" width="1205" height="83" rx="10" fill="#e1e7ea"/>
+<text x="55" y="506" font-weight="bold">JR 大阪站　北側 ↔ 南側</text>
+<rect x="220" y="610" width="805" height="175" rx="10" fill="#e7f1ed" stroke="#6d9c84" stroke-width="2"/>
+<text x="244" y="652" font-weight="bold">② LUCUA SOUTH　South Gate Building</text><text x="244" y="699">11F Sanrio Hello Stage</text><text x="244" y="746">13F Nintendo OSAKA ＋ Pokémon Center Osaka</text>
+<path d="M745 145 L645 145 L645 600" stroke-dasharray="12 8" fill="none" stroke="#285d74" stroke-width="4" marker-end="url(#a)"/>
+<rect x="520" y="188" width="214" height="44" fill="#fff"/><text x="530" y="220">步行 12–15 分</text>
+<path d="M1045 685 L1185 685 L1185 425" fill="none" stroke="#285d74" stroke-width="4" marker-end="url(#a)"/>
+<rect x="968" y="551" width="300" height="44" fill="#fff"/><text x="985" y="584">步行 10–15 分</text>
+<text x="36" y="130" font-size="30">御守未恢復：梅田直接去 SOUTH</text><text x="36" y="185" font-size="30">未叫號不先上14F；此圖非比例</text>
+</g></svg>

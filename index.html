@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153f53">
+  <meta name="description" content="2027 大阪・京都四天三夜旅遊手冊。每天八點出發，手機查行程、交通、取券、退稅、穿搭與打包清單。">
+  <meta name="robots" content="noindex,nofollow">
+  <title>大阪・京都 2027 — 五人自由行手冊</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="#/home" aria-label="大阪京都旅遊手冊首頁">
+      <img class="brand-mark" src="assets/icon.svg" alt="" width="42" height="42">
+      <span class="brand-title"><span>大阪・京都 <strong>2027</strong></span><small>五人同行，照自己的步調旅行</small></span>
+    </a>
+    <nav class="utility-nav" aria-label="網站工具">
+      <button class="icon-button" type="button" data-action="search" aria-label="搜尋手冊"><span data-icon="search"></span><span>搜尋</span></button>
+      <button class="icon-button" type="button" data-action="print" aria-label="列印目前章節"><span data-icon="print"></span><span>列印</span></button>
+    </nav>
+  </header>
+  <nav class="day-tabs" aria-label="行程章節">
+    <a href="#/home" data-page="home">總覽</a>
+    <a href="#/before" data-page="before">出發前</a>
+    <a href="#/day1" data-page="day1">第一天 <small>2/4</small></a>
+    <a href="#/day2" data-page="day2">第二天 <small>2/5</small></a>
+    <a href="#/day3" data-page="day3">第三天 <small>2/6</small></a>
+    <a href="#/day4" data-page="day4">第四天 <small>2/7</small></a>
+    <a href="#/quick" data-page="quick">行程・穿搭速查</a>
+    <a href="#/extra" data-page="extra">備用行程</a>
+    <a href="#/maps" data-page="maps">地圖導航</a>
+  </nav>
+  <main id="main-content" tabindex="-1"><div id="app" aria-live="polite"><div class="empty-state"><p>旅遊手冊載入中…</p><p>第一次開啟需要網路；載入後可離線查看文字行程。</p></div></div></main>
+  <noscript><p class="notice">此網站使用 JavaScript 切換章節；請啟用 JavaScript，或<a href="complete.html">查看靜態完整手冊</a>。</p></noscript>
+  <footer class="site-footer">
+    <div><strong>大阪・京都 2027</strong><p>有人累了就休息，想逛不同地方就分流。平安回飯店，比完成清單重要。</p></div>
+    <p class="source-status">來源：V32 手冊，資料核對至 2026/12/7。網站整理於 2026/12/10。<br>2027 指定日班表、票價與入場規則，仍以官方及現場公告為準。</p>
+    <p><a href="#/credits">照片授權與公開版說明</a> <span aria-hidden="true">・</span> <a href="https://github.com/neverlife7/osaka-kyoto-2027" target="_blank" rel="noopener noreferrer">GitHub 儲存庫</a> <span id="connection-status"></span></p>
+  </footer>
+  <button type="button" class="back-to-top icon-button" data-action="top" aria-label="回到頁首" hidden>回頂端</button>
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-heading"><h2 id="search-title">搜尋整本手冊</h2><button type="button" class="icon-button" data-action="close-search" aria-label="關閉搜尋">關閉</button></div>
+    <label for="handbook-search">想找交通、退稅、餐廳，還是衣物？</label>
+    <input id="handbook-search" class="search-input" type="search" placeholder="例如：HARUKA、ICOCA、取券、行李" autocomplete="off">
+    <div class="search-results" aria-live="polite"></div>
+  </dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>
