@@ -14,7 +14,7 @@ const groupMeta = {
   quick:{label:'行程・穿搭速查',eyebrow:'YOUR POCKET GUIDE',title:'四天行程，衣物也一起看。',description:'每天去哪、怎麼穿，放在同一張速查表。下方件數只計另外放進行李，不重複算身上穿的。',tags:['每日行程','室內暖氣可脫層','每人行李件數']},
   extra:{label:'備用行程',eyebrow:'PLAN B, NO PRESSURE',title:'留一點，可以改變的空間。',description:'臨空城是 D4 的整套替代方案；大阪城夜景是 D3 的自願支線，不與原行程硬疊加。',tags:['整套替換，不重複加總','夜景自願參加','天候差就取消']}
 };
-let handbook = null, photos = [], places = [], currentPage = 'home', searchItems = [], mapsFilter = 'all';
+let handbook = null, photos = [], places = [], routeMaps = [], currentPage = 'home', searchItems = [], mapsFilter = 'all';
 const app = $('#app');
 const route = () => {const [page='home', section=''] = location.hash.replace(/^#\/?/,'').split('/');return {page,section};};
 const sectionLink = s => `#/${s.group}/${s.id}`;
@@ -75,10 +75,22 @@ function mapsCards(){
   $('#maps-count').textContent=`${selected.length} 個地點`;
   $('#maps-grid').innerHTML=selected.length?selected.map(p=>`<section class="place-card" id="place-${escapeText(p.id)}"><p class="place-day">${p.groups.map(g=>groupMeta[g]?.label||g).join('・')}</p><h2>${escapeText(p.name)}</h2><p class="place-address">${escapeText(p.address)}</p>${p.note?`<p class="place-note">${escapeText(p.note)}</p>`:''}${placeButtons(p)}</section>`).join(''):'<p class="empty-state">沒有符合的地點，請換關鍵字或日期。</p>';
 }
+function routeFigure(map){
+  const stops=(map.stops||[]).map(id=>places.find(p=>p.id===id)).filter(Boolean);
+  return `<figure class="route-diagram" data-route-map="${escapeText(map.id)}">
+    <h3>${escapeText(map.title)}</h3>
+    <p class="secondary-note">手機可左右滑動，或點「放大查看圖」看完整標記。</p>
+    <div class="route-map-scroll" tabindex="0" role="region" aria-label="${escapeText(map.title)}，可左右滑動"><img src="${escapeText(map.src)}" alt="${escapeText(map.alt)}" width="${map.width}" height="${map.height}" loading="lazy"></div>
+    <figcaption><p>${escapeText(map.note)} 示意非比例；入口、營運、樓層與現場指標優先。</p>
+      <div class="route-map-tools"><a href="${escapeText(map.src)}" target="_blank" rel="noopener noreferrer">放大查看圖</a>${map.sourceUrl?`<a href="${escapeText(map.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(map.sourceLabel)}</a>`:''}</div>
+      ${stops.length?`<div class="route-stop-links" aria-label="圖中地點導航">${stops.map(p=>`<a href="${escapeText(mapsURL(p))}" target="_blank" rel="noopener noreferrer" title="${modeLabel(p.mode)}">${escapeText(p.name)}・${modeLabel(p.mode)}</a>`).join('')}</div>`:''}
+    </figcaption></figure>`;
+}
 function mapsPage(sectionId){
   mapsFilter='all';
   app.innerHTML=`<section class="chapter-heading"><p class="eyebrow">GOOGLE MAPS, ONE TAP AWAY</p><h1>選個地點，從這裡出發。</h1><p>點「步行導航」或「搭車導航」，開啟 Google 地圖，以目前位置規劃路線；也可自行更改交通方式。</p></section><aside class="notice maps-notice"><strong>先核對分店，再按開始。</strong><p>有安裝 Google 地圖時通常會開啟 App，否則以網頁開啟。定位未開啟時請自行輸入起點；有時會先顯示路線預覽，需再按「開始」。本網站不取得你的定位。</p><p>大樓樓層、取券集合點與機場流程，仍看每日詳細行程。導航只到建物或入口，不保證直達店內；搭車班次與道路管制以當日為準。<a href="https://developers.google.com/maps/documentation/urls/get-started#directions-action" target="_blank" rel="noopener noreferrer">Google 官方開啟方式 ↗</a></p></aside><section class="maps-browser" aria-label="搜尋地點"><label for="place-search">找飯店、景點、車站或店名</label><input id="place-search" class="search-input" type="search" placeholder="例如：HANDS、御旅社、寶可夢" autocomplete="off"><div class="map-filters" role="group" aria-label="按行程篩選">${[['all','全部'],['day1','第一天'],['day2','第二天'],['day3','第三天'],['day4','第四天'],['extra','備用行程']].map(([g,label])=>`<button type="button" data-map-filter="${g}" aria-pressed="${g==='all'}">${label}</button>`).join('')}</div><p id="maps-count" class="secondary-note" aria-live="polite"></p><div id="maps-grid" class="maps-grid"></div></section>`;
   mapsCards();
+  if(routeMaps.length){const strip=document.createElement('aside');strip.className='route-map-index';strip.innerHTML=`<h2>手冊路線圖</h2><p>依各日行程閱讀，保留手冊的入口與位置標記。</p><div class="place-chips">${routeMaps.map(m=>`<a href="#/${m.group}/${m.sectionId}">${escapeText(groupMeta[m.group].label)}・${escapeText(m.title)}</a>`).join('')}</div>`;$('.maps-browser').before(strip);}
   if(sectionId)requestAnimationFrame(()=>document.getElementById(sectionId)?.scrollIntoView({block:'start'}));
 }
 function addPlaceLinks(root){
@@ -114,7 +126,7 @@ function blockHTML(b){
 function chapter(page, sectionId) {
   const meta=groupMeta[page];const sections=handbook.sections.filter(s=>s.group===page);
   const toc=sections.map(s=>`<a href="${sectionLink(s)}">${escapeText(s.title)}</a>`).join('');
-  const rendered=sections.map(s=>{const mapName=s.title.includes('【道頓堀周邊】')?'dotonbori':s.title.includes('【梅田周邊】')?'umeda':null;const map=mapName?`<figure class="route-diagram"><div class="route-map-scroll" tabindex="0" role="region" aria-label="步行順序示意圖，可左右滑動"><img src="assets/maps/${mapName}.svg" alt="${escapeText(s.title)}步行順序示意，非比例" width="1280" height="${mapName==='umeda'?'810':'600'}" loading="lazy"></div><figcaption>示意圖可左右滑動；非比例，步行時間與營業狀況仍以各表及當日導航為準。</figcaption></figure>`:'';return `<section id="${s.id}" class="manual-section"><h2>${escapeText(s.title)}</h2>${map}${s.blocks.map(blockHTML).join('')}</section>`;}).join('');
+  const rendered=sections.map(s=>{const maps=routeMaps.filter(m=>m.group===page&&s.title.includes(m.sectionTitle));const intro=maps.filter(m=>!m.afterText).map(routeFigure).join('');const content=s.blocks.map(b=>blockHTML(b)+maps.filter(m=>m.afterText&&(b.text||'').includes(m.afterText)).map(routeFigure).join('')).join('');return `<section id="${s.id}" class="manual-section"><h2>${escapeText(s.title)}</h2>${intro}${content}</section>`;}).join('');
   const dayPlaces=places.filter(p=>p.groups.includes(page));
   const navigation=dayPlaces.length?`<details class="day-map-links"><summary>${icon('map')}本日地點導航（${dayPlaces.length} 處）</summary><p>點店名以預設方式開啟 Google 地圖；需要切換步行／搭車，可到<a href="#/maps">地圖導航總表</a>。</p><div class="place-chips">${dayPlaces.map(p=>`<a href="${escapeText(mapsURL(p))}" target="_blank" rel="noopener noreferrer" title="${modeLabel(p.mode)}">${escapeText(p.name)} ↗</a>`).join('')}</div></details>`:'';
   app.innerHTML=`<div class="chapter-heading"><p class="eyebrow">${meta.eyebrow}</p><h1>${meta.title}</h1><p>${meta.description}</p><div class="tag-row">${meta.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>${meta.photo?photoFigure(meta.photo):''}</div>${navigation}<details class="mobile-toc"><summary>本${page==='before'?'章':'日'}目錄</summary><nav aria-label="章節目錄">${toc}</nav></details><div class="content-layout${page==='quick'?' quick-page':''}"><aside class="chapter-nav"><h2>本章內容</h2><nav aria-label="章節目錄">${toc}</nav></aside><article class="chapter-content">${rendered || '<p class="empty-state">章節整理中。</p>'}</article></div>`;
@@ -162,6 +174,7 @@ async function init(){
     const response=await fetch('assets/data/handbook.json');if(!response.ok)throw new Error('手冊檔案讀取失敗');handbook=await response.json();
     try{const p=await fetch('assets/data/photo-credits.json');if(p.ok){const data=await p.json();photos=Array.isArray(data)?data:(data.photos||[]);}}catch{}
     try{const p=await fetch('assets/data/places.json');if(p.ok)places=await p.json();}catch{}
+    try{const p=await fetch('assets/data/route-maps.json');if(p.ok)routeMaps=await p.json();}catch{}
     searchItems=handbook.sections.map(s=>({...s,text:s.blocks.map(b=>b.text||stripHTML(b.html||'')).join(' ')}));
     render();
     if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title desc">
+  <title id="title">關西機場第一航廈到 JR 關西機場站的四步示意</title>
+  <desc id="desc">入境後從第一航廈一樓上二樓，依 Railways 鐵道標示走出連通門，過空橋到關西空港站，選擇藍色 JR 入口搭乘 HARUKA 往大阪站，而不是橘色南海電鐵。這是原創流程示意，並非比例地圖。</desc>
+  <rect width="1280" height="850" fill="#f5fafb"/>
+  <g font-family="Microsoft JhengHei, Noto Sans TC, sans-serif" fill="#153f53">
+    <text x="36" y="58" font-size="40" font-weight="700">關西機場(KIX) 第一航廈到 JR｜四步走法</text>
+    <text x="36" y="108" font-size="32" fill="#355d6b">1F 入境大廳　→　2F　→　空橋　→　JR／HARUKA</text>
+    <g fill="#ffffff" stroke="#bad0d8" stroke-width="2">
+      <rect x="36" y="144" width="1208" height="146" rx="16"/>
+      <rect x="36" y="306" width="1208" height="146" rx="16"/>
+      <rect x="36" y="468" width="1208" height="146" rx="16"/>
+      <rect x="36" y="630" width="1208" height="146" rx="16"/>
+    </g>
+    <g fill="#153f53"><circle cx="90" cy="194" r="28"/><circle cx="90" cy="356" r="28"/><circle cx="90" cy="518" r="28"/><circle cx="90" cy="680" r="28"/></g>
+    <g font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle"><text x="90" y="206">1</text><text x="90" y="368">2</text><text x="90" y="530">3</text><text x="90" y="692">4</text></g>
+    <g font-size="32">
+      <text x="145" y="190" font-weight="700">抵達 1F 入境大廳，先上 2F</text>
+      <text x="145" y="234">找「國內線出發／鐵道」方向，搭扶梯或電梯。</text>
+      <text x="145" y="275" fill="#355d6b">不是前往 4F 國際線報到大廳。</text>
+      <text x="145" y="352" font-weight="700">跟著 Railways／鉄道 標示</text>
+      <text x="145" y="396">從 2F 對外連通門走出去，前往機場車站。</text>
+      <text x="145" y="437" fill="#355d6b">走錯樓層時，先找鐵道圖示，不要跟著人群猜方向。</text>
+      <text x="145" y="514" font-weight="700">走過空橋，到關西空港駅</text>
+      <text x="145" y="558">朝「Kansai-airport Station」指標前進。</text>
+      <text x="145" y="599" fill="#355d6b">車站有 JR 和南海兩家公司，接著要選對入口。</text>
+      <text x="145" y="676" font-weight="700" fill="#086fa4">選藍色 JR，搭 HARUKA 往大阪</text>
+      <text x="145" y="720">本團目的地是 JR 大阪站，不是新大阪站。</text>
+      <text x="145" y="761" fill="#a64d18">不要進橘色南海電鐵；它不是 HARUKA 的驗票口。</text>
+    </g>
+    <text x="36" y="823" font-size="32" fill="#355d6b">流程示意、非比例；指標、電梯與動線以現場為準。</text>
+  </g>
+</svg>

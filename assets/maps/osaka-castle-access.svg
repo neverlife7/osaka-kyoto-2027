@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title desc">
+  <title id="title">大阪城公園入口方位與少走路備案示意</title>
+  <desc id="desc">天守閣在公園內，極樂橋在其北側。JR大阪城公園站在東北側，森之宮站和噴水池入口在東南側，大手門計程車指定上下車點在西南側。西之丸庭園夜景是另一路入口，請看當日指標。圖只標相對方位，不是比例地圖，也不是園內小火車完整路線。</desc>
+  <rect width="1280" height="850" fill="#f5fafb"/>
+  <g font-family="Microsoft JhengHei, Noto Sans TC, sans-serif" fill="#153f53">
+    <text x="36" y="58" font-size="40" font-weight="700">大阪城｜入口方位與少走路備案</text>
+    <text x="36" y="108" font-size="32" fill="#355d6b">相對方位示意、非比例；不是小火車完整路線。</text>
+    <text x="1165" y="108" font-size="32" font-weight="700">北 ↑</text>
+    <rect x="399" y="162" width="530" height="503" rx="54" fill="#e2f1e9" stroke="#88b8a3" stroke-width="4"/>
+    <rect x="430" y="285" width="150" height="230" rx="16" fill="#e9ead9" stroke="#adb397" stroke-width="2"/>
+    <g fill="none" stroke="#6f98a9" stroke-width="3" stroke-dasharray="9 8"><path d="M360 343 H475"/><path d="M330 616 H420"/><path d="M1012 276 H910"/><path d="M1020 622 H850"/></g>
+    <g fill="#087c82" stroke="#ffffff" stroke-width="4"><circle cx="475" cy="343" r="12"/><circle cx="420" cy="616" r="12"/><circle cx="1012" cy="276" r="12"/><circle cx="1020" cy="622" r="12"/></g>
+    <g fill="#153f53"><path d="M606 358 H732 L713 332 H625 Z"/><path d="M591 402 H746 L723 374 H614 Z"/><path d="M575 446 H762 L735 418 H602 Z"/><rect x="611" y="446" width="115" height="42" rx="3"/></g>
+    <text x="667" y="535" font-size="32" text-anchor="middle" font-weight="700">大阪城天守閣</text>
+    <path d="M735 254 H845 M745 244 V267 M830 244 V267" stroke="#087c82" stroke-width="9" fill="none"/>
+    <text x="786" y="217" font-size="32" text-anchor="middle" font-weight="700">極樂橋</text>
+    <g font-size="32">
+      <text x="985" y="190" font-weight="700">JR 大阪城</text><text x="985" y="232" font-weight="700">公園站</text>
+      <text x="985" y="315" fill="#355d6b">公園東北側</text>
+      <text x="36" y="299" font-weight="700">西之丸庭園</text>
+      <text x="36" y="343">夜景另看入口</text>
+      <text x="36" y="387" fill="#355d6b">依當日活動指標</text>
+      <text x="36" y="585" font-weight="700">大手門計程車</text>
+      <text x="36" y="628">指定上下車點</text>
+      <text x="36" y="671" fill="#355d6b">不是天守閣門口</text>
+    </g>
+    <g fill="none" stroke="#2488a1" stroke-width="3"><ellipse cx="840" cy="594" rx="40" ry="13"/><path d="M840 588 V558 M840 564 Q822 541 806 565 M840 564 Q859 541 875 565"/></g>
+    <text x="981" y="529" font-size="32" font-weight="700">森之宮站</text>
+    <text x="981" y="572" font-size="32">公園東南側</text>
+    <text x="826" y="646" font-size="32" text-anchor="middle" font-weight="700">噴水池入口</text>
+    <rect x="36" y="709" width="1208" height="116" rx="14" fill="#e6f0f3"/>
+    <text x="60" y="755" font-size="32">噴水池周邊可先休息；小火車班次、停靠點與運休現場確認。</text>
+    <text x="60" y="800" font-size="32">虛線只連接標記，不是實際步行線；夜景不依賴日間接駁。</text>
+  </g>
+</svg>

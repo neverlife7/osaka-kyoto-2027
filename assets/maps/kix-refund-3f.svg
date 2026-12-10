@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title desc">
+  <title id="title">關西機場第一航廈三樓出境後現金退款位置示意</title>
+  <desc id="desc">先在四樓完成海關確認及報到託運。通過出境審查後往左側，在KIX CURRENCY EXCHANGE旁找Cash Japan現金退款櫃台或退款終端。橘色代表櫃台，深藍色代表終端。機場領現只適用合作業者的可領現交易，並非所有旅客必經；本團以線上退款為主。此圖不是比例平面圖。</desc>
+  <defs><marker id="left" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#087c82" stroke-width="2"/></marker></defs>
+  <rect width="1280" height="850" fill="#f5fafb"/>
+  <g font-family="Microsoft JhengHei, Noto Sans TC, sans-serif" fill="#153f53">
+    <text x="36" y="58" font-size="40" font-weight="700">關西機場(KIX) 第一航廈 3F｜領現(選用)</text>
+    <text x="36" y="108" font-size="32" fill="#355d6b">先在 4F 完成海關確認及報到託運，再通過出境審查。</text>
+    <rect x="190" y="160" width="900" height="110" rx="14" fill="#e2edf1" stroke="#99b7c5" stroke-width="2"/>
+    <text x="640" y="229" font-size="40" font-weight="700" text-anchor="middle">出境審查</text>
+    <path d="M640 284 V331 H270" fill="none" stroke="#087c82" stroke-width="7" marker-end="url(#left)"/>
+    <text x="60" y="396" font-size="32" font-weight="700">通過後靠左，在 KIX CURRENCY EXCHANGE 旁找退款區</text>
+    <rect x="36" y="442" width="390" height="146" rx="14" fill="#ffffff" stroke="#a7bec8" stroke-width="2"/>
+    <rect x="462" y="442" width="370" height="146" rx="14" fill="#f28f43"/>
+    <rect x="868" y="442" width="376" height="146" rx="14" fill="#173d77"/>
+    <g font-size="32" text-anchor="middle"><text x="231" y="491" font-weight="700">KIX CURRENCY</text><text x="231" y="536" font-weight="700">EXCHANGE</text><text x="231" y="577">外幣兌換櫃台</text></g>
+    <g font-size="32" text-anchor="middle"><text x="647" y="505" font-weight="700">現金退款櫃台</text><text x="647" y="551">Cash Japan</text></g>
+    <g fill="#ffffff" font-size="32" text-anchor="middle"><text x="1056" y="505" font-weight="700">現金退款終端</text><text x="1056" y="551">Cash Japan</text></g>
+    <rect x="36" y="635" width="1208" height="122" rx="14" fill="#e6f0f3"/>
+    <text x="59" y="684" font-size="32">機場領現須為合作業者、已完成海關確認的適用交易。</text>
+    <text x="59" y="730" font-size="32">本團以線上退款為主；不是所有人都要到這裡再領一次。</text>
+    <text x="36" y="814" font-size="32" fill="#355d6b">相對位置示意、非比例；實際位置與受理時間以現場為準。</text>
+  </g>
+</svg>

@@ -42,6 +42,15 @@
 .route-map-scroll {overflow-x:auto;border:1px solid var(--line);border-radius:12px;}
 .route-map-scroll img {width:100%;min-width:860px;max-width:none;height:auto;}
 .route-diagram figcaption {font-size:.875rem;color:var(--muted);margin-top:8px;}
+.route-diagram>h3 {font-size:1.125rem;line-height:1.6;margin:20px 0 12px;color:var(--ink);}
+.route-diagram figcaption p {font-size:.9375rem;margin:10px 0;}
+.route-map-tools {display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.9375rem;}
+.route-map-tools a {padding:6px 0;}
+.route-stop-links {display:flex;flex-wrap:wrap;gap:9px;margin-top:15px;}
+.route-stop-links a {font-size:.9375rem;line-height:1.7;padding:8px 12px;background:#edf6f8;border:1px solid var(--line);border-radius:8px;}
+.route-map-index {border:1px solid var(--line);padding:24px;border-radius:14px;margin:26px 0;}
+.route-map-index h2 {margin:0 0 12px;font-size:1.4rem;}
+.route-map-index p {font-size:1rem;}
 .quick-page {display:block;}
 .quick-page .chapter-nav {display:none;}
 .quick-page .chapter-content {max-width:none;}

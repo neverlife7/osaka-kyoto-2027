@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title desc">
+  <title id="title">綱敷天神社御旅社入口辨識示意</title>
+  <desc id="desc">找石造鳥居、右側石柱和正面中央石階，從鳥居下方沿階梯進入。授與區在階梯上方，只是位置辨識示意，不保證御守恢復授與或有庫存。導航入口座標為34.707162,135.498419，並非神山町本社。</desc>
+  <defs><marker id="up" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#087c82" stroke-width="2"/></marker></defs>
+  <rect width="1280" height="850" fill="#f5fafb"/>
+  <g font-family="Microsoft JhengHei, Noto Sans TC, sans-serif" fill="#153f53">
+    <text x="36" y="58" font-size="40" font-weight="700">綱敷天神社 御旅社｜從正面石階進入</text>
+    <text x="36" y="108" font-size="32" fill="#355d6b">入口辨識示意，不是街景照片；不是神山町本社。</text>
+    <rect x="438" y="240" width="405" height="167" rx="12" fill="#e1edeb" stroke="#84b4aa" stroke-width="2"/>
+    <text x="640" y="318" text-anchor="middle" font-size="32" font-weight="700">階梯上方授與區</text>
+    <text x="640" y="361" text-anchor="middle" font-size="32">僅作位置辨識</text>
+    <g fill="#bbc7cb" stroke="#6f858e" stroke-width="3">
+      <rect x="405" y="190" width="475" height="44" rx="10"/>
+      <rect x="420" y="250" width="445" height="24" rx="4"/>
+      <rect x="447" y="228" width="40" height="240"/>
+      <rect x="798" y="228" width="40" height="240"/>
+      <rect x="932" y="310" width="68" height="250"/>
+    </g>
+    <g fill="#e5ebed" stroke="#839ca7" stroke-width="2">
+      <path d="M466 411 H818 L850 455 H434 Z"/>
+      <path d="M434 455 H850 L882 499 H402 Z"/>
+      <path d="M402 499 H882 L914 543 H370 Z"/>
+      <path d="M370 543 H914 L946 587 H338 Z"/>
+      <path d="M338 587 H946 L978 631 H306 Z"/>
+    </g>
+    <path d="M640 691 L640 444" stroke="#087c82" stroke-width="9" fill="none" marker-end="url(#up)"/>
+    <g font-size="32" font-weight="700">
+      <text x="60" y="211">① 石造鳥居</text>
+      <path d="M265 201 H391" fill="none" stroke="#087c82" stroke-width="3"/>
+      <text x="1015" y="370">② 右側</text><text x="1015" y="415">石柱</text>
+      <path d="M1000 433 H1090" fill="none" stroke="#087c82" stroke-width="3"/>
+      <text x="42" y="509">③ 正面中央</text><text x="42" y="552">石階</text>
+      <path d="M225 542 H349" fill="none" stroke="#087c82" stroke-width="3"/>
+      <text x="680" y="679" fill="#087c82">由此上樓</text>
+    </g>
+    <rect x="36" y="722" width="1208" height="100" rx="12" fill="#e6f0f3"/>
+    <text x="58" y="764" font-size="32">入口座標：34.707162,135.498419</text>
+    <text x="58" y="805" font-size="32">御守授與與開放狀態以當日官方公告為準，不保證庫存。</text>
+  </g>
+</svg>
