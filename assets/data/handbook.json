@@ -1,8 +1,8 @@
 {
-  "sourceVersion": "V32",
-  "verifiedAt": "2026-12-07",
-  "convertedAt": "2026-12-10",
-  "notice": "本網站依 V32 手冊移植，旅遊資訊核對日為 2026-12-07；並非今日重新查證。2027 指定日班表及臨時公告仍須行前確認。",
+  "sourceVersion": "V33",
+  "verifiedAt": "2026-12-22",
+  "convertedAt": "2026-12-22",
+  "notice": "本網站依 V33 手冊移植，資訊核對至 2026-12-22。班次為現行規劃參考，2027 指定日票價、店舖入場及臨時公告仍須行前確認。",
   "privacy": "公開版本不含團員姓名、私人電話、訂單、房間訂位編號、個別實付費用或整趟個別合計；原始確認單與付款憑證請另以私人方式保存。",
   "sections": [
     {
@@ -34,8 +34,8 @@
               "確認護照、3 張 SIM 的分配及分流聯絡方式；能先建立的退款帳號先辦，台灣門號／銀行 App 要能收驗證。"
             ],
             [
-              "<strong>1/4、1/7 起</strong>",
-              "查去程／回程 HARUKA 指定席：原則日本 10:00（台灣 09:00）開賣。依 KLOOK 憑證操作；京阪券核對使用日、QR 直入或換票，不把購票當成已劃位。"
+              "<strong>HARUKA 劃位<br>依票種分開</strong>",
+              "KLOOK 若為 WEST QR：乘車前 30 天起，去程 1/5、回程 1/8 可開始看指定席（依憑證可選日期）。JR-WEST ONLINE 取紙票才是前月同日日本 10:00：1/4、1/7。京阪券看使用日、QR／換票規則；買票不等於已劃位。"
             ],
             [
               "<strong>1 月上旬</strong>",
@@ -43,7 +43,7 @@
             ],
             [
               "<strong>1/28 起<br>約前 7 天</strong>",
-              "查天氣、疏運與票價；備每人 60,000 日圓及備用卡，先完成 VJW／網路。重查 SOUTH 二月規則及哥吉拉御守是否恢復；衣物依末頁件數打包。"
+              "查天氣、疏運與票價；備每人 60,000 日圓及備用卡，先完成 VJW／網路。重查 SOUTH 二月日曆、Nintendo／寶可夢當日配券點及御守是否恢復；衣物依末頁件數打包。"
             ],
             [
               "<strong>2/1–2/2<br>出發前 48 小時</strong>",
@@ -58,7 +58,7 @@
               "護照 5 本、票券 5 份、行李與行動電源再清點；手機充電、保存最新 QR。看天氣／JR 運行／京都壅塞預測，確認 07:30 到府接送；如須提早，由主聯絡人協調。"
             ]
           ],
-          "text": "完成時點 | 必做事項\n現在至 1 月初 | 確認護照、3 張 SIM 的分配及分流聯絡方式；能先建立的退款帳號先辦，台灣門號／銀行 App 要能收驗證。\n1/4、1/7 起 | 查去程／回程 HARUKA 指定席：原則日本 10:00（台灣 09:00）開賣。依 KLOOK 憑證操作；京阪券核對使用日、QR 直入或換票，不把購票當成已劃位。\n1 月上旬 | D3 餐廳都選去；決定吃螃蟹道樂才預約並確認離店時間。D4 敘敘苑五人電話 06-6347-0809 問 11:00 桌位；D2 きじ現場排隊，大阪城 WEB 票依可售日期買。\n1/28 起\n約前 7 天 | 查天氣、疏運與票價；備每人 60,000 日圓及備用卡，先完成 VJW／網路。重查 SOUTH 二月規則及哥吉拉御守是否恢復；衣物依末頁件數打包。\n2/1–2/2\n出發前 48 小時 | 核對 AK176／AK177、兩端第一航廈及報到規則；每人 20 kg 託運／7 kg 手提。向接送業者確認司機、車牌與接送點；航班資訊已向商家更新。\n機上餐\n如需加購 | 大阪航線現行須於起飛 48 小時前完成：去程最晚 2/2 15:40（台灣）；回程最晚 2/5 20:55（日本）。建議在台灣把來回一起訂完，團體訂位先找可樂。\n2/3 晚上 | 護照 5 本、票券 5 份、行李與行動電源再清點；手機充電、保存最新 QR。看天氣／JR 運行／京都壅塞預測，確認 07:30 到府接送；如須提早，由主聯絡人協調。",
+          "text": "完成時點 | 必做事項\n現在至 1 月初 | 確認護照、3 張 SIM 的分配及分流聯絡方式；能先建立的退款帳號先辦，台灣門號／銀行 App 要能收驗證。\nHARUKA 劃位\n依票種分開 | KLOOK 若為 WEST QR：乘車前 30 天起，去程 1/5、回程 1/8 可開始看指定席（依憑證可選日期）。JR-WEST ONLINE 取紙票才是前月同日日本 10:00：1/4、1/7。京阪券看使用日、QR／換票規則；買票不等於已劃位。\n1 月上旬 | D3 餐廳都選去；決定吃螃蟹道樂才預約並確認離店時間。D4 敘敘苑五人電話 06-6347-0809 問 11:00 桌位；D2 きじ現場排隊，大阪城 WEB 票依可售日期買。\n1/28 起\n約前 7 天 | 查天氣、疏運與票價；備每人 60,000 日圓及備用卡，先完成 VJW／網路。重查 SOUTH 二月日曆、Nintendo／寶可夢當日配券點及御守是否恢復；衣物依末頁件數打包。\n2/1–2/2\n出發前 48 小時 | 核對 AK176／AK177、兩端第一航廈及報到規則；每人 20 kg 託運／7 kg 手提。向接送業者確認司機、車牌與接送點；航班資訊已向商家更新。\n機上餐\n如需加購 | 大阪航線現行須於起飛 48 小時前完成：去程最晚 2/2 15:40（台灣）；回程最晚 2/5 20:55（日本）。建議在台灣把來回一起訂完，團體訂位先找可樂。\n2/3 晚上 | 護照 5 本、票券 5 份、行李與行動電源再清點；手機充電、保存最新 QR。看天氣／JR 運行／京都壅塞預測，確認 07:30 到府接送；如須提早，由主聯絡人協調。",
           "columnCount": 2
         }
       ]
@@ -195,7 +195,7 @@
               "<strong>2/6（六・初一）</strong>",
               "心齋橋／HANDS → 午餐餐廳(選去) → LUCUA SOUTH → 晚餐餐廳(選去)；神社視恢復授與",
               "Osaka Metro 單次票／ICOCA",
-              "08:00 取館方券；御守目前缺貨停授。兩趟 ICOCA，早上確定四趟才買 EEC。"
+              "需券時 08:00 申領；御守目前缺貨停授。兩趟 ICOCA，加搭至三趟起比較 EEC。"
             ],
             [
               "<strong>2/7（日・初二）</strong>",
@@ -204,7 +204,7 @@
               "接送業者回程接機已預訂；AK177 預定 23:15 抵達桃園第一航廈。出發前確認接機點、司機與車牌。"
             ]
           ],
-          "text": "日期 | 行程主軸 | 交通首選 | 主要預約／提醒\n2/4（四・小年夜） | 07:30 出發住家 → 桃園第一航廈 → 關西機場(KIX) → 梅田入住 | 已預訂接送業者接送＋HARUKA | 春節首日；接送業者 07:30 到府，AK176／AK177 航班資訊已向商家更新。\n2/5（五・除夕） | 08:00 離店 → 伏見稻荷 → 清水寺 → 全員大阪燒；空中庭園(選去)／附近採買／回飯店 | 京阪京都、大阪觀光一日券 | 京都人潮日；清水五条上坡首選 2 台計程車；候位超過 30–45 分鐘換店\n2/6（六・初一） | 心齋橋／HANDS → 午餐餐廳(選去) → LUCUA SOUTH → 晚餐餐廳(選去)；神社視恢復授與 | Osaka Metro 單次票／ICOCA | 08:00 取館方券；御守目前缺貨停授。兩趟 ICOCA，早上確定四趟才買 EEC。\n2/7（日・初二） | 大阪城 → 11:00 燒肉午餐 → 最後採買（有時間才逛）→ 關西機場(KIX) | JR＋HARUKA | 接送業者回程接機已預訂；AK177 預定 23:15 抵達桃園第一航廈。出發前確認接機點、司機與車牌。",
+          "text": "日期 | 行程主軸 | 交通首選 | 主要預約／提醒\n2/4（四・小年夜） | 07:30 出發住家 → 桃園第一航廈 → 關西機場(KIX) → 梅田入住 | 已預訂接送業者接送＋HARUKA | 春節首日；接送業者 07:30 到府，AK176／AK177 航班資訊已向商家更新。\n2/5（五・除夕） | 08:00 離店 → 伏見稻荷 → 清水寺 → 全員大阪燒；空中庭園(選去)／附近採買／回飯店 | 京阪京都、大阪觀光一日券 | 京都人潮日；清水五条上坡首選 2 台計程車；候位超過 30–45 分鐘換店\n2/6（六・初一） | 心齋橋／HANDS → 午餐餐廳(選去) → LUCUA SOUTH → 晚餐餐廳(選去)；神社視恢復授與 | Osaka Metro 單次票／ICOCA | 需券時 08:00 申領；御守目前缺貨停授。兩趟 ICOCA，加搭至三趟起比較 EEC。\n2/7（日・初二） | 大阪城 → 11:00 燒肉午餐 → 最後採買（有時間才逛）→ 關西機場(KIX) | JR＋HARUKA | 接送業者回程接機已預訂；AK177 預定 23:15 抵達桃園第一航廈。出發前確認接機點、司機與車牌。",
           "columnCount": 4
         }
       ]
@@ -240,7 +240,7 @@
             [
               "<strong>D3｜2/6 初一</strong>",
               "初一又逢週六；百貨開門、熱門店與午餐較易排隊",
-              "08:00 出發並取券；御守未恢復就不繞去購買。午餐候位逾 15–20 分換店，可 2＋3 分桌；18:40 超市回報、18:55 飯店集合。"
+              "08:00 出發，依當日規定取券；御守未恢復就不繞去購買。午餐候位逾 15–20 分換店，可 2＋3 分桌；18:40 超市回報、18:55 飯店集合。"
             ],
             [
               "<strong>D4｜2/7 初二</strong>",
@@ -248,7 +248,7 @@
               "大阪城先買官方 WEB 票；13:15 後不再加入長隊，14:00 左右領完行李，目標 15:03 HARUKA；最晚 16:20 前抵達關西機場(KIX)。"
             ]
           ],
-          "text": "日期 | 人潮判斷 | 本團固定策略\nD1｜2/4 小年夜 | 臺灣連假首日；國道與桃園機場是最大變數 | 07:30 是出發住家最晚出發時間；若 06:30 路況預估不佳就提早到 07:00。關西機場入境抓 90–120 分鐘，搭下一班可用 HARUKA，不追車。\nD2｜2/5 除夕 | 伏見稻荷與清水寺本來就是京都熱門區 | 07:00 開門即用早餐，08:00 離店；伏見稻荷只走至奧社奉拜所，不攻山頂。上午與離開伏見前各看京都壅塞預測；延誤優先刪空中庭園，公車只作備案。\nD3｜2/6 初一 | 初一又逢週六；百貨開門、熱門店與午餐較易排隊 | 08:00 出發並取券；御守未恢復就不繞去購買。午餐候位逾 15–20 分換店，可 2＋3 分桌；18:40 超市回報、18:55 飯店集合。\nD4｜2/7 初二 | 初二又逢週日；返臺旅客與退稅持出確認人潮可能集中 | 大阪城先買官方 WEB 票；13:15 後不再加入長隊，14:00 左右領完行李，目標 15:03 HARUKA；最晚 16:20 前抵達關西機場(KIX)。",
+          "text": "日期 | 人潮判斷 | 本團固定策略\nD1｜2/4 小年夜 | 臺灣連假首日；國道與桃園機場是最大變數 | 07:30 是出發住家最晚出發時間；若 06:30 路況預估不佳就提早到 07:00。關西機場入境抓 90–120 分鐘，搭下一班可用 HARUKA，不追車。\nD2｜2/5 除夕 | 伏見稻荷與清水寺本來就是京都熱門區 | 07:00 開門即用早餐，08:00 離店；伏見稻荷只走至奧社奉拜所，不攻山頂。上午與離開伏見前各看京都壅塞預測；延誤優先刪空中庭園，公車只作備案。\nD3｜2/6 初一 | 初一又逢週六；百貨開門、熱門店與午餐較易排隊 | 08:00 出發，依當日規定取券；御守未恢復就不繞去購買。午餐候位逾 15–20 分換店，可 2＋3 分桌；18:40 超市回報、18:55 飯店集合。\nD4｜2/7 初二 | 初二又逢週日；返臺旅客與退稅持出確認人潮可能集中 | 大阪城先買官方 WEB 票；13:15 後不再加入長隊，14:00 左右領完行李，目標 15:03 HARUKA；最晚 16:20 前抵達關西機場(KIX)。",
           "columnCount": 3
         },
         {
@@ -397,8 +397,8 @@
         },
         {
           "type": "paragraph",
-          "html": "早餐固定安排｜9F 義大利餐廳 Grigliato CUÓCA。飯店官方現行時間為 07:00–10:00（最後點餐／入場 09:30；餐點供應至 09:45），並提醒團體入住多時可能較擁擠。D2 請先在房內完成盥洗、穿衣並帶齊日用包：06:55 抵達 9F，07:00–07:50 早餐，07:50–07:55 洗手間／穿外套，07:55 大廳集合，08:00 離店，不再回房。D3 建議 07:00 入場、07:40 前吃完、08:00 離店；D4 建議 07:00 入場、07:30 前吃完，07:35 退房寄物、08:00 離店。2027 營業時間仍須在入住時確認。　<a href=\"https://www.hankyu-hotel.com/zi/hotel/respire/osaka/restaurants/cuoca\" target=\"_blank\" rel=\"noopener noreferrer\">早餐官網</a>",
-          "text": "早餐固定安排｜9F 義大利餐廳 Grigliato CUÓCA。飯店官方現行時間為 07:00–10:00（最後點餐／入場 09:30；餐點供應至 09:45），並提醒團體入住多時可能較擁擠。D2 請先在房內完成盥洗、穿衣並帶齊日用包：06:55 抵達 9F，07:00–07:50 早餐，07:50–07:55 洗手間／穿外套，07:55 大廳集合，08:00 離店，不再回房。D3 建議 07:00 入場、07:40 前吃完、08:00 離店；D4 建議 07:00 入場、07:30 前吃完，07:35 退房寄物、08:00 離店。2027 營業時間仍須在入住時確認。　早餐官網"
+          "html": "<strong>早餐固定安排｜</strong>9F 義大利餐廳 Grigliato CUÓCA，官網現列 07:00–10:00，09:30 最後供餐／點餐，入住時再確認。D2、D3 建議 07:00–07:45 用餐，07:45–07:55 洗手間／穿外套，07:55 大廳集合、08:00 離店；早餐前先整裝帶齊日用包，用餐後不回房。D4 07:00–07:30 用餐、07:35 退房寄物、08:00 離店。　<a href=\"https://www.hankyu-hotel.com/zi/hotel/respire/osaka/restaurants/cuoca\" target=\"_blank\" rel=\"noopener noreferrer\">早餐官網</a>",
+          "text": "早餐固定安排｜9F 義大利餐廳 Grigliato CUÓCA，官網現列 07:00–10:00，09:30 最後供餐／點餐，入住時再確認。D2、D3 建議 07:00–07:45 用餐，07:45–07:55 洗手間／穿外套，07:55 大廳集合、08:00 離店；早餐前先整裝帶齊日用包，用餐後不回房。D4 07:00–07:30 用餐、07:35 退房寄物、08:00 離店。　早餐官網"
         },
         {
           "type": "table",
@@ -451,6 +451,11 @@
           "type": "paragraph",
           "html": "<a href=\"https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB\" target=\"_blank\" rel=\"noopener noreferrer\">亞航手提與加購</a>　<a href=\"https://support.airasia.com/s/article/How-do-I-pre-book-my-meal-en\" target=\"_blank\" rel=\"noopener noreferrer\">大阪航線餐食時限</a>",
           "text": "亞航手提與加購　大阪航線餐食時限"
+        },
+        {
+          "type": "paragraph",
+          "html": "外帶餐食請於登機前用完；機上用餐請預購／購買航空公司餐點，並遵守機組指示。機上餐屬選擇花費，不加入日圓必要支出。　<a href=\"https://www.airasia.com/aa/about-us/en/gb/terms-and-conditions-ak.html\" target=\"_blank\" rel=\"noopener noreferrer\">AK 餐飲規則</a>",
+          "text": "外帶餐食請於登機前用完；機上用餐請預購／購買航空公司餐點，並遵守機組指示。機上餐屬選擇花費，不加入日圓必要支出。　AK 餐飲規則"
         }
       ]
     },
@@ -482,8 +487,8 @@
         },
         {
           "type": "paragraph",
-          "html": "QR 可截圖備援；如果修改任何資料，必須重新產生並保存最新 QR。另存到相簿與離線資料夾，紙本入境卡仍可作為操作失敗備案。",
-          "text": "QR 可截圖備援；如果修改任何資料，必須重新產生並保存最新 QR。另存到相簿與離線資料夾，紙本入境卡仍可作為操作失敗備案。",
+          "html": "入境審查及海關申報 QR 可截圖備援，資料修改後要重存最新版；購物用免稅 QR 不能用截圖。VJW 維護或操作失敗時依現場走人工；離境持出確認可改用機場終端。",
+          "text": "入境審查及海關申報 QR 可截圖備援，資料修改後要重存最新版；購物用免稅 QR 不能用截圖。VJW 維護或操作失敗時依現場走人工；離境持出確認可改用機場終端。",
           "listItem": true
         },
         {
@@ -500,8 +505,61 @@
         },
         {
           "type": "paragraph",
-          "html": "<strong>一分鐘介紹與實際操作參考：</strong><a href=\"https://www.youtube.com/shorts/fZY3haglYzI\" target=\"_blank\" rel=\"noopener noreferrer\">使用者提供的 VJW Shorts</a>　｜　<a href=\"https://www.digital.go.jp/en/policies/visit_japan_web\" target=\"_blank\" rel=\"noopener noreferrer\">日本數位廳官方說明</a>",
-          "text": "一分鐘介紹與實際操作參考：使用者提供的 VJW Shorts　｜　日本數位廳官方說明"
+          "html": "<strong>一分鐘介紹與實際操作參考：</strong><a href=\"https://www.youtube.com/shorts/fZY3haglYzI\" target=\"_blank\" rel=\"noopener noreferrer\">使用者提供的 VJW Shorts</a>　｜　<a href=\"https://www.digital.go.jp/en/policies/visit_japan_web\" target=\"_blank\" rel=\"noopener noreferrer\">日本數位廳官方說明</a>　<a href=\"https://services.digital.go.jp/en/visit-japan-web/guide\" target=\"_blank\" rel=\"noopener noreferrer\">VJW QR 說明</a>",
+          "text": "一分鐘介紹與實際操作參考：使用者提供的 VJW Shorts　｜　日本數位廳官方說明　VJW QR 說明"
+        },
+        {
+          "type": "heading",
+          "html": "QR 與憑證速查｜哪些能截圖",
+          "text": "QR 與憑證速查｜哪些能截圖",
+          "level": 3
+        },
+        {
+          "type": "table",
+          "headers": [
+            "<strong>憑證種類</strong>",
+            "<strong>截圖怎麼用</strong>",
+            "<strong>現場操作重點</strong>"
+          ],
+          "rows": [
+            [
+              "<strong>VJW 入境／海關申報</strong>",
+              "可存最新截圖備援",
+              "修改資料後重存最新版；與購物免稅 QR 不同。"
+            ],
+            [
+              "<strong>VJW 購物免稅 QR</strong>",
+              "不能用截圖",
+              "登入後顯示規定畫面；護照正本仍隨身帶。"
+            ],
+            [
+              "<strong>HARUKA WEST QR</strong>",
+              "不能用截圖／列印進閘",
+              "當天開即時票；已劃位須發車至少 3 分鐘前按 Use ticket，本團提早 15–20 分鐘準備。"
+            ],
+            [
+              "<strong>京阪券／KLOOK 憑證</strong>",
+              "先讀本筆使用方法",
+              "可能是直接使用的票，也可能須換票；訂單截圖不等於可過閘的票。"
+            ],
+            [
+              "<strong>飯店寄物完成 QR</strong>",
+              "一定截圖保存",
+              "線上操作完成後交行李；領取時出示完成畫面，領回前不要刪。"
+            ],
+            [
+              "<strong>SOUTH／店舖整理券</strong>",
+              "依票面，不自行認定截圖有效",
+              "保留券號／叫號資料供查詢；集合點、本人領券與入場時段依當日規則。"
+            ]
+          ],
+          "text": "憑證種類 | 截圖怎麼用 | 現場操作重點\nVJW 入境／海關申報 | 可存最新截圖備援 | 修改資料後重存最新版；與購物免稅 QR 不同。\nVJW 購物免稅 QR | 不能用截圖 | 登入後顯示規定畫面；護照正本仍隨身帶。\nHARUKA WEST QR | 不能用截圖／列印進閘 | 當天開即時票；已劃位須發車至少 3 分鐘前按 Use ticket，本團提早 15–20 分鐘準備。\n京阪券／KLOOK 憑證 | 先讀本筆使用方法 | 可能是直接使用的票，也可能須換票；訂單截圖不等於可過閘的票。\n飯店寄物完成 QR | 一定截圖保存 | 線上操作完成後交行李；領取時出示完成畫面，領回前不要刪。\nSOUTH／店舖整理券 | 依票面，不自行認定截圖有效 | 保留券號／叫號資料供查詢；集合點、本人領券與入場時段依當日規則。",
+          "columnCount": 3
+        },
+        {
+          "type": "paragraph",
+          "html": "憑證只存私人相簿／資料夾，不放公開網站或公開群組。　<a href=\"https://services.digital.go.jp/en/visit-japan-web/guide\" target=\"_blank\" rel=\"noopener noreferrer\">VJW 官方</a>　<a href=\"https://www.westjr.co.jp/global/en/ticket/westqr/userguide/\" target=\"_blank\" rel=\"noopener noreferrer\">WEST QR 官方</a>",
+          "text": "憑證只存私人相簿／資料夾，不放公開網站或公開群組。　VJW 官方　WEST QR 官方"
         }
       ]
     },
@@ -592,12 +650,12 @@
           "rows": [
             [
               "<strong>J&amp;J Tax Free<br>J-TaxRefund</strong>",
-              "網頁操作，不用另裝 App。購物後掃原店 QR，建帳／驗證護照，再選信用卡、可用電子支付等退款方式。退款登錄通常為購物後 180 天內；店內登錄仍須當天完成。 <a href=\"https://j-taxfree.jp/service/j-taxrefund/\" target=\"_blank\" rel=\"noopener noreferrer\">業者說明</a>",
+              "網頁操作，掃原店 QR 建帳、驗證護照並選退款方式。UNIQLO／GU 現列購買後 180 日內設定；其他店家看本筆指南，不當成全平台期限。本團購物當晚完成；店內登錄仍須當天辦。　<a href=\"https://j-taxfree.jp/service/j-taxrefund/\" target=\"_blank\" rel=\"noopener noreferrer\">說明</a>",
               "Cash Japan 現行支援；是否免帳號依該筆憑證，不作通則。本團仍先線上設定。 <a href=\"https://j-taxrefund.com/\" target=\"_blank\" rel=\"noopener noreferrer\">退款網站</a>"
             ],
             [
               "<strong>Pie Systems<br>PIE VAT</strong>",
-              "可先裝 App，以 Apple／Google／Email 登入；裝不了用網頁。當天完成店內申請，款項入 PIE 錢包（Pie Wallet）後另提領。18 個月涉及提領與錢包無活動失效，非店內申請期限。<br><a href=\"https://pievat.com/terms-and-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">官方條款</a>",
+              "可用 App 或網頁。當天完成店內申請；錢到 PIE Wallet 後，仍須按 Withdraw Refund 申請提領，不會自動匯到卡／銀行。18 個月是錢包／提領及不活動失效規則，非店內申請期限。　<a href=\"https://pievat.com/terms-and-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">官方條款</a>",
               "依 App 選可用卡／銀行等方式提領；不適用本團 Cash Japan 領現方案。 <a href=\"https://pievat.com/tourists/japan/zh-tw\" target=\"_blank\" rel=\"noopener noreferrer\">日本繁中指南</a> ｜ <a href=\"https://app.pievat.com/users/sign_up\" target=\"_blank\" rel=\"noopener noreferrer\">網頁註冊</a>"
             ],
             [
@@ -606,7 +664,7 @@
               "想領機場現金，先確認店家支援，並在海關持出確認前選「機場現金領取」；已確認後不宜再改。<br><a href=\"https://jprefund.com/\" target=\"_blank\" rel=\"noopener noreferrer\">退款網站</a>"
             ]
           ],
-          "text": "退款系統 | 線上準備與期限 | 現金備案與官方入口\nJ&J Tax Free\nJ-TaxRefund | 網頁操作，不用另裝 App。購物後掃原店 QR，建帳／驗證護照，再選信用卡、可用電子支付等退款方式。退款登錄通常為購物後 180 天內；店內登錄仍須當天完成。 業者說明 | Cash Japan 現行支援；是否免帳號依該筆憑證，不作通則。本團仍先線上設定。 退款網站\nPie Systems\nPIE VAT | 可先裝 App，以 Apple／Google／Email 登入；裝不了用網頁。當天完成店內申請，款項入 PIE 錢包（Pie Wallet）後另提領。18 個月涉及提領與錢包無活動失效，非店內申請期限。\n官方條款 | 依 App 選可用卡／銀行等方式提領；不適用本團 Cash Japan 領現方案。 日本繁中指南 ｜ 網頁註冊\nSmart Technologies & Resources\nJPrefund | 網頁註冊 Email 並點驗證信，完成護照驗證與退款方法。購買日起 200 天內申請退款；本團購物當晚就完成。退款卡／帳戶使用本人名義。 公司官網 | 想領機場現金，先確認店家支援，並在海關持出確認前選「機場現金領取」；已確認後不宜再改。\n退款網站",
+          "text": "退款系統 | 線上準備與期限 | 現金備案與官方入口\nJ&J Tax Free\nJ-TaxRefund | 網頁操作，掃原店 QR 建帳、驗證護照並選退款方式。UNIQLO／GU 現列購買後 180 日內設定；其他店家看本筆指南，不當成全平台期限。本團購物當晚完成；店內登錄仍須當天辦。　說明 | Cash Japan 現行支援；是否免帳號依該筆憑證，不作通則。本團仍先線上設定。 退款網站\nPie Systems\nPIE VAT | 可用 App 或網頁。當天完成店內申請；錢到 PIE Wallet 後，仍須按 Withdraw Refund 申請提領，不會自動匯到卡／銀行。18 個月是錢包／提領及不活動失效規則，非店內申請期限。　官方條款 | 依 App 選可用卡／銀行等方式提領；不適用本團 Cash Japan 領現方案。 日本繁中指南 ｜ 網頁註冊\nSmart Technologies & Resources\nJPrefund | 網頁註冊 Email 並點驗證信，完成護照驗證與退款方法。購買日起 200 天內申請退款；本團購物當晚就完成。退款卡／帳戶使用本人名義。 公司官網 | 想領機場現金，先確認店家支援，並在海關持出確認前選「機場現金領取」；已確認後不宜再改。\n退款網站",
           "columnCount": 3
         },
         {
@@ -625,11 +683,11 @@
           "rows": [
             [
               "<strong>Global Blue</strong>",
-              "可先下載 App 建帳；收到退稅單（Tax Free Form）／QR 後核對交易與退款卡。退款請求權自海關確認日起 3 個月；另有離日 3 週的預付卡規則，見下文。 <a href=\"https://www.globalblue.com/zh/shoppers/how-to-shop-tax-free/destinations/japan\" target=\"_blank\" rel=\"noopener noreferrer\">日本官方指南</a>",
+              "可先建 App 帳號，收到本筆退稅單／QR 後核對交易、退款卡與適用期限。當晚就設定收款，不把別國紙本退稅或其他交易的 3 週／3 個月期限當通則。　<a href=\"https://www.globalblue.com/zh/shoppers/how-to-shop-tax-free/destinations/japan\" target=\"_blank\" rel=\"noopener noreferrer\">日本官方指南</a>",
               "Cash Japan 現行支援，但仍看該筆交易與店內指示，不能直接套其他平台的免帳號說法。 <a href=\"https://www.globalblue.com/zh/shoppers/global-blue-shop-tax-free-app\" target=\"_blank\" rel=\"noopener noreferrer\">官方 App</a>"
             ]
           ],
-          "text": "退款系統 | 線上準備與期限 | 現金備案與官方入口\nGlobal Blue | 可先下載 App 建帳；收到退稅單（Tax Free Form）／QR 後核對交易與退款卡。退款請求權自海關確認日起 3 個月；另有離日 3 週的預付卡規則，見下文。 日本官方指南 | Cash Japan 現行支援，但仍看該筆交易與店內指示，不能直接套其他平台的免帳號說法。 官方 App",
+          "text": "退款系統 | 線上準備與期限 | 現金備案與官方入口\nGlobal Blue | 可先建 App 帳號，收到本筆退稅單／QR 後核對交易、退款卡與適用期限。當晚就設定收款，不把別國紙本退稅或其他交易的 3 週／3 個月期限當通則。　日本官方指南 | Cash Japan 現行支援，但仍看該筆交易與店內指示，不能直接套其他平台的免帳號說法。 官方 App",
           "columnCount": 3
         },
         {
@@ -639,8 +697,8 @@
         },
         {
           "type": "paragraph",
-          "html": "<strong>Global Blue 的 3 週與 3 個月｜</strong>離日 3 週內若未指定退款去向、也未向櫃台請領，業者會依規定寄虛擬預付卡至購物時登記的 Email；成功寄達後，原退款請求權結清。不是「3 週沒綁信用卡就完全不能退」。不想改收預付卡者，購物當晚就指定收款，並確認 Email 正確。 <a href=\"https://www.globalblue.com/en/shoppers/legal-information/tfs-terms-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">官方條款日本附錄</a>",
-          "text": "Global Blue 的 3 週與 3 個月｜離日 3 週內若未指定退款去向、也未向櫃台請領，業者會依規定寄虛擬預付卡至購物時登記的 Email；成功寄達後，原退款請求權結清。不是「3 週沒綁信用卡就完全不能退」。不想改收預付卡者，購物當晚就指定收款，並確認 Email 正確。 官方條款日本附錄"
+          "html": "Global Blue 的期限與收款方式｜依本筆退款指南與官方條款確認；購物當晚就指定收款並核對 Email，不等待最長期限。看到 3 週預付卡或 3 個月請求權等說明時，先確認是否適用這筆日本交易，不當成所有退款的通則。　<a href=\"https://www.globalblue.com/en/shoppers/legal-information/tfs-terms-conditions\" target=\"_blank\" rel=\"noopener noreferrer\">官方條款日本附錄</a>",
+          "text": "Global Blue 的期限與收款方式｜依本筆退款指南與官方條款確認；購物當晚就指定收款並核對 Email，不等待最長期限。看到 3 週預付卡或 3 個月請求權等說明時，先確認是否適用這筆日本交易，不當成所有退款的通則。　官方條款日本附錄"
         },
         {
           "type": "paragraph",
@@ -690,7 +748,7 @@
               "<strong>D3 市內交通</strong>",
               "預設 ICOCA／單次票；若出發前已確定晚餐回道頓堀，第一趟地鐵前買 EEC",
               "兩趟約 480 日圓；四趟約 960 日圓；EEC 週末 620 日圓",
-              "2 趟用 ICOCA；早上確定 4 趟才買 EEC。晚餐臨時改地點，可續刷 ICOCA，不需為省票價先綁餐廳。"
+              "2 趟用 ICOCA；每趟 240 日圓時，3 趟起可比較 EEC，4 趟更划算。晚餐臨時改地點，可續刷 ICOCA，不需為省票價先綁餐廳。"
             ],
             [
               "<strong>D4 大阪城</strong>",
@@ -717,7 +775,7 @@
               "本團沒有多次新幹線或長途 JR；HARUKA＋京阪券＋ICOCA 較省，不買"
             ]
           ],
-          "text": "日期／票券 | 購買方法 | 每人參考價 | 本團結論\nD1 HARUKA | KLOOK 首選；依實際憑證判斷電子票／兌換券／取紙票，機場一般票為備案 | 1,900 日圓（2026/11/1 起官方優惠現行參考） | 首選；目標 21:25 左右班次\nD2 京阪京都、大阪觀光一日券 | 京阪官網數位票或 KLOOK；先看是直接 QR 還是換票 | 1,650 日圓 | 依本團指定購買；最新個別京阪車資合計約 1,200 日圓，一日券約多 450 日圓，主要買操作一致、可重搭與沿線優惠，本行程未必較單買便宜。\nD2 京阪＋Osaka Metro 版 | 京阪官方數位票 | 2,160 日圓 | 本行程約比標準券＋地鐵單次貴 130 日圓，不選\nD3 市內交通 | 預設 ICOCA／單次票；若出發前已確定晚餐回道頓堀，第一趟地鐵前買 EEC | 兩趟約 480 日圓；四趟約 960 日圓；EEC 週末 620 日圓 | 2 趟用 ICOCA；早上確定 4 趟才買 EEC。晚餐臨時改地點，可續刷 ICOCA，不需為省票價先綁餐廳。\nD4 大阪城 | ICOCA／JR 單次票；去回各買一次 | JR 約 360 日圓來回 | JR 路線最簡單\nD4 HARUKA | D3 晚開啟 KLOOK 憑證，確認使用／兌換方式；主行程才啟用並完成指定席 | 1,900 日圓 | 首選；15:03／15:33 為現行參考\nICOCA | JR 標示 ICOCA 的售票機／窗口；一人一張 | 首次 2,000 日圓 | 含 500 日圓押金＋1,500 日圓可用餘額\n日本鐵路通票（Japan Rail Pass，JR Pass） | 官方網站／指定銷售通路 | 依 7／14／21 日方案 | 本團沒有多次新幹線或長途 JR；HARUKA＋京阪券＋ICOCA 較省，不買",
+          "text": "日期／票券 | 購買方法 | 每人參考價 | 本團結論\nD1 HARUKA | KLOOK 首選；依實際憑證判斷電子票／兌換券／取紙票，機場一般票為備案 | 1,900 日圓（2026/11/1 起官方優惠現行參考） | 首選；目標 21:25 左右班次\nD2 京阪京都、大阪觀光一日券 | 京阪官網數位票或 KLOOK；先看是直接 QR 還是換票 | 1,650 日圓 | 依本團指定購買；最新個別京阪車資合計約 1,200 日圓，一日券約多 450 日圓，主要買操作一致、可重搭與沿線優惠，本行程未必較單買便宜。\nD2 京阪＋Osaka Metro 版 | 京阪官方數位票 | 2,160 日圓 | 本行程約比標準券＋地鐵單次貴 130 日圓，不選\nD3 市內交通 | 預設 ICOCA／單次票；若出發前已確定晚餐回道頓堀，第一趟地鐵前買 EEC | 兩趟約 480 日圓；四趟約 960 日圓；EEC 週末 620 日圓 | 2 趟用 ICOCA；每趟 240 日圓時，3 趟起可比較 EEC，4 趟更划算。晚餐臨時改地點，可續刷 ICOCA，不需為省票價先綁餐廳。\nD4 大阪城 | ICOCA／JR 單次票；去回各買一次 | JR 約 360 日圓來回 | JR 路線最簡單\nD4 HARUKA | D3 晚開啟 KLOOK 憑證，確認使用／兌換方式；主行程才啟用並完成指定席 | 1,900 日圓 | 首選；15:03／15:33 為現行參考\nICOCA | JR 標示 ICOCA 的售票機／窗口；一人一張 | 首次 2,000 日圓 | 含 500 日圓押金＋1,500 日圓可用餘額\n日本鐵路通票（Japan Rail Pass，JR Pass） | 官方網站／指定銷售通路 | 依 7／14／21 日方案 | 本團沒有多次新幹線或長途 JR；HARUKA＋京阪券＋ICOCA 較省，不買",
           "columnCount": 4
         },
         {
@@ -1497,7 +1555,7 @@
         },
         {
           "type": "paragraph",
-          "html": "JR 西日本 HARUKA 現行站時刻表　<a href=\"https://timetable.jr-odekake.net/station-timetable/3162069001\" target=\"_blank\" rel=\"noopener noreferrer\">開啟官方查詢</a>　請選旅行指定日期；舊 PDF 只作歷史參考",
+          "html": "<strong>JR 西日本 HARUKA 現行站時刻表　</strong><a href=\"https://timetable.jr-odekake.net/station-timetable/3162069001\" target=\"_blank\" rel=\"noopener noreferrer\">開啟官方查詢</a>　請選旅行指定日期；舊 PDF 只作歷史參考",
           "text": "JR 西日本 HARUKA 現行站時刻表　開啟官方查詢　請選旅行指定日期；舊 PDF 只作歷史參考",
           "listItem": true
         },
@@ -1539,139 +1597,139 @@
         },
         {
           "type": "paragraph",
-          "html": "JNTO 日本旅遊安全與 Safety Tips　<a href=\"https://www.japan.travel/en/plan/emergencies/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；災害、醫療與緊急聯絡",
+          "html": "<strong>JNTO 日本旅遊安全與 Safety Tips　</strong><a href=\"https://www.japan.travel/en/plan/emergencies/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；災害、醫療與緊急聯絡",
           "text": "JNTO 日本旅遊安全與 Safety Tips　開啟連結　官方；災害、醫療與緊急聯絡",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "Payke 商品多語條碼說明　<a href=\"https://payke.co.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；購物輔助，選裝",
+          "html": "<strong>Payke 商品多語條碼說明　</strong><a href=\"https://payke.co.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；購物輔助，選裝",
           "text": "Payke 商品多語條碼說明　開啟連結　官方；購物輔助，選裝",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "心齋橋 BIG STEP｜THE SILVER BALL PLANET　<a href=\"https://big-step.co.jp/shop/detail/15\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；第三天雨天備案",
+          "html": "<strong>心齋橋 BIG STEP｜THE SILVER BALL PLANET　</strong><a href=\"https://big-step.co.jp/shop/detail/15\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；第三天雨天備案",
           "text": "心齋橋 BIG STEP｜THE SILVER BALL PLANET　開啟連結　官方；第三天雨天備案",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "燒肉 Kurumi 心齋橋本店　<a href=\"https://yakiniku-kurumi-shinsaibashi.com/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；第三天午餐追加備案",
+          "html": "<strong>燒肉 Kurumi 心齋橋本店　</strong><a href=\"https://yakiniku-kurumi-shinsaibashi.com/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；第三天午餐追加備案",
           "text": "燒肉 Kurumi 心齋橋本店　開啟連結　官方；第三天午餐追加備案",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "日本鐵路通票（Japan Rail Pass，JR Pass）　<a href=\"https://japanrailpass.net/zh/purchase/price/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；本團不購買",
+          "html": "<strong>日本鐵路通票（Japan Rail Pass，JR Pass）　</strong><a href=\"https://japanrailpass.net/zh/purchase/price/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；本團不購買",
           "text": "日本鐵路通票（Japan Rail Pass，JR Pass）　開啟連結　官方；本團不購買",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "可樂旅遊大阪自由行方案與航班　<a href=\"https://tour.colatour.com.tw/itinerary?TourDate=2027%2F02%2F04&amp;TourCode=XNO020404D77\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　早期公開產品頁；航班時間已由最新確認單取代",
+          "html": "<strong>可樂旅遊大阪自由行方案與航班　</strong><a href=\"https://tour.colatour.com.tw/itinerary?TourDate=2027%2F02%2F04&amp;TourCode=XNO020404D77\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　早期公開產品頁；航班時間已由最新確認單取代",
           "text": "可樂旅遊大阪自由行方案與航班　開啟連結　早期公開產品頁；航班時間已由最新確認單取代",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "AirAsia：台北－大阪航線改由馬來西亞亞洲航空（AK）營運｜<a href=\"https://support.airasia.com/s/article/airasia-taipei-osaka-routes-updates?language=en_GB\" target=\"_blank\" rel=\"noopener noreferrer\">https://support.airasia.com/s/article/airasia-taipei-osaka-routes-updates?language=en_GB</a>｜官方；原已購行李／餐點仍應逐項核對",
-          "text": "AirAsia：台北－大阪航線改由馬來西亞亞洲航空（AK）營運｜https://support.airasia.com/s/article/airasia-taipei-osaka-routes-updates?language=en_GB｜官方；原已購行李／餐點仍應逐項核對",
+          "html": "<strong>AirAsia：台北－大阪航線改由馬來西亞亞洲航空（AK）營運｜</strong><a href=\"https://support.airasia.com/s/article/airasia-taipei-osaka-routes-updates?language=en_GB\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>｜官方；原已購行李／餐點仍應逐項核對",
+          "text": "AirAsia：台北－大阪航線改由馬來西亞亞洲航空（AK）營運｜開啟連結｜官方；原已購行李／餐點仍應逐項核對",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "台北駐大阪經濟文化辦事處｜<a href=\"https://www.roc-taiwan.org/jposa/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.roc-taiwan.org/jposa/</a>｜日本境內電話 06-6227-8623；護照遺失與急難救助依官方最新指示",
-          "text": "台北駐大阪經濟文化辦事處｜https://www.roc-taiwan.org/jposa/｜日本境內電話 06-6227-8623；護照遺失與急難救助依官方最新指示",
+          "html": "<strong>台北駐大阪經濟文化辦事處｜</strong><a href=\"https://www.roc-taiwan.org/jposa/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>｜日本境內電話 06-6227-8623；護照遺失與急難救助依官方最新指示",
+          "text": "台北駐大阪經濟文化辦事處｜開啟連結｜日本境內電話 06-6227-8623；護照遺失與急難救助依官方最新指示",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "AirAsia：手提行李規則　<a href=\"https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；現行兩件合計 7 kg",
+          "html": "<strong>AirAsia：手提行李規則　</strong><a href=\"https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=en_GB\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；現行兩件合計 7 kg",
           "text": "AirAsia：手提行李規則　開啟連結　官方；現行兩件合計 7 kg",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "AirAsia：機場報到與自助掛行李　<a href=\"https://support.airasia.com/s/article/self-baggage-drop-and-check-in-counter\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；國際線櫃檯與 Bag Drop 時限",
+          "html": "<strong>AirAsia：機場報到與自助掛行李　</strong><a href=\"https://support.airasia.com/s/article/self-baggage-drop-and-check-in-counter\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；國際線櫃檯與 Bag Drop 時限",
           "text": "AirAsia：機場報到與自助掛行李　開啟連結　官方；國際線櫃檯與 Bag Drop 時限",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "AirAsia：如何預訂機上餐　<a href=\"https://support.airasia.com/s/article/How-do-I-pre-book-my-meal-en\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；大阪航線現行須在起飛 48 小時前完成",
+          "html": "<strong>AirAsia：如何預訂機上餐　</strong><a href=\"https://support.airasia.com/s/article/How-do-I-pre-book-my-meal-en\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；大阪航線現行須在起飛 48 小時前完成",
           "text": "AirAsia：如何預訂機上餐　開啟連結　官方；大阪航線現行須在起飛 48 小時前完成",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "AirAsia：電子設備與行動電源規則 <a href=\"https://support.airasia.com/s/article/AirAsia-Flights-Carriage-of-Portable-Electronic-Devices-PED\" target=\"_blank\" rel=\"noopener noreferrer\">官方最新規定</a>；每人最多 2 個、每個最高 100Wh、不可放頭頂行李櫃，機上禁用／禁充",
+          "html": "<strong>AirAsia：電子設備與行動電源規則 </strong><a href=\"https://support.airasia.com/s/article/AirAsia-Flights-Carriage-of-Portable-Electronic-Devices-PED\" target=\"_blank\" rel=\"noopener noreferrer\">官方最新規定</a>；每人最多 2 個、每個最高 100Wh、不可放頭頂行李櫃，機上禁用／禁充",
           "text": "AirAsia：電子設備與行動電源規則 官方最新規定；每人最多 2 個、每個最高 100Wh、不可放頭頂行李櫃，機上禁用／禁充",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "台灣防檢署：入境不買清單　<a href=\"https://www.aphia.gov.tw/ws.php?id=10719\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；肉類、新鮮水果與植物等限制",
+          "html": "<strong>台灣防檢署：入境不買清單　</strong><a href=\"https://www.aphia.gov.tw/ws.php?id=10719\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；肉類、新鮮水果與植物等限制",
           "text": "台灣防檢署：入境不買清單　開啟連結　官方；肉類、新鮮水果與植物等限制",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "關西機場第一航廈到車站路線圖　<a href=\"https://www.threads.com/@balara.go/post/DdLzxuxGmDx\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　使用者指定 Threads 原貼文；圖已放入第一天",
+          "html": "<strong>關西機場第一航廈到車站路線圖　</strong><a href=\"https://www.threads.com/@balara.go/post/DdLzxuxGmDx\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　使用者指定 Threads 原貼文；圖已放入第一天",
           "text": "關西機場第一航廈到車站路線圖　開啟連結　使用者指定 Threads 原貼文；圖已放入第一天",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "關西機場(KIX) 第一航廈國際線出境流程：<a href=\"https://www.kansai-airport.or.jp/node/66\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.kansai-airport.or.jp/node/66</a>",
-          "text": "關西機場(KIX) 第一航廈國際線出境流程：https://www.kansai-airport.or.jp/node/66",
+          "html": "<strong>關西機場(KIX) 第一航廈國際線出境流程：</strong><a href=\"https://www.kansai-airport.or.jp/node/66\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>",
+          "text": "關西機場(KIX) 第一航廈國際線出境流程：開啟連結",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "日本海關｜2026/11/1 起旅客退稅採 Refund Method：<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund.htm\" target=\"_blank\" rel=\"noopener noreferrer\">新制總覽</a>｜<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund/vjw.html\" target=\"_blank\" rel=\"noopener noreferrer\">VJW 線上手續</a>｜<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund/map.htm\" target=\"_blank\" rel=\"noopener noreferrer\">關西機場(KIX)終端／查驗區官方圖</a>；皆為官方最新資料",
+          "html": "<strong>日本海關｜2026/11/1 起旅客退稅採 Refund Method：</strong><a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund.htm\" target=\"_blank\" rel=\"noopener noreferrer\">新制總覽</a>｜<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund/vjw.html\" target=\"_blank\" rel=\"noopener noreferrer\">VJW 線上手續</a>｜<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund/map.htm\" target=\"_blank\" rel=\"noopener noreferrer\">關西機場(KIX)終端／查驗區官方圖</a>；皆為官方最新資料",
           "text": "日本海關｜2026/11/1 起旅客退稅採 Refund Method：新制總覽｜VJW 線上手續｜關西機場(KIX)終端／查驗區官方圖；皆為官方最新資料",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "臨空城 Premium Outlets｜官方營業時間與交通：<a href=\"https://www.premiumoutlets.co.jp/chs/rinku/access/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.premiumoutlets.co.jp/chs/rinku/access/</a>",
-          "text": "臨空城 Premium Outlets｜官方營業時間與交通：https://www.premiumoutlets.co.jp/chs/rinku/access/",
+          "html": "<strong>臨空城 Premium Outlets｜官方營業時間與交通：</strong><a href=\"https://www.premiumoutlets.co.jp/chs/rinku/access/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>",
+          "text": "臨空城 Premium Outlets｜官方營業時間與交通：開啟連結",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "臨空城 Premium Outlets｜置物櫃與大型行李寄放：<a href=\"https://www.premiumoutlets.co.jp/rinku/service/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.premiumoutlets.co.jp/rinku/service/</a>",
-          "text": "臨空城 Premium Outlets｜置物櫃與大型行李寄放：https://www.premiumoutlets.co.jp/rinku/service/",
+          "html": "<strong>臨空城 Premium Outlets｜置物櫃與大型行李寄放：</strong><a href=\"https://www.premiumoutlets.co.jp/rinku/service/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>",
+          "text": "臨空城 Premium Outlets｜置物櫃與大型行李寄放：開啟連結",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "行政院人事行政總處：2027 年辦公日曆與春節七天連假　<a href=\"https://www.dgpa.gov.tw/information?pid=12983&amp;uid=2\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；2/4–2/10 為七天連假",
+          "html": "<strong>行政院人事行政總處：2027 年辦公日曆與春節七天連假　</strong><a href=\"https://www.dgpa.gov.tw/information?pid=12983&amp;uid=2\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方；2/4–2/10 為七天連假",
           "text": "行政院人事行政總處：2027 年辦公日曆與春節七天連假　開啟連結　官方；2/4–2/10 為七天連假",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "京都市觀光協會：Kyoto Travel Congestion Forecast　<a href=\"https://global.kyoto.travel/en/comfort/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方壅塞預測與即時資訊；D2 當日上午再看",
+          "html": "<strong>京都市觀光協會：Kyoto Travel Congestion Forecast　</strong><a href=\"https://global.kyoto.travel/en/comfort/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　官方壅塞預測與即時資訊；D2 當日上午再看",
           "text": "京都市觀光協會：Kyoto Travel Congestion Forecast　開啟連結　官方壅塞預測與即時資訊；D2 當日上午再看",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "京都市官方旅遊指南：清水寺／東山舒適交通　<a href=\"https://kyoto.travel/en/getting-around/comfortable-access-to-higashiyama-kiyomizu-dera-temple/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　公車可能受壅塞與道路狀況延誤",
+          "html": "<strong>京都市官方旅遊指南：清水寺／東山舒適交通　</strong><a href=\"https://kyoto.travel/en/getting-around/comfortable-access-to-higashiyama-kiyomizu-dera-temple/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　公車可能受壅塞與道路狀況延誤",
           "text": "京都市官方旅遊指南：清水寺／東山舒適交通　開啟連結　公車可能受壅塞與道路狀況延誤",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "大阪城天守閣官方指南與 WEB 票　<a href=\"https://www.osakacastle.net/guide/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　D4 先購票並於 09:00 入場",
+          "html": "<strong>大阪城天守閣官方指南與 WEB 票　</strong><a href=\"https://www.osakacastle.net/guide/\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　D4 先購票並於 09:00 入場",
           "text": "大阪城天守閣官方指南與 WEB 票　開啟連結　D4 先購票並於 09:00 入場",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "日本觀光廳／國稅廳｜<a href=\"https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00054.html\" target=\"_blank\" rel=\"noopener noreferrer\">旅客退稅新制 Q&amp;A</a>｜<a href=\"https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Refund Method 制度資料</a>｜<a href=\"https://www.nta.go.jp/publication/pamph/kansetsu/kanko/index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">國際觀光旅客稅</a>；2026/7/1 起原則每次出境 3,000 日圓",
+          "html": "<strong>日本觀光廳／國稅廳｜</strong><a href=\"https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00054.html\" target=\"_blank\" rel=\"noopener noreferrer\">旅客退稅新制 Q&amp;A</a>｜<a href=\"https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Refund Method 制度資料</a>｜<a href=\"https://www.nta.go.jp/publication/pamph/kansetsu/kanko/index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">國際觀光旅客稅</a>；2026/7/1 起原則每次出境 3,000 日圓",
           "text": "日本觀光廳／國稅廳｜旅客退稅新制 Q&A｜Refund Method 制度資料｜國際觀光旅客稅；2026/7/1 起原則每次出境 3,000 日圓",
           "listItem": true
         }
@@ -1709,10 +1767,10 @@
           "headers": [
             "<strong>早餐<br></strong>家中先吃／車上簡餐",
             "<strong>午餐<br></strong>桃園國際機場第一航廈",
-            "<strong>晚餐<br></strong>AK 預購機上餐／自備；抵達後到便利商店簡單採買"
+            "<strong>晚餐<br></strong>桃園機場先用餐／預購 AK 機上餐；抵達後便利商店輕宵夜"
           ],
           "rows": [],
-          "text": "早餐\n家中先吃／車上簡餐 | 午餐\n桃園國際機場第一航廈 | 晚餐\nAK 預購機上餐／自備；抵達後到便利商店簡單採買",
+          "text": "早餐\n家中先吃／車上簡餐 | 午餐\n桃園國際機場第一航廈 | 晚餐\n桃園機場先用餐／預購 AK 機上餐；抵達後便利商店輕宵夜",
           "columnCount": 3
         }
       ]
@@ -1788,7 +1846,7 @@
             [
               "<strong>買卡後 5–10 分</strong>",
               "開啟 KLOOK 憑證／啟用 WEST QR／確認月台",
-              "逐張切換五張票，進站前才按 Use ticket。不要為追車卡在閘門；來不及就等下一班或改備案。"
+              "逐張確認五張票，已劃位的 WEST QR 須發車至少 3 分鐘前啟用；本團提早 15–20 分鐘操作再進閘。趕不上先依票規改訂，不拆隊追車。"
             ],
             [
               "<strong>約 21:25 起｜下一班可搭</strong>",
@@ -1797,8 +1855,8 @@
             ],
             [
               "<strong>抵達大阪後 15–20 分</strong>",
-              "大阪站梅北地下月台 → 飯店 9F",
-              "拖行李、等電梯與找路抓 15–20 分；跟『うめきた地下口／Grand Front／LINKS UMEDA』。"
+              "大阪站地下月台 → 飯店 9F",
+              "現行 HARUKA 北上抵達大阪通常為地下 24 號月台，當日看板優先。拖行李、等電梯與找路留 15–20 分；跟梅北地下口／Grand Front／LINKS 指標。"
             ],
             [
               "<strong>抵達飯店後 20–25 分</strong>",
@@ -1811,7 +1869,7 @@
               "只在飯店樓下便利商店快速買飯糰、三明治、熱食與飲料；不再排餐廳。最晚抵達時直接買最簡單餐點，盥洗後休息。"
             ]
           ],
-          "text": "時間 | 安排 | 交通／第一次去日本的操作提示\n07:30（最晚） | 出發住家集合、出發 | 預約接送車已預訂；07:30 於預約地點上車， ×5位。06:30 先看春節路況；若必須改 07:00，先由主聯絡人取得接送業者確認，不可自行更改。上車前清點護照與行李。\n07:30–10:30 | 出發住家 → 桃園國際機場第一航廈 | 國道約 2.5–3 小時；春節車流另留緩衝。途中休息控制 15–20 分。接送業者 聯絡電話另存私人確認單；導航預估抵達持續延後時，立即通知全團並確認機場下車點。\n10:30–12:20 | 第一航廈集合、午餐與行李整理 | 春節機場排隊可能提前形成；到站先看 AK176 櫃檯區與航班狀態，再午餐。12:20 準時回到櫃檯區，不因逛店延後。\n12:20–13:10 | 排隊、取得登機證、託運行李 | AK 國際線櫃檯預估約 12:40 開；最新確認單要求 13:10 前報到。逐人用護照與團體訂位資料辦理，不壓最後截止。\n13:10–14:10 | 安檢、出境審查、步行至登機門 | 行動電源留手提；通過安檢後立刻看螢幕確認登機門與步行時間。\n14:10–15:20 | 抵達登機門、候機與登機 | 最晚 15:10 在登機門；現行約起飛前 20 分鐘（15:20）關門。登機證、看板與廣播優先。\n15:40–19:30 | AK176 桃園國際機場(TPE) 第一航廈 → 關西機場(KIX) 第一航廈 | 機上餐依訂單；日本比台灣快 1 小時。降落前準備護照與最新訪日旅客網路服務（Visit Japan Web，VJW）QR Code。\n19:30 | AK176 抵達關西機場(KIX) | 先跟『Arrivals／入国』，不可在空橋停留拍照；手機切換日本時間。\n19:30–約 21:00 | 入境、指紋／拍照、提領行李、海關 | 五人第一次入境以 90 分鐘為基準，尖峰抓到 120 分鐘。每人備護照＋最新 VJW QR；行李未到先在轉盤附近辦 PIR，不離開提領區。過海關再清點 5 人與全部行李。\n完成海關後 10–15 分 | 步行至 JR 關西機場站 | 第一航廈 1F 搭電梯／手扶梯上 2F，過聯絡橋約 8–12 分；找藍色 JR，不進橘色南海。五人在大廳集合完成才一起移動。\n優先 10–15 分 | 購買 ICOCA 實體卡（5 人各 1 張） | JR 關西機場站閘門外找有 ICOCA 標誌的售票機 → 切繁體中文 →『購買 ICOCA』。每人用日圓現金 2,000 日圓；其中 1,500 日圓可用、500 日圓為押金，信用卡不可用。五人可分兩台機操作，取卡後立即分人保管。若距可搭 HARUKA 不足 20 分鐘或排隊過長，先搭車，抵達 JR 大阪站後再買；仍未買到，D2 不提早離店，先用單次票到淀屋橋，D3 再於 Osaka Metro 梅田站粉紅色售票機購買。\n買卡後 5–10 分 | 開啟 KLOOK 憑證／啟用 WEST QR／確認月台 | 逐張切換五張票，進站前才按 Use ticket。不要為追車卡在閘門；來不及就等下一班或改備案。\n約 21:25 起｜下一班可搭 | HARUKA 關西機場站 → JR 大阪站 | 以 2027 當日班表與票面為準；21:25 時間不足就改 22:16（現行末班參考）。若也趕不上，改巴士備案，不拆隊追車。現行 21:25 約 22:10 抵達大阪站。\n抵達大阪後 15–20 分 | 大阪站梅北地下月台 → 飯店 9F | 拖行李、等電梯與找路抓 15–20 分；跟『うめきた地下口／Grand Front／LINKS UMEDA』。\n抵達飯店後 20–25 分 | 入住 | 自動入住機可切中文；核對兩房、5 份早餐、房卡與退房時間。住宿稅若未含，現場另付；每人 3 晚先預留最高 1,500 日圓。\n入住後 20–25 分 | 便利商店簡單採買、回房休息 | 只在飯店樓下便利商店快速買飯糰、三明治、熱食與飲料；不再排餐廳。最晚抵達時直接買最簡單餐點，盥洗後休息。",
+          "text": "時間 | 安排 | 交通／第一次去日本的操作提示\n07:30（最晚） | 出發住家集合、出發 | 預約接送車已預訂；07:30 於預約地點上車， ×5位。06:30 先看春節路況；若必須改 07:00，先由主聯絡人取得接送業者確認，不可自行更改。上車前清點護照與行李。\n07:30–10:30 | 出發住家 → 桃園國際機場第一航廈 | 國道約 2.5–3 小時；春節車流另留緩衝。途中休息控制 15–20 分。接送業者 聯絡電話另存私人確認單；導航預估抵達持續延後時，立即通知全團並確認機場下車點。\n10:30–12:20 | 第一航廈集合、午餐與行李整理 | 春節機場排隊可能提前形成；到站先看 AK176 櫃檯區與航班狀態，再午餐。12:20 準時回到櫃檯區，不因逛店延後。\n12:20–13:10 | 排隊、取得登機證、託運行李 | AK 國際線櫃檯預估約 12:40 開；最新確認單要求 13:10 前報到。逐人用護照與團體訂位資料辦理，不壓最後截止。\n13:10–14:10 | 安檢、出境審查、步行至登機門 | 行動電源留手提；通過安檢後立刻看螢幕確認登機門與步行時間。\n14:10–15:20 | 抵達登機門、候機與登機 | 最晚 15:10 在登機門；現行約起飛前 20 分鐘（15:20）關門。登機證、看板與廣播優先。\n15:40–19:30 | AK176 桃園國際機場(TPE) 第一航廈 → 關西機場(KIX) 第一航廈 | 機上餐依訂單；日本比台灣快 1 小時。降落前準備護照與最新訪日旅客網路服務（Visit Japan Web，VJW）QR Code。\n19:30 | AK176 抵達關西機場(KIX) | 先跟『Arrivals／入国』，不可在空橋停留拍照；手機切換日本時間。\n19:30–約 21:00 | 入境、指紋／拍照、提領行李、海關 | 五人第一次入境以 90 分鐘為基準，尖峰抓到 120 分鐘。每人備護照＋最新 VJW QR；行李未到先在轉盤附近辦 PIR，不離開提領區。過海關再清點 5 人與全部行李。\n完成海關後 10–15 分 | 步行至 JR 關西機場站 | 第一航廈 1F 搭電梯／手扶梯上 2F，過聯絡橋約 8–12 分；找藍色 JR，不進橘色南海。五人在大廳集合完成才一起移動。\n優先 10–15 分 | 購買 ICOCA 實體卡（5 人各 1 張） | JR 關西機場站閘門外找有 ICOCA 標誌的售票機 → 切繁體中文 →『購買 ICOCA』。每人用日圓現金 2,000 日圓；其中 1,500 日圓可用、500 日圓為押金，信用卡不可用。五人可分兩台機操作，取卡後立即分人保管。若距可搭 HARUKA 不足 20 分鐘或排隊過長，先搭車，抵達 JR 大阪站後再買；仍未買到，D2 不提早離店，先用單次票到淀屋橋，D3 再於 Osaka Metro 梅田站粉紅色售票機購買。\n買卡後 5–10 分 | 開啟 KLOOK 憑證／啟用 WEST QR／確認月台 | 逐張確認五張票，已劃位的 WEST QR 須發車至少 3 分鐘前啟用；本團提早 15–20 分鐘操作再進閘。趕不上先依票規改訂，不拆隊追車。\n約 21:25 起｜下一班可搭 | HARUKA 關西機場站 → JR 大阪站 | 以 2027 當日班表與票面為準；21:25 時間不足就改 22:16（現行末班參考）。若也趕不上，改巴士備案，不拆隊追車。現行 21:25 約 22:10 抵達大阪站。\n抵達大阪後 15–20 分 | 大阪站地下月台 → 飯店 9F | 現行 HARUKA 北上抵達大阪通常為地下 24 號月台，當日看板優先。拖行李、等電梯與找路留 15–20 分；跟梅北地下口／Grand Front／LINKS 指標。\n抵達飯店後 20–25 分 | 入住 | 自動入住機可切中文；核對兩房、5 份早餐、房卡與退房時間。住宿稅若未含，現場另付；每人 3 晚先預留最高 1,500 日圓。\n入住後 20–25 分 | 便利商店簡單採買、回房休息 | 只在飯店樓下便利商店快速買飯糰、三明治、熱食與飲料；不再排餐廳。最晚抵達時直接買最簡單餐點，盥洗後休息。",
           "columnCount": 3
         }
       ]
@@ -1877,8 +1935,8 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "完成入境與海關後才離開管制區；先在抵達大廳固定位置清點 5 人、5 本護照、託運行李件數。",
-          "text": "完成入境與海關後才離開管制區；先在抵達大廳固定位置清點 5 人、5 本護照、託運行李件數。",
+          "html": "完成入境與海關後才離開管制區，先清點 5 人、5 本護照與行李。要用 VJW 線上持出確認者，入境後補登入國許可印／貼紙資訊；不熟手機者可於 D4 改用海關終端。",
+          "text": "完成入境與海關後才離開管制區，先清點 5 人、5 本護照與行李。要用 VJW 線上持出確認者，入境後補登入國許可印／貼紙資訊；不熟手機者可於 D4 改用海關終端。",
           "listItem": true
         },
         {
@@ -1914,10 +1972,10 @@
         {
           "type": "table",
           "headers": [
-            "操作影片　2026 關西機場入境／WEST QR／HARUKA 攻略：<a href=\"https://www.youtube.com/watch?v=rsdzhVMTTuk\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=rsdzhVMTTuk</a>　重點章節約從 4:44 找鐵路、6:11 WEST QR、12:24 HARUKA。"
+            "操作影片　2026 關西機場入境／WEST QR／HARUKA 攻略：<a href=\"https://www.youtube.com/watch?v=rsdzhVMTTuk\" target=\"_blank\" rel=\"noopener noreferrer\">開啟連結</a>　重點章節約從 4:44 找鐵路、6:11 WEST QR、12:24 HARUKA。"
           ],
           "rows": [],
-          "text": "操作影片　2026 關西機場入境／WEST QR／HARUKA 攻略：https://www.youtube.com/watch?v=rsdzhVMTTuk　重點章節約從 4:44 找鐵路、6:11 WEST QR、12:24 HARUKA。",
+          "text": "操作影片　2026 關西機場入境／WEST QR／HARUKA 攻略：開啟連結　重點章節約從 4:44 找鐵路、6:11 WEST QR、12:24 HARUKA。",
           "columnCount": 1
         }
       ]
@@ -1946,8 +2004,8 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "2026/12/7 重查票價與官方查詢入口；下表班次仍是 2026 年 11 月號規劃參考，不是 2027/2 指定日承諾。請選 2/4、2/7 查詢；購買與劃位時點見目錄後行前提醒。",
-          "text": "2026/12/7 重查票價與官方查詢入口；下表班次仍是 2026 年 11 月號規劃參考，不是 2027/2 指定日承諾。請選 2/4、2/7 查詢；購買與劃位時點見目錄後行前提醒。"
+          "html": "2026/12/22 重查票價、預約規則與官方入口；下表為現行規劃參考，不是 2027/2 指定日承諾。劃位時請選 2/4、2/7 再查；購買與劃位時點見目錄後提醒。",
+          "text": "2026/12/22 重查票價、預約規則與官方入口；下表為現行規劃參考，不是 2027/2 指定日承諾。劃位時請選 2/4、2/7 再查；購買與劃位時點見目錄後提醒。"
         },
         {
           "type": "table",
@@ -2018,14 +2076,20 @@
         },
         {
           "type": "paragraph",
-          "html": "若憑證明載使用動態 QR，截圖／列印通常不能代替即時畫面；主控手機保持網路、電量至少 50%，同行者保留訂單截圖作查詢，不拿截圖直接過閘。",
-          "text": "若憑證明載使用動態 QR，截圖／列印通常不能代替即時畫面；主控手機保持網路、電量至少 50%，同行者保留訂單截圖作查詢，不拿截圖直接過閘。",
+          "html": "WEST QR 須即時 QR，截圖／列印不能進閘。已劃位的五張票，須在發車至少 3 分鐘前各按 Use ticket，否則座位自動取消；本團提前 15–20 分鐘準備，不以 3 分鐘作到站目標。主控手機保持網路與電量。",
+          "text": "WEST QR 須即時 QR，截圖／列印不能進閘。已劃位的五張票，須在發車至少 3 分鐘前各按 Use ticket，否則座位自動取消；本團提前 15–20 分鐘準備，不以 3 分鐘作到站目標。主控手機保持網路與電量。",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "需要啟用、兌換或指定席的票，請在到閘門前完成；實際截止時間依 KLOOK 憑證／JR 畫面。D1 可自 2027/1/4、D4 可自 2027/1/7 日本時間 10:00 起確認官方班次與指定席；KLOOK 開放時間仍依該筆商品規則。",
-          "text": "需要啟用、兌換或指定席的票，請在到閘門前完成；實際截止時間依 KLOOK 憑證／JR 畫面。D1 可自 2027/1/4、D4 可自 2027/1/7 日本時間 10:00 起確認官方班次與指定席；KLOOK 開放時間仍依該筆商品規則。",
+          "html": "先辨識憑證種類：WEST QR 指定席為乘車前 30 天起可預約，去程 1/5、回程 1/8（以憑證可選日期為準，不寫固定時刻）。JR-WEST ONLINE 取紙票才是前月同日日本 10:00：去程 1/4、回程 1/7。KLOOK 開放與票種依商品頁。",
+          "text": "先辨識憑證種類：WEST QR 指定席為乘車前 30 天起可預約，去程 1/5、回程 1/8（以憑證可選日期為準，不寫固定時刻）。JR-WEST ONLINE 取紙票才是前月同日日本 10:00：去程 1/4、回程 1/7。KLOOK 開放與票種依商品頁。",
+          "listItem": true
+        },
+        {
+          "type": "paragraph",
+          "html": "預計趕不上時，在發車前依票券規則改訂。WEST QR 誤車後原指定席失效，當日可搭後續自由席；再要指定席須另購指定席特急券，不能假設免費重劃。",
+          "text": "預計趕不上時，在發車前依票券規則改訂。WEST QR 誤車後原指定席失效，當日可搭後續自由席；再要指定席須另購指定席特急券，不能假設免費重劃。",
           "listItem": true
         },
         {
@@ -2054,8 +2118,8 @@
         },
         {
           "type": "paragraph",
-          "html": "<a href=\"https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/\" target=\"_blank\" rel=\"noopener noreferrer\">HARUKA 優惠適用與購買規則</a>",
-          "text": "HARUKA 優惠適用與購買規則"
+          "html": "<a href=\"https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/\" target=\"_blank\" rel=\"noopener noreferrer\">HARUKA 優惠適用與購買規則</a>　<a href=\"https://www.westjr.co.jp/global/en/ticket/westqr/userguide/\" target=\"_blank\" rel=\"noopener noreferrer\">WEST QR 官方劃位／啟用規則</a>",
+          "text": "HARUKA 優惠適用與購買規則　WEST QR 官方劃位／啟用規則"
         }
       ]
     },
@@ -2076,7 +2140,7 @@
             [
               "<strong>利木津巴士</strong>",
               "關西機場(KIX) T1 1F 第 5 號乘車處 → 阪急三番街；下車再步行約 8–12 分回飯店",
-              "約 50–70 分／1,800 日圓",
+              "普通約 50–70 分／1,800 日圓；翌日 00:15 深夜班現列 2,700 日圓、原則限無現金支付",
               "JR 停駛或 HARUKA 等候過久時用；先到先上、不預約，先確認五人能否同班與當班停靠站"
             ],
             [
@@ -2092,7 +2156,7 @@
               "深夜、停駛或身體不適；5 人和行李可能需 2 車／大型車"
             ]
           ],
-          "text": "方案 | 上／下車 | 約時／每人費用 | 什麼時候選\n利木津巴士 | 關西機場(KIX) T1 1F 第 5 號乘車處 → 阪急三番街；下車再步行約 8–12 分回飯店 | 約 50–70 分／1,800 日圓 | JR 停駛或 HARUKA 等候過久時用；先到先上、不預約，先確認五人能否同班與當班停靠站\n南海＋Metro | 關西空港→難波→梅田 | 約 65–85 分／約 1,200–1,800 日圓 | HARUKA 結束後仍有車；需轉車搬行李，不優先\n機場計程車 | 關西機場(KIX) → 飯店 | 約 60–90 分／約 20,000–28,000 日圓每車，另有高速費 | 深夜、停駛或身體不適；5 人和行李可能需 2 車／大型車",
+          "text": "方案 | 上／下車 | 約時／每人費用 | 什麼時候選\n利木津巴士 | 關西機場(KIX) T1 1F 第 5 號乘車處 → 阪急三番街；下車再步行約 8–12 分回飯店 | 普通約 50–70 分／1,800 日圓；翌日 00:15 深夜班現列 2,700 日圓、原則限無現金支付 | JR 停駛或 HARUKA 等候過久時用；先到先上、不預約，先確認五人能否同班與當班停靠站\n南海＋Metro | 關西空港→難波→梅田 | 約 65–85 分／約 1,200–1,800 日圓 | HARUKA 結束後仍有車；需轉車搬行李，不優先\n機場計程車 | 關西機場(KIX) → 飯店 | 約 60–90 分／約 20,000–28,000 日圓每車，另有高速費 | 深夜、停駛或身體不適；5 人和行李可能需 2 車／大型車",
           "columnCount": 4
         },
         {
@@ -2103,14 +2167,14 @@
         },
         {
           "type": "paragraph",
-          "html": "抵達第一航廈 1F 後不要上 2F 鐵路，跟 Airport Limousine／リムジンバス 到室外售票區。售票機切繁中，目的地選大阪站前／梅田。",
-          "text": "抵達第一航廈 1F 後不要上 2F 鐵路，跟 Airport Limousine／リムジンバス 到室外售票區。售票機切繁中，目的地選大阪站前／梅田。",
+          "html": "第一航廈 1F 跟 Airport Limousine／リムジンバス 到第 5 號乘車處。大阪站前線現支援相容信用卡／手機感應支付單程；想買紙票則於售票機選大阪站前／梅田。不要買票後又重複感應扣款。",
+          "text": "第一航廈 1F 跟 Airport Limousine／リムジンバス 到第 5 號乘車處。大阪站前線現支援相容信用卡／手機感應支付單程；想買紙票則於售票機選大阪站前／梅田。不要買票後又重複感應扣款。",
           "listItem": true
         },
         {
           "type": "paragraph",
-          "html": "大阪站前線成人單程 1,800 日圓；雙向不接受座位預約，預購票不保留座位。滿座須等下一班。",
-          "text": "大阪站前線成人單程 1,800 日圓；雙向不接受座位預約，預購票不保留座位。滿座須等下一班。",
+          "html": "普通單程 1,800 日圓；現行晚班參考為 22:35、23:00、23:20、23:45。另有翌日 00:15 深夜班，約 01:13 到阪急三番街，成人 2,700 日圓、原則限無現金支付；普通票不能直接當深夜票。雙向不預約，先問五人能否同班，2027/2 再查班表。",
+          "text": "普通單程 1,800 日圓；現行晚班參考為 22:35、23:00、23:20、23:45。另有翌日 00:15 深夜班，約 01:13 到阪急三番街，成人 2,700 日圓、原則限無現金支付；普通票不能直接當深夜票。雙向不預約，先問五人能否同班，2027/2 再查班表。",
           "listItem": true
         },
         {
@@ -2121,8 +2185,8 @@
         },
         {
           "type": "paragraph",
-          "html": "晚班優先在阪急三番街下車，步行約 8–12 分回飯店；飯店站僅供下車。逐班依 <a href=\"https://www.kate.co.jp/timetable/detail/UM\" target=\"_blank\" rel=\"noopener noreferrer\">官方時刻表</a> 核對停靠。",
-          "text": "晚班優先在阪急三番街下車，步行約 8–12 分回飯店；飯店站僅供下車。逐班依 官方時刻表 核對停靠。",
+          "html": "晚班優先在阪急三番街下車，步行約 8–12 分回飯店；飯店站僅供下車。逐班依 <a href=\"https://www.kate.co.jp/timetable/detail/UM\" target=\"_blank\" rel=\"noopener noreferrer\">官方時刻表</a> 核對停靠。　<a href=\"https://www.kate.co.jp/info/detail/664\" target=\"_blank\" rel=\"noopener noreferrer\">感應支付公告</a>　<a href=\"https://www.kate.co.jp/info/detail/625\" target=\"_blank\" rel=\"noopener noreferrer\">深夜班票價／支付</a>",
+          "text": "晚班優先在阪急三番街下車，步行約 8–12 分回飯店；飯店站僅供下車。逐班依 官方時刻表 核對停靠。　感應支付公告　深夜班票價／支付",
           "listItem": true
         }
       ]
@@ -2303,12 +2367,12 @@
         {
           "type": "table",
           "headers": [
-            "<strong>早餐<br>07:00–07:50｜飯店 9F CUÓCA</strong>",
+            "<strong>早餐<br>07:00–07:45｜飯店 9F CUÓCA</strong>",
             "<strong>午餐<br></strong>京うな和／一寸法師等",
             "<strong>晚餐<br></strong>全員一起吃大阪燒（きじ為首選）；飯後空中庭園(選去)／附近採買／直接回飯店"
           ],
           "rows": [],
-          "text": "早餐\n07:00–07:50｜飯店 9F CUÓCA | 午餐\n京うな和／一寸法師等 | 晚餐\n全員一起吃大阪燒（きじ為首選）；飯後空中庭園(選去)／附近採買／直接回飯店",
+          "text": "早餐\n07:00–07:45｜飯店 9F CUÓCA | 午餐\n京うな和／一寸法師等 | 晚餐\n全員一起吃大阪燒（きじ為首選）；飯後空中庭園(選去)／附近採買／直接回飯店",
           "columnCount": 3
         }
       ]
@@ -2339,7 +2403,7 @@
             [
               "<strong>約 08:35–09:25</strong>",
               "淀屋橋 KH01 → 伏見稻荷 KH34",
-              "搭當時合適列車；京阪特急到丹波橋 KH30，轉準急／普通。2027 班次未公布，不硬追特定一班。"
+              "搭當時合適列車；京阪特急到丹波橋 KH30，轉準急／普通。2027 指定日班次仍須行前核對，不硬追特定一班。"
             ],
             [
               "<strong>09:25–09:35</strong>",
@@ -2417,7 +2481,7 @@
               "D2 步行量最大，回房後報平安，不再追加深夜行程。"
             ]
           ],
-          "text": "時間 | 安排 | 交通／操作\n08:00–08:12 | 飯店 9F → Osaka Metro 梅田 M16 | 07:55 在 9F 大廳集合，08:00 離店；搭電梯下樓後步行至御堂筋線閘門／月台，含找路抓 10–12 分。\n08:12–08:35 | 梅田 M16 → 淀屋橋 M17 → 京阪 KH01 | 地鐵候車＋乘車約 6–10 分；下車步行 5–8 分，再留時間讓五人開啟京阪數位票、找 QR 閘門與整隊。\n約 08:35–09:25 | 淀屋橋 KH01 → 伏見稻荷 KH34 | 搭當時合適列車；京阪特急到丹波橋 KH30，轉準急／普通。2027 班次未公布，不硬追特定一班。\n09:25–09:35 | 伏見稻荷站 → 大社入口 | 步行約 5–8 分；入口鳥居外先確認集合點，查看京都壅塞預測／即時資訊。\n09:35–11:25 | 伏見稻荷大社 | 春節旅客期只走千本鳥居至奧社奉拜所附近即回，停留約 110 分，不攻山頂；狹窄鳥居路徑不佔位久拍、不大聲喧嘩、不坐地或邊走邊吃，人潮過密就提早折返。\n11:25–11:35 | 大社入口 → 伏見稻荷站 | 沿原路步行約 5–8 分；離開前再看一次清水／祇園壅塞狀況，進站前清點 5 人。\n11:35–11:55 | 伏見稻荷 KH34 → 清水五条 KH38 | 準急／普通含候車約 15–20 分；出站與找計程車再抓 5 分。\n11:55–12:20 | 清水五条 → 清水寺午餐區 | 首選 2 台計程車：排隊、上車與車程抓 15–25 分。公車受車內與道路壅塞影響，只作備案；步行上坡不勉強兩位 50+ 團員。\n12:20–13:20 | 午餐 | 京うな和／一寸法師等；5 人可拆 2＋3。未預約店候位超過 30 分就換店，不讓午餐拖到主要景點。\n13:20–16:20 | 清水寺 → 三年坂 → 二年坂 → 八坂神社 | 步行約 2.5–3 公里，含參觀、坡道、拍照與休息；一路向北下坡。人潮過密或路滑時刪石塀小路，先顧腳力。\n16:20–16:40 | 八坂神社 → 祇園四条 KH39 | 步行約 12–18 分；風雪、腳痛或人流難走時搭短程計程車。\n約 16:40–17:40 | 祇園四条 → 淀屋橋 | 京阪特急直達；含候車約 50–60 分。逢週五晚間通勤時段，先上車、不為同排座位擋門。\n17:40–18:10 | 淀屋橋 → 梅田 Sky Building B1 | Osaka Metro 淀屋橋 M17 → 梅田 M16，再步行至滝見小路；候車、乘車與步行抓 25–30 分。\n18:10–19:50 | 全員晚餐：大阪燒 | きじ為首選；現行 11:30–21:30、週四休，本團週五可行，但仍須當日重查。含候位抓約 100 分，5 人可能拆 2＋3；候位超過 45 分鐘或預估 19:50 前無法吃完，立即改附近可接待 5 人的大阪燒店。\n19:50–21:10 | 飯後安排：空中庭園(選去)／附近採買／直接回飯店 | 只選一項；天候差、排隊長或腳累就採買／回飯店。選空中庭園者先看當日風雪、排隊與最終入場時間。\n21:10–21:15 | 各分流結束、回報位置 | 群組回報目前店名／樓層與預計回房時間；需要一起走者約定 JR 大阪站或飯店 9F。\n21:15–21:30 | 返回飯店 | 從各分流點步行約 10–25 分；雨雪、腳痛或購物袋重時改短程計程車。若未去空中庭園，可提早回房休息。\n21:45 前 | 全員安全回報 | D2 步行量最大，回房後報平安，不再追加深夜行程。",
+          "text": "時間 | 安排 | 交通／操作\n08:00–08:12 | 飯店 9F → Osaka Metro 梅田 M16 | 07:55 在 9F 大廳集合，08:00 離店；搭電梯下樓後步行至御堂筋線閘門／月台，含找路抓 10–12 分。\n08:12–08:35 | 梅田 M16 → 淀屋橋 M17 → 京阪 KH01 | 地鐵候車＋乘車約 6–10 分；下車步行 5–8 分，再留時間讓五人開啟京阪數位票、找 QR 閘門與整隊。\n約 08:35–09:25 | 淀屋橋 KH01 → 伏見稻荷 KH34 | 搭當時合適列車；京阪特急到丹波橋 KH30，轉準急／普通。2027 指定日班次仍須行前核對，不硬追特定一班。\n09:25–09:35 | 伏見稻荷站 → 大社入口 | 步行約 5–8 分；入口鳥居外先確認集合點，查看京都壅塞預測／即時資訊。\n09:35–11:25 | 伏見稻荷大社 | 春節旅客期只走千本鳥居至奧社奉拜所附近即回，停留約 110 分，不攻山頂；狹窄鳥居路徑不佔位久拍、不大聲喧嘩、不坐地或邊走邊吃，人潮過密就提早折返。\n11:25–11:35 | 大社入口 → 伏見稻荷站 | 沿原路步行約 5–8 分；離開前再看一次清水／祇園壅塞狀況，進站前清點 5 人。\n11:35–11:55 | 伏見稻荷 KH34 → 清水五条 KH38 | 準急／普通含候車約 15–20 分；出站與找計程車再抓 5 分。\n11:55–12:20 | 清水五条 → 清水寺午餐區 | 首選 2 台計程車：排隊、上車與車程抓 15–25 分。公車受車內與道路壅塞影響，只作備案；步行上坡不勉強兩位 50+ 團員。\n12:20–13:20 | 午餐 | 京うな和／一寸法師等；5 人可拆 2＋3。未預約店候位超過 30 分就換店，不讓午餐拖到主要景點。\n13:20–16:20 | 清水寺 → 三年坂 → 二年坂 → 八坂神社 | 步行約 2.5–3 公里，含參觀、坡道、拍照與休息；一路向北下坡。人潮過密或路滑時刪石塀小路，先顧腳力。\n16:20–16:40 | 八坂神社 → 祇園四条 KH39 | 步行約 12–18 分；風雪、腳痛或人流難走時搭短程計程車。\n約 16:40–17:40 | 祇園四条 → 淀屋橋 | 京阪特急直達；含候車約 50–60 分。逢週五晚間通勤時段，先上車、不為同排座位擋門。\n17:40–18:10 | 淀屋橋 → 梅田 Sky Building B1 | Osaka Metro 淀屋橋 M17 → 梅田 M16，再步行至滝見小路；候車、乘車與步行抓 25–30 分。\n18:10–19:50 | 全員晚餐：大阪燒 | きじ為首選；現行 11:30–21:30、週四休，本團週五可行，但仍須當日重查。含候位抓約 100 分，5 人可能拆 2＋3；候位超過 45 分鐘或預估 19:50 前無法吃完，立即改附近可接待 5 人的大阪燒店。\n19:50–21:10 | 飯後安排：空中庭園(選去)／附近採買／直接回飯店 | 只選一項；天候差、排隊長或腳累就採買／回飯店。選空中庭園者先看當日風雪、排隊與最終入場時間。\n21:10–21:15 | 各分流結束、回報位置 | 群組回報目前店名／樓層與預計回房時間；需要一起走者約定 JR 大阪站或飯店 9F。\n21:15–21:30 | 返回飯店 | 從各分流點步行約 10–25 分；雨雪、腳痛或購物袋重時改短程計程車。若未去空中庭園，可提早回房休息。\n21:45 前 | 全員安全回報 | D2 步行量最大，回房後報平安，不再追加深夜行程。",
           "columnCount": 3
         },
         {
@@ -2693,16 +2757,16 @@
             "<strong>集合<br>08:00｜飯店早餐後離店</strong>",
             "<strong>主交通<br>預設 ICOCA｜兩趟約 480 日圓</strong>",
             "<strong>人潮<br>初一＋週六｜熱門店設定最晚離開時間</strong>",
-            "<strong>決策</strong><br>全日四趟時比較 EEC"
+            "<strong>決策</strong><br>加搭時比較 EEC；三趟起可比"
           ],
           "rows": [
             [
-              "<strong>早餐<br>飯店 9F CUÓCA（固定）</strong>",
+              "<strong>早餐<br>07:00–07:45｜飯店 9F CUÓCA</strong>",
               "<strong>午餐(選去)<br>原選項／明治軒／今井／附近餐廳</strong>",
               "<strong>晚餐(選去)<br>LINKS 8F／梅田附近／道頓堀支線</strong>"
             ]
           ],
-          "text": "集合\n08:00｜飯店早餐後離店 | 主交通\n預設 ICOCA｜兩趟約 480 日圓 | 人潮\n初一＋週六｜熱門店設定最晚離開時間 | 決策\n全日四趟時比較 EEC\n早餐\n飯店 9F CUÓCA（固定） | 午餐(選去)\n原選項／明治軒／今井／附近餐廳 | 晚餐(選去)\nLINKS 8F／梅田附近／道頓堀支線",
+          "text": "集合\n08:00｜飯店早餐後離店 | 主交通\n預設 ICOCA｜兩趟約 480 日圓 | 人潮\n初一＋週六｜熱門店設定最晚離開時間 | 決策\n加搭時比較 EEC；三趟起可比\n早餐\n07:00–07:45｜飯店 9F CUÓCA | 午餐(選去)\n原選項／明治軒／今井／附近餐廳 | 晚餐(選去)\nLINKS 8F／梅田附近／道頓堀支線",
           "columnCount": 4
         }
       ]
@@ -2724,7 +2788,7 @@
             [
               "<strong>08:00–09:30</strong>",
               "飯店 → Glico Sign／道頓堀",
-              "08:00 出發；館方券同時申領",
+              "08:00 出發；需券時同步申領",
               "商店尚未開，不追購物"
             ],
             [
@@ -2752,7 +2816,7 @@
               "可飯店樓下／梅田附近；回道頓堀者不加唐吉訶德"
             ]
           ],
-          "text": "時間區塊 | 主線 | 一定做到 | 可刪／可分流\n08:00–09:30 | 飯店 → Glico Sign／道頓堀 | 08:00 出發；館方券同時申領 | 商店尚未開，不追購物\n09:30–13:10 | 大丸／PARCO → HANDS → 午餐 | 11:40 下樓；約 12:00 用餐，13:10 離開商圈 | 餐廳都選去；候位逾 15–20 分換店，可分桌\n13:10–14:20 | 回梅田 → SOUTH；神社恢復後才繞行 | 御守 12/6 起缺貨停授，再開未定；當早重查 | 未恢復：直接 SOUTH／休息，不為御守等補貨\n14:20–18:55 | LUCUA SOUTH 三店 → LINKS／Harves 超市 → 飯店 | 18:40 超市回報；18:55 飯店集合 | UNIQLO、Yodobashi、3COINS 改自由分流，不要求全團逐店完成\n18:55–21:50 | 晚餐店家(選去) → 採買(選去) → 飯店 | 21:20 離開最後一站；21:50 完成回房回報 | 可飯店樓下／梅田附近；回道頓堀者不加唐吉訶德",
+          "text": "時間區塊 | 主線 | 一定做到 | 可刪／可分流\n08:00–09:30 | 飯店 → Glico Sign／道頓堀 | 08:00 出發；需券時同步申領 | 商店尚未開，不追購物\n09:30–13:10 | 大丸／PARCO → HANDS → 午餐 | 11:40 下樓；約 12:00 用餐，13:10 離開商圈 | 餐廳都選去；候位逾 15–20 分換店，可分桌\n13:10–14:20 | 回梅田 → SOUTH；神社恢復後才繞行 | 御守 12/6 起缺貨停授，再開未定；當早重查 | 未恢復：直接 SOUTH／休息，不為御守等補貨\n14:20–18:55 | LUCUA SOUTH 三店 → LINKS／Harves 超市 → 飯店 | 18:40 超市回報；18:55 飯店集合 | UNIQLO、Yodobashi、3COINS 改自由分流，不要求全團逐店完成\n18:55–21:50 | 晚餐店家(選去) → 採買(選去) → 飯店 | 21:20 離開最後一站；21:50 完成回房回報 | 可飯店樓下／梅田附近；回道頓堀者不加唐吉訶德",
           "columnCount": 4
         },
         {
@@ -2781,7 +2845,7 @@
             [
               "<strong>08:00–08:25</strong>",
               "飯店 → 梅田 M16 → 心齋橋 M19",
-              "07:55 預開官方取券頁；08:00 申領後隨即離店，卡住則到站後續辦。至梅田 M16 步行 8–12 分；往中百舌鳥，候車＋乘車約 10–13 分，ICOCA 約 240 日圓。"
+              "07:55 查官方入口；需券時 08:00 申領，照常離店，卡住則到站後續辦。至梅田 M16 步行 8–12 分；往中百舌鳥，候車＋乘車約 10–13 分，ICOCA 約 240 日圓。"
             ],
             [
               "<strong>08:25–09:30</strong>",
@@ -2862,7 +2926,7 @@
               "梅田：約 19:00–20:15 自選餐廳，再選唐吉訶德。道頓堀：18:55 出發，約 20:10–21:00 用餐，21:00 返程，取消唐吉訶德。依所在地倒推回程，21:50 前回房回報。"
             ]
           ],
-          "text": "時間 | 安排 | 交通／操作\n【道頓堀周邊】08:00–13:10｜早拍照、開門逛店、午餐後準時離開\n08:00–08:25 | 飯店 → 梅田 M16 → 心齋橋 M19 | 07:55 預開官方取券頁；08:00 申領後隨即離店，卡住則到站後續辦。至梅田 M16 步行 8–12 分；往中百舌鳥，候車＋乘車約 10–13 分，ICOCA 約 240 日圓。\n08:25–09:30 | 心齋橋站 → Glico Sign／戎橋 → 道頓堀早拍 | 由心齋橋筋步行至戎橋約 12–15 分；周邊慢走拍照，河邊有風。\n09:30–10:00 | 戎橋 → 大丸心齋橋／PARCO | 沿心齋橋筋向北步行約 12–15 分；上洗手間、確認排隊／整理券，不奔跑。\n10:00–10:30 | Pokémon Center Osaka DX | 大丸心齋橋本館 9F，停留約 30 分；10:30 離開，為同棟／鄰棟購物留時間。整理券或排隊太久就分流，不追限量品。\n10:30–11:05 | 大丸 → 心齋橋 PARCO 6F 哥吉拉商店 Osaka | 館內／連通道約 5–10 分至 PARCO 6F，店內約 25 分。先問怪獸島護照庫存，有活動再說「さいきょう」；屬網友分享，送完略過，11:05 離店。\n11:05–11:40 | HANDS 心齋橋店｜買 ASHIMARU 鞋墊 | PARCO 6F → 10F 約 5–10 分；試放原鞋、選款與結帳約 25 分。11:40 前離店；不買者可在 PARCO 休息，或分流甲賀流(選去)。\n11:40–約12:15 | HANDS 下樓 → 找午餐店(選去) | 10F 下到地面留 5–10 分，再依選店步行約 3–25 分。想吃 551 或有訂位者可提早離開 HANDS；不把館內下樓時間算成零。\n抵店後–13:10 | 午餐餐廳(選去) | 依距離約 12:00–12:15 開始；原選螃蟹道樂／551，或明治軒／今井／附近店皆選去。候位逾 15–20 分換店，可分桌；完整會席未確認時長就改別家，13:10 前結帳離開商圈。\n【梅田周邊】13:10–21:50｜御守視恢復、百貨分流、晚餐店家選去\n13:10–13:50 | 心齋橋／難波 → 梅田；查叫號及御守公告 | 走到御堂筋線約 8–12 分，候車＋乘車約 12 分，回梅田後再留出站找路。御守未恢復就直接去 SOUTH／休息；恢復後選去者往御旅社再走約 8–12 分，13:50 為目標。\n13:50–14:20 | 御旅社(恢復授與後選去)／直接 SOUTH | 官方 12/6 公告哥吉拉御守缺貨停授，再開未定。未恢復可只參拜(選去)或略過；恢復後才按週末 13–17 點、1,000 日圓／體規則，仍不保證有貨。\n14:20–14:35 | 選去神社者步行至 SOUTH；其他人已可依券入館 | 御旅社到大阪站南側約 12–15 分。未繞神社者可較早到 SOUTH，先按券種及叫號找集合點；未叫號不先到 14F 等。\n14:35–17:30 | 主選三店｜Sanrio Hello Stage → Nintendo OSAKA → Pokémon Center Osaka | 14:35–15:00 先留上樓、查驗與找店緩衝；15:00 後三店各約 30 分，樓層轉移 10 分、休息 15 分，排隊結帳約 35 分。依店舖券調整順序，17:30 離開。\n17:30–17:45 | LUCUA SOUTH → LINKS UMEDA | 從大阪站南側往北側走，含連通橋、找路及等電梯約 10–15 分；不寫成同棟移動。\n17:45–18:40 | LINKS 分流採買／Harves 食品超市 | 此段最多 55 分，不足以每店都逛。優先超市；要逛 UNIQLO／Yodobashi 者可提早離開三店自行分流，館內移動再留 5–10 分。18:40 超市入口回報。\n18:40–18:55 | 回飯店放冷藏品／購物袋 | 同棟電梯約 5–10 分；18:55 於飯店 9F 集合。脫隊者在群組回報晚餐路線。\n18:55–21:50 | 晚餐餐廳(選去)／採買(選去) → 飯店 | 梅田：約 19:00–20:15 自選餐廳，再選唐吉訶德。道頓堀：18:55 出發，約 20:10–21:00 用餐，21:00 返程，取消唐吉訶德。依所在地倒推回程，21:50 前回房回報。",
+          "text": "時間 | 安排 | 交通／操作\n【道頓堀周邊】08:00–13:10｜早拍照、開門逛店、午餐後準時離開\n08:00–08:25 | 飯店 → 梅田 M16 → 心齋橋 M19 | 07:55 查官方入口；需券時 08:00 申領，照常離店，卡住則到站後續辦。至梅田 M16 步行 8–12 分；往中百舌鳥，候車＋乘車約 10–13 分，ICOCA 約 240 日圓。\n08:25–09:30 | 心齋橋站 → Glico Sign／戎橋 → 道頓堀早拍 | 由心齋橋筋步行至戎橋約 12–15 分；周邊慢走拍照，河邊有風。\n09:30–10:00 | 戎橋 → 大丸心齋橋／PARCO | 沿心齋橋筋向北步行約 12–15 分；上洗手間、確認排隊／整理券，不奔跑。\n10:00–10:30 | Pokémon Center Osaka DX | 大丸心齋橋本館 9F，停留約 30 分；10:30 離開，為同棟／鄰棟購物留時間。整理券或排隊太久就分流，不追限量品。\n10:30–11:05 | 大丸 → 心齋橋 PARCO 6F 哥吉拉商店 Osaka | 館內／連通道約 5–10 分至 PARCO 6F，店內約 25 分。先問怪獸島護照庫存，有活動再說「さいきょう」；屬網友分享，送完略過，11:05 離店。\n11:05–11:40 | HANDS 心齋橋店｜買 ASHIMARU 鞋墊 | PARCO 6F → 10F 約 5–10 分；試放原鞋、選款與結帳約 25 分。11:40 前離店；不買者可在 PARCO 休息，或分流甲賀流(選去)。\n11:40–約12:15 | HANDS 下樓 → 找午餐店(選去) | 10F 下到地面留 5–10 分，再依選店步行約 3–25 分。想吃 551 或有訂位者可提早離開 HANDS；不把館內下樓時間算成零。\n抵店後–13:10 | 午餐餐廳(選去) | 依距離約 12:00–12:15 開始；原選螃蟹道樂／551，或明治軒／今井／附近店皆選去。候位逾 15–20 分換店，可分桌；完整會席未確認時長就改別家，13:10 前結帳離開商圈。\n【梅田周邊】13:10–21:50｜御守視恢復、百貨分流、晚餐店家選去\n13:10–13:50 | 心齋橋／難波 → 梅田；查叫號及御守公告 | 走到御堂筋線約 8–12 分，候車＋乘車約 12 分，回梅田後再留出站找路。御守未恢復就直接去 SOUTH／休息；恢復後選去者往御旅社再走約 8–12 分，13:50 為目標。\n13:50–14:20 | 御旅社(恢復授與後選去)／直接 SOUTH | 官方 12/6 公告哥吉拉御守缺貨停授，再開未定。未恢復可只參拜(選去)或略過；恢復後才按週末 13–17 點、1,000 日圓／體規則，仍不保證有貨。\n14:20–14:35 | 選去神社者步行至 SOUTH；其他人已可依券入館 | 御旅社到大阪站南側約 12–15 分。未繞神社者可較早到 SOUTH，先按券種及叫號找集合點；未叫號不先到 14F 等。\n14:35–17:30 | 主選三店｜Sanrio Hello Stage → Nintendo OSAKA → Pokémon Center Osaka | 14:35–15:00 先留上樓、查驗與找店緩衝；15:00 後三店各約 30 分，樓層轉移 10 分、休息 15 分，排隊結帳約 35 分。依店舖券調整順序，17:30 離開。\n17:30–17:45 | LUCUA SOUTH → LINKS UMEDA | 從大阪站南側往北側走，含連通橋、找路及等電梯約 10–15 分；不寫成同棟移動。\n17:45–18:40 | LINKS 分流採買／Harves 食品超市 | 此段最多 55 分，不足以每店都逛。優先超市；要逛 UNIQLO／Yodobashi 者可提早離開三店自行分流，館內移動再留 5–10 分。18:40 超市入口回報。\n18:40–18:55 | 回飯店放冷藏品／購物袋 | 同棟電梯約 5–10 分；18:55 於飯店 9F 集合。脫隊者在群組回報晚餐路線。\n18:55–21:50 | 晚餐餐廳(選去)／採買(選去) → 飯店 | 梅田：約 19:00–20:15 自選餐廳，再選唐吉訶德。道頓堀：18:55 出發，約 20:10–21:00 用餐，21:00 返程，取消唐吉訶德。依所在地倒推回程，21:50 前回房回報。",
           "columnCount": 3
         }
       ]
@@ -2928,8 +2992,8 @@
         },
         {
           "type": "paragraph",
-          "html": "<strong>店舖與入場資訊｜</strong><a href=\"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osakadx/\" target=\"_blank\" rel=\"noopener noreferrer\">Pokémon Osaka DX 官方</a>　<a href=\"https://shinsaibashi.parco.jp/shop/detail/?cd=26331\" target=\"_blank\" rel=\"noopener noreferrer\">哥吉拉商店官方</a>　<a href=\"https://kougaryu.jp/shop/\" target=\"_blank\" rel=\"noopener noreferrer\">甲賀流官方</a>　<a href=\"https://www.551horai.co.jp/shop/list/13/\" target=\"_blank\" rel=\"noopener noreferrer\">551 HORAI 本店官方</a>　<a href=\"https://hankore.jp/en/events/d4585951-a530-4cda-b893-f4845d12a098\" target=\"_blank\" rel=\"noopener noreferrer\">怪獸島護照活動</a>　<a href=\"https://x.com/GodzillaS_osaka\" target=\"_blank\" rel=\"noopener noreferrer\">Osaka 官方 X</a>",
-          "text": "店舖與入場資訊｜Pokémon Osaka DX 官方　哥吉拉商店官方　甲賀流官方　551 HORAI 本店官方　怪獸島護照活動　Osaka 官方 X"
+          "html": "<strong>店舖與入場資訊｜</strong><a href=\"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osakadx/\" target=\"_blank\" rel=\"noopener noreferrer\">Pokémon Osaka DX 官方</a>　<a href=\"https://shinsaibashi.parco.jp/shop/detail/?cd=26331\" target=\"_blank\" rel=\"noopener noreferrer\">哥吉拉商店官方</a>　<a href=\"https://kougaryu.jp/shop/\" target=\"_blank\" rel=\"noopener noreferrer\">甲賀流官方</a>　<a href=\"https://www.551horai.co.jp/shop/list/13/\" target=\"_blank\" rel=\"noopener noreferrer\">551 官網</a>　<a href=\"https://hankore.jp/en/events/d4585951-a530-4cda-b893-f4845d12a098\" target=\"_blank\" rel=\"noopener noreferrer\">怪獸島護照活動</a>　<a href=\"https://x.com/GodzillaS_osaka\" target=\"_blank\" rel=\"noopener noreferrer\">Osaka 官方 X</a>",
+          "text": "店舖與入場資訊｜Pokémon Osaka DX 官方　哥吉拉商店官方　甲賀流官方　551 官網　怪獸島護照活動　Osaka 官方 X"
         },
         {
           "type": "heading",
@@ -3008,8 +3072,8 @@
         },
         {
           "type": "paragraph",
-          "html": "品牌取扱店清單列有心齋橋 HANDS，但款式、尺寸與庫存現場確認。帶原鞋襪、參考圖，先問 ASHIMARU／アシマル，再試放。硬度 3／4／5 為品牌相對級別，不是醫療分級，也非越硬越適合。",
-          "text": "品牌取扱店清單列有心齋橋 HANDS，但款式、尺寸與庫存現場確認。帶原鞋襪、參考圖，先問 ASHIMARU／アシマル，再試放。硬度 3／4／5 為品牌相對級別，不是醫療分級，也非越硬越適合。"
+          "html": "品牌名單列有心齋橋 HANDS，但附圖只供辨識款式，不代表六款、全尺寸均有貨。帶原鞋襪與參考圖，先問 ASHIMARU／アシマル再試放；硬度 3／4／5 是品牌相對級別，不是醫療分級，也非越硬越適合。",
+          "text": "品牌名單列有心齋橋 HANDS，但附圖只供辨識款式，不代表六款、全尺寸均有貨。帶原鞋襪與參考圖，先問 ASHIMARU／アシマル再試放；硬度 3／4／5 是品牌相對級別，不是醫療分級，也非越硬越適合。"
         },
         {
           "type": "table",
@@ -3079,8 +3143,8 @@
         },
         {
           "type": "paragraph",
-          "html": "<a href=\"https://store.hands.net/shinsaibashi/floor/\" target=\"_blank\" rel=\"noopener noreferrer\">HANDS 店址／樓層</a>　<a href=\"https://www.ashimaru-shop.com/p/search\" target=\"_blank\" rel=\"noopener noreferrer\">品牌款式與價格</a>　<a href=\"https://www.ashimaru-shop.com/f/care\" target=\"_blank\" rel=\"noopener noreferrer\">半墊使用方法</a>　<a href=\"https://www.threads.com/@minnn_o85/post/DgSWquHo-Vq\" target=\"_blank\" rel=\"noopener noreferrer\">參考貼文</a>",
-          "text": "HANDS 店址／樓層　品牌款式與價格　半墊使用方法　參考貼文"
+          "html": "<a href=\"https://store.hands.net/shinsaibashi/floor/\" target=\"_blank\" rel=\"noopener noreferrer\">HANDS 店址／樓層</a>　<a href=\"https://www.ashimaru-shop.com/p/search\" target=\"_blank\" rel=\"noopener noreferrer\">品牌款式與價格</a>　<a href=\"https://www.ashimaru-shop.com/f/care\" target=\"_blank\" rel=\"noopener noreferrer\">半墊使用方法</a>　<a href=\"https://www.threads.com/@minnn_o85/post/DgSWquHo-Vq\" target=\"_blank\" rel=\"noopener noreferrer\">參考貼文</a>　<a href=\"https://www.presscontrol.co.jp/shop/\" target=\"_blank\" rel=\"noopener noreferrer\">品牌正式取扱店表</a>",
+          "text": "HANDS 店址／樓層　品牌款式與價格　半墊使用方法　參考貼文　品牌正式取扱店表"
         }
       ]
     },
@@ -3091,8 +3155,8 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "最新狀態：官方 2026/12/6 公告哥吉拉御守庫存已盡、暫停授與，恢復日期未定，只會由官方 X 公告。D3 未恢復就不繞去購買，可只參拜(選去)或直接前往 LUCUA SOUTH；不要個別打電話／寄信詢問補貨。",
-          "text": "最新狀態：官方 2026/12/6 公告哥吉拉御守庫存已盡、暫停授與，恢復日期未定，只會由官方 X 公告。D3 未恢復就不繞去購買，可只參拜(選去)或直接前往 LUCUA SOUTH；不要個別打電話／寄信詢問補貨。"
+          "html": "2026/12/22 核對官網仍刊 12/6 哥吉拉御守缺貨停授通知，再開未定，以官方 X 公告為準。D3 未恢復就不繞去購買，可只參拜(選去)或直接 SOUTH；不要個別電話／寄信詢問補貨。",
+          "text": "2026/12/22 核對官網仍刊 12/6 哥吉拉御守缺貨停授通知，再開未定，以官方 X 公告為準。D3 未恢復就不繞去購買，可只參拜(選去)或直接 SOUTH；不要個別電話／寄信詢問補貨。"
         },
         {
           "type": "paragraph",
@@ -3207,19 +3271,19 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "本節核對日 2026/12/7；館方仍當日 08:00 先到先得。2027/2/6 入場日曆尚須行前查，部分店舖抽選不是全館預約，也不保證三店全能入店。",
-          "text": "本節核對日 2026/12/7；館方仍當日 08:00 先到先得。2027/2/6 入場日曆尚須行前查，部分店舖抽選不是全館預約，也不保證三店全能入店。"
+          "html": "本節核對日 2026/12/22；館方仍當日 08:00 先到先得。2027/2/6 入場日曆尚須行前查，部分店舖抽選不是全館預約，也不保證三店全能入店。",
+          "text": "本節核對日 2026/12/22；館方仍當日 08:00 先到先得。2027/2/6 入場日曆尚須行前查，部分店舖抽選不是全館預約，也不保證三店全能入店。"
         },
         {
           "type": "heading",
-          "html": "08:00 出門 同時申領館方券",
-          "text": "08:00 出門 同時申領館方券",
+          "html": "08:00 出門；依當日規定取券",
+          "text": "08:00 出門；依當日規定取券",
           "level": 3
         },
         {
           "type": "paragraph",
-          "html": "若當日須館方電子券：07:55 預開官方入口、確認網路與實際人數；日本時間 08:00 起先到先得申領當日券，不是抽籤。08:00 送出後隨即離店，頁面卡住到站後續辦；不要邊走邊操作。上午心齋橋主線不變。",
-          "text": "若當日須館方電子券：07:55 預開官方入口、確認網路與實際人數；日本時間 08:00 起先到先得申領當日券，不是抽籤。08:00 送出後隨即離店，頁面卡住到站後續辦；不要邊走邊操作。上午心齋橋主線不變。"
+          "html": "若當日須館方電子券：07:55 預開官方入口、核對人數；日本時間 08:00 起先到先得，不是抽籤。送出後隨即離店，卡住到站後續辦，不邊走邊操作。2/6 是否實施及店舖配券點，仍須行前查二月日曆／公告。",
+          "text": "若當日須館方電子券：07:55 預開官方入口、核對人數；日本時間 08:00 起先到先得，不是抽籤。送出後隨即離店，卡住到站後續辦，不邊走邊操作。2/6 是否實施及店舖配券點，仍須行前查二月日曆／公告。"
         },
         {
           "type": "heading",
@@ -3237,8 +3301,8 @@
           "rows": [
             [
               "<strong>店舖整理券</strong>",
-              "South Gate Building<br>1F SOUTH 南電梯前",
-              "依店舖指定時段，由工作人員引導；店方另有指定位置時照店方公告。"
+              "各店當日公告／票面集合點優先；不是一律到 SOUTH 南電梯前",
+              "依指定時段到場。Nintendo 混雜日開店前可在 1F 南ゲート広場、開店後 13F 店前；寶可夢可能另有 1F 阪神側西入口集合，不能套館方券規則。"
             ],
             [
               "<strong>館方 AirWAIT<br>1–300 號</strong>",
@@ -3251,7 +3315,7 @@
               "叫號後再到場；14F 沒有候位區，不提前上樓排隊。"
             ]
           ],
-          "text": "持有票券 | 現行集合點 | 何時到場\n店舖整理券 | South Gate Building\n1F SOUTH 南電梯前 | 依店舖指定時段，由工作人員引導；店方另有指定位置時照店方公告。\n館方 AirWAIT\n1–300 號 | South Gate Building\n1F 南側廣場東 | 09:30–10:00；若與上午行程衝突，向館方確認遲到安排，不自行保證下午一定可入。\n館方 AirWAIT\n301 號起 | LUCUA SOUTH\n14F 餐廳樓層入口 | 叫號後再到場；14F 沒有候位區，不提前上樓排隊。",
+          "text": "持有票券 | 現行集合點 | 何時到場\n店舖整理券 | 各店當日公告／票面集合點優先；不是一律到 SOUTH 南電梯前 | 依指定時段到場。Nintendo 混雜日開店前可在 1F 南ゲート広場、開店後 13F 店前；寶可夢可能另有 1F 阪神側西入口集合，不能套館方券規則。\n館方 AirWAIT\n1–300 號 | South Gate Building\n1F 南側廣場東 | 09:30–10:00；若與上午行程衝突，向館方確認遲到安排，不自行保證下午一定可入。\n館方 AirWAIT\n301 號起 | LUCUA SOUTH\n14F 餐廳樓層入口 | 叫號後再到場；14F 沒有候位區，不提前上樓排隊。",
           "columnCount": 3
         },
         {
@@ -3354,13 +3418,13 @@
         },
         {
           "type": "paragraph",
-          "html": "館方券只管入館，不保證進入另限券的店。有效店舖券依規定入角色樓層；Nintendo／寶可夢繁忙日可能另發券，照當日公告。三店都視名額，不保證全進。",
-          "text": "館方券只管入館，不保證進入另限券的店。有效店舖券依規定入角色樓層；Nintendo／寶可夢繁忙日可能另發券，照當日公告。三店都視名額，不保證全進。"
+          "html": "館方券只管入館，不保證進入另限券的店。若 2/6 店舖要求早上本人領實體券，維持上午心齋橋者須接受下午可能無券；優先梅田寶可夢者可 08:00 照常離店、自願分流先取券再依時段行動。不預設可代領、改時段或中途會合；三店不保證全進。",
+          "text": "館方券只管入館，不保證進入另限券的店。若 2/6 店舖要求早上本人領實體券，維持上午心齋橋者須接受下午可能無券；優先梅田寶可夢者可 08:00 照常離店、自願分流先取券再依時段行動。不預設可代領、改時段或中途會合；三店不保證全進。"
         },
         {
           "type": "paragraph",
-          "html": "<a href=\"https://www.sanrio.co.jp/news/shop/lucua-south-open-20261117/\" target=\"_blank\" rel=\"noopener noreferrer\">Sanrio 最新入店方式</a>　<a href=\"https://www.nintendo.com/jp/officialstore/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Nintendo 入場說明</a>　<a href=\"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osaka/news/202611/000730.html\" target=\"_blank\" rel=\"noopener noreferrer\">寶可夢入館公告</a>",
-          "text": "Sanrio 最新入店方式　Nintendo 入場說明　寶可夢入館公告"
+          "html": "<a href=\"https://www.sanrio.co.jp/news/shop/lucua-south-open-20261117/\" target=\"_blank\" rel=\"noopener noreferrer\">Sanrio 最新入店方式</a>　<a href=\"https://www.nintendo.com/jp/officialstore/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">Nintendo 入場說明</a>　<a href=\"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osaka/news/202611/000730.html\" target=\"_blank\" rel=\"noopener noreferrer\">寶可夢入館公告</a>　<a href=\"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osaka/news/202612/000747.html\" target=\"_blank\" rel=\"noopener noreferrer\">寶可夢 12 月配券案例（非 2/6 規定）</a>",
+          "text": "Sanrio 最新入店方式　Nintendo 入場說明　寶可夢入館公告　寶可夢 12 月配券案例（非 2/6 規定）"
         }
       ]
     },
@@ -3516,8 +3580,8 @@
         },
         {
           "type": "paragraph",
-          "html": "<strong>失敗時先核對，不重建多帳｜</strong>網友曾回報護照驗證與頁面失敗。先按畫面欄位核對姓／名、護照號碼與入境日期，保留原收據、錯誤畫面及交易編號，找原店／官方客服；個別網友的解法不保證通用。 <a href=\"https://www.reddit.com/r/JapanTravelTips/comments/1xuf6we/jtaxrefund_passport_verification_failed_anyone/\" target=\"_blank\" rel=\"noopener noreferrer\">網友案例</a>",
-          "text": "失敗時先核對，不重建多帳｜網友曾回報護照驗證與頁面失敗。先按畫面欄位核對姓／名、護照號碼與入境日期，保留原收據、錯誤畫面及交易編號，找原店／官方客服；個別網友的解法不保證通用。 網友案例"
+          "html": "<strong>失敗時先核對，不重建多帳｜</strong>UNIQLO／GU 官方說明一護照只能一個帳號；店內登錄後暫不能本人驗證，可先等約 15 分鐘再試。仍失敗就核對姓名、護照與入境日期，保留收據／錯誤畫面找原店或官方客服。　<a href=\"https://faq.uniqlo.com/articles/Knowledge/100015848/\" target=\"_blank\" rel=\"noopener noreferrer\">UNIQLO 官方 FAQ</a>　<a href=\"https://faq.gu-global.com/articles/Knowledge/100015812/\" target=\"_blank\" rel=\"noopener noreferrer\">GU 官方 FAQ</a>",
+          "text": "失敗時先核對，不重建多帳｜UNIQLO／GU 官方說明一護照只能一個帳號；店內登錄後暫不能本人驗證，可先等約 15 分鐘再試。仍失敗就核對姓名、護照與入境日期，保留收據／錯誤畫面找原店或官方客服。　UNIQLO 官方 FAQ　GU 官方 FAQ"
         },
         {
           "type": "paragraph",
@@ -3946,12 +4010,12 @@
         {
           "type": "table",
           "headers": [
-            "<strong>早餐<br></strong>飯店早餐",
+            "<strong>早餐<br></strong>07:00–07:30 飯店早餐；07:35 退房寄物",
             "<strong>午餐<br></strong>11:00 敘敘苑／白雲台／其他：臨時看到的餐廳；備用日程改在臨空城用餐",
             "<strong>晚餐<br></strong>關西機場(KIX) 出境區前後依時間用餐"
           ],
           "rows": [],
-          "text": "早餐\n飯店早餐 | 午餐\n11:00 敘敘苑／白雲台／其他：臨時看到的餐廳；備用日程改在臨空城用餐 | 晚餐\n關西機場(KIX) 出境區前後依時間用餐",
+          "text": "早餐\n07:00–07:30 飯店早餐；07:35 退房寄物 | 午餐\n11:00 敘敘苑／白雲台／其他：臨時看到的餐廳；備用日程改在臨空城用餐 | 晚餐\n關西機場(KIX) 出境區前後依時間用餐",
           "columnCount": 3
         }
       ]
@@ -3982,7 +4046,7 @@
             [
               "<strong>08:12–08:25</strong>",
               "JR 大阪站 → 大阪城公園站",
-              "外回り方向，候車＋乘車約 10–13 分；ICOCA 約 180 日圓。"
+              "現行大阪站 2 號月台外回り，京橋・鶴橋方面；候車＋車程約 10–13 分，ICOCA 約 180 日圓。以當日螢幕為準。"
             ],
             [
               "<strong>08:25–08:50</strong>",
@@ -4002,7 +4066,7 @@
             [
               "<strong>10:15–10:30</strong>",
               "大阪城公園站 → JR 大阪站",
-              "含候車與乘車約 12–15 分；確認大阪・西九条方面。"
+              "大阪城公園站現行 1 號月台內回り，京橋・大阪方面；含候車與乘車約 12–15 分，當日螢幕優先。"
             ],
             [
               "<strong>10:30–10:50</strong>",
@@ -4080,7 +4144,7 @@
               "先領行李；未到就在提領區辦 PIR 再離開。回程派車已預訂，出發前確認司機、車牌與接機點；估次日 02:45–03:45 到家。"
             ]
           ],
-          "text": "時間 | 安排 | 交通／操作\n07:35–07:55 | 退房、寄放行李 | 早餐後提早 5 分鐘到櫃檯；依飯店現場網頁操作，完成 QR 一定截圖，行李交服務人員。貴重品、護照、退稅資料隨身。此為近期現場經驗；操作可能調整，以 9F 服務人員指示為準。\n08:00–08:12 | 飯店 → JR 大阪站月台 | 08:00 準時離店。從 9F 搭電梯下樓，依指標步行至環狀線月台約 8–12 分；不要走 HARUKA 梅北地下月台。\n08:12–08:25 | JR 大阪站 → 大阪城公園站 | 外回り方向，候車＋乘車約 10–13 分；ICOCA 約 180 日圓。\n08:25–08:50 | 大阪城公園站 → 天守閣 | 公園內步行約 15–20 分，另留 5 分緩衝；冬季地面濕滑，不為第一批入場奔跑。\n09:00–09:55 | 大阪城天守閣 | 現行成人 1,200 日圓、09:00–18:00（最晚入館 17:30）。官方 WEB 票是預先購票，不是指定時段預約；08:50 前到入口。09:35 若仍排隊或只逛到部分樓層，就停止續逛；09:45 開始離館，09:55 必須離開。\n09:55–10:15 | 天守閣 → 大阪城公園站 | 原路步行約 15–20 分；不再逛紀念品店。\n10:15–10:30 | 大阪城公園站 → JR 大阪站 | 含候車與乘車約 12–15 分；確認大阪・西九条方面。\n10:30–10:50 | JR 大阪站 → 午餐店 | 敘敘苑 LUCUA 10F 約 5–10 分；白雲台 Grand Front 南館 7F 約 8–12 分；多出的時間上洗手間、等電梯與報到。\n11:00–12:15 | 午餐三選一 | 敘敘苑 LUCUA 10F：五人請預先電話確認 11:00 桌位；備案白雲台 Grand Front 南館 7F，或其他現場餐廳。午餐 11:00 開始不變。\n12:15–13:40 | 彈性：最後採買或提早去機場 | 仍有明確清單才逛 LINKS／Yodobashi；13:15 後不再加入長隊。已買齊就直接領行李、搭更早可用的 HARUKA。\n13:40–14:00 | 飯店領行李 | 從 LUCUA／Grand Front 步行回飯店約 5–12 分；出示寄放 QR 截圖，逐件清點、重秤。\n14:00–14:30 | 飯店 → JR 大阪站梅北地下月台 | 拖行李、等電梯與找月台抓 25–30 分；目標 15:03，錯過可搭 15:33 參考班次。\n14:30–15:00 | 核對車次、座位與票券 | 上洗手間、整理票券，不再離開車站採買；提早到者可直接搭較早的可用班次。\n15:03–15:50 | HARUKA 大阪 → 關西機場(KIX) | 約 45–50 分；15:03 是目標，15:33 約 16:20 抵達並視為最晚規劃班次。初二返程不為最後採買延後；實際以 2027 班表為準。\n15:50–16:10 | 抵達關西機場(KIX) 第一航廈國際線出發大廳 | 由關西機場站步行約 10 分；看航班顯示板確認 AK177、Taipei／TPE、20:55 與櫃檯區。先上洗手間、重秤；退稅商品、護照與退款資料先不要收進深處。\n16:10–17:20 | 退稅商品持出確認（有登錄退稅者） | 安檢前以 VJW 專用 Wi‑Fi 或 Tax Refund Kiosk 操作；Green 完成，Red 帶本人全部商品查驗。此為 70 分鐘團隊緩衝；若搭 15:33 班次則縮短。17:20 仍未完成就評估放棄退款（已領市區預退現金者會向登記卡追回），航班優先。\n17:20–18:25 | AK 櫃檯報到、拿登機證、託運 | 本團確認單要求最晚 18:25 前到航空公司櫃檯；五人一起排隊，用護照與最新訂位資料取得登機證，再交已完成持出確認的託運箱。逐人核對姓名、行李條、座位與登機門。\n18:25–19:20 | 安檢與出境審查 | 第一航廈 4F 依指標安檢，再辦出境；液體、筆電與行動電源先整理。五人過關後在約定點集合。\n19:20–20:25 | 出境區用餐／免稅店 → 登機門 | 先找登機門再購物。20:25 前全員到登機門附近；登機證與現場廣播優先。\n20:25–20:55 | 登機 | 依登機證分組與廣播排隊；不再離開登機門。關門時間以當日登機證／地勤為準。\n20:55–23:15 | AK177 關西機場(KIX) → 桃園國際機場(TPE) 第一航廈 | 航班時間、航廈與 20 kg 託運額度，以本團最終電子機票及異動通知為準。\n23:15–次日約 03:45 | 入境、領託運行李、預約接送車返出發住家 | 先領行李；未到就在提領區辦 PIR 再離開。回程派車已預訂，出發前確認司機、車牌與接機點；估次日 02:45–03:45 到家。",
+          "text": "時間 | 安排 | 交通／操作\n07:35–07:55 | 退房、寄放行李 | 早餐後提早 5 分鐘到櫃檯；依飯店現場網頁操作，完成 QR 一定截圖，行李交服務人員。貴重品、護照、退稅資料隨身。此為近期現場經驗；操作可能調整，以 9F 服務人員指示為準。\n08:00–08:12 | 飯店 → JR 大阪站月台 | 08:00 準時離店。從 9F 搭電梯下樓，依指標步行至環狀線月台約 8–12 分；不要走 HARUKA 梅北地下月台。\n08:12–08:25 | JR 大阪站 → 大阪城公園站 | 現行大阪站 2 號月台外回り，京橋・鶴橋方面；候車＋車程約 10–13 分，ICOCA 約 180 日圓。以當日螢幕為準。\n08:25–08:50 | 大阪城公園站 → 天守閣 | 公園內步行約 15–20 分，另留 5 分緩衝；冬季地面濕滑，不為第一批入場奔跑。\n09:00–09:55 | 大阪城天守閣 | 現行成人 1,200 日圓、09:00–18:00（最晚入館 17:30）。官方 WEB 票是預先購票，不是指定時段預約；08:50 前到入口。09:35 若仍排隊或只逛到部分樓層，就停止續逛；09:45 開始離館，09:55 必須離開。\n09:55–10:15 | 天守閣 → 大阪城公園站 | 原路步行約 15–20 分；不再逛紀念品店。\n10:15–10:30 | 大阪城公園站 → JR 大阪站 | 大阪城公園站現行 1 號月台內回り，京橋・大阪方面；含候車與乘車約 12–15 分，當日螢幕優先。\n10:30–10:50 | JR 大阪站 → 午餐店 | 敘敘苑 LUCUA 10F 約 5–10 分；白雲台 Grand Front 南館 7F 約 8–12 分；多出的時間上洗手間、等電梯與報到。\n11:00–12:15 | 午餐三選一 | 敘敘苑 LUCUA 10F：五人請預先電話確認 11:00 桌位；備案白雲台 Grand Front 南館 7F，或其他現場餐廳。午餐 11:00 開始不變。\n12:15–13:40 | 彈性：最後採買或提早去機場 | 仍有明確清單才逛 LINKS／Yodobashi；13:15 後不再加入長隊。已買齊就直接領行李、搭更早可用的 HARUKA。\n13:40–14:00 | 飯店領行李 | 從 LUCUA／Grand Front 步行回飯店約 5–12 分；出示寄放 QR 截圖，逐件清點、重秤。\n14:00–14:30 | 飯店 → JR 大阪站梅北地下月台 | 拖行李、等電梯與找月台抓 25–30 分；目標 15:03，錯過可搭 15:33 參考班次。\n14:30–15:00 | 核對車次、座位與票券 | 上洗手間、整理票券，不再離開車站採買；提早到者可直接搭較早的可用班次。\n15:03–15:50 | HARUKA 大阪 → 關西機場(KIX) | 約 45–50 分；15:03 是目標，15:33 約 16:20 抵達並視為最晚規劃班次。初二返程不為最後採買延後；實際以 2027 班表為準。\n15:50–16:10 | 抵達關西機場(KIX) 第一航廈國際線出發大廳 | 由關西機場站步行約 10 分；看航班顯示板確認 AK177、Taipei／TPE、20:55 與櫃檯區。先上洗手間、重秤；退稅商品、護照與退款資料先不要收進深處。\n16:10–17:20 | 退稅商品持出確認（有登錄退稅者） | 安檢前以 VJW 專用 Wi‑Fi 或 Tax Refund Kiosk 操作；Green 完成，Red 帶本人全部商品查驗。此為 70 分鐘團隊緩衝；若搭 15:33 班次則縮短。17:20 仍未完成就評估放棄退款（已領市區預退現金者會向登記卡追回），航班優先。\n17:20–18:25 | AK 櫃檯報到、拿登機證、託運 | 本團確認單要求最晚 18:25 前到航空公司櫃檯；五人一起排隊，用護照與最新訂位資料取得登機證，再交已完成持出確認的託運箱。逐人核對姓名、行李條、座位與登機門。\n18:25–19:20 | 安檢與出境審查 | 第一航廈 4F 依指標安檢，再辦出境；液體、筆電與行動電源先整理。五人過關後在約定點集合。\n19:20–20:25 | 出境區用餐／免稅店 → 登機門 | 先找登機門再購物。20:25 前全員到登機門附近；登機證與現場廣播優先。\n20:25–20:55 | 登機 | 依登機證分組與廣播排隊；不再離開登機門。關門時間以當日登機證／地勤為準。\n20:55–23:15 | AK177 關西機場(KIX) → 桃園國際機場(TPE) 第一航廈 | 航班時間、航廈與 20 kg 託運額度，以本團最終電子機票及異動通知為準。\n23:15–次日約 03:45 | 入境、領託運行李、預約接送車返出發住家 | 先領行李；未到就在提領區辦 PIR 再離開。回程派車已預訂，出發前確認司機、車牌與接機點；估次日 02:45–03:45 到家。",
           "columnCount": 3
         }
       ]
@@ -4101,7 +4165,7 @@
           "rows": [
             [
               "<strong>A｜JR 首選</strong>",
-              "JR 大阪站 → 大阪城公園站（Osakajokoen）；環狀線外回り，原路返回；通常數分鐘一班，以月台螢幕為準",
+              "JR 大阪站 → 大阪城公園站（Osakajokoen）；去程大阪站 2 號月台外回り；回程大阪城公園站 1 號月台內回り，京橋・大阪方面（當日螢幕優先）；通常數分鐘一班，以月台螢幕為準",
               "車程約 10 分；來回約 360 日圓＋步行各 15–20 分",
               "路線單純、便宜；ICOCA<a href=\"https://www.jr-odekake.net/ticket/guide/ebook/pages/pageindices/index19.html\" target=\"_blank\" rel=\"noopener noreferrer\">　JR 運賃</a>"
             ],
@@ -4118,7 +4182,7 @@
               "下雨、腳痛或時間壓縮；5 人多半 2 車"
             ]
           ],
-          "text": "方案 | 上下車站／操作 | 約時／費用 | 建議\nA｜JR 首選 | JR 大阪站 → 大阪城公園站（Osakajokoen）；環狀線外回り，原路返回；通常數分鐘一班，以月台螢幕為準 | 車程約 10 分；來回約 360 日圓＋步行各 15–20 分 | 路線單純、便宜；ICOCA　JR 運賃\nB｜Osaka Metro | 東梅田 T20 → 谷町四丁目 T23；依天守閣方向走，若往大手門／西之丸可用 1-B 出口，無障礙路線依站內電梯指標 | 車程約 7 分；來回約 480 日圓＋步行各 15–20 分 | 入口方向較好掌握，但從飯店先走到東梅田\nC｜計程車 | 飯店／GO → 大阪城大手門計程車上下車處（大手門タクシー乗降場）；普通計程車不能駛入園內，仍須步行 | 約 15–25 分；每車約 2,500–3,500 日圓，塞車另增 | 下雨、腳痛或時間壓縮；5 人多半 2 車",
+          "text": "方案 | 上下車站／操作 | 約時／費用 | 建議\nA｜JR 首選 | JR 大阪站 → 大阪城公園站（Osakajokoen）；去程大阪站 2 號月台外回り；回程大阪城公園站 1 號月台內回り，京橋・大阪方面（當日螢幕優先）；通常數分鐘一班，以月台螢幕為準 | 車程約 10 分；來回約 360 日圓＋步行各 15–20 分 | 路線單純、便宜；ICOCA　JR 運賃\nB｜Osaka Metro | 東梅田 T20 → 谷町四丁目 T23；依天守閣方向走，若往大手門／西之丸可用 1-B 出口，無障礙路線依站內電梯指標 | 車程約 7 分；來回約 480 日圓＋步行各 15–20 分 | 入口方向較好掌握，但從飯店先走到東梅田\nC｜計程車 | 飯店／GO → 大阪城大手門計程車上下車處（大手門タクシー乗降場）；普通計程車不能駛入園內，仍須步行 | 約 15–25 分；每車約 2,500–3,500 日圓，塞車另增 | 下雨、腳痛或時間壓縮；5 人多半 2 車",
           "columnCount": 4
         }
       ]
@@ -4251,8 +4315,8 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "現行週末班表的選定區間如下，只作 2027 規劃參考。依目錄後的行前提醒先處理預訂；D3 晚上或 D4 早餐後再核對指定席。",
-          "text": "現行週末班表的選定區間如下，只作 2027 規劃參考。依目錄後的行前提醒先處理預訂；D3 晚上或 D4 早餐後再核對指定席。"
+          "html": "以下為現行週末班次的規劃參考，2027/2/7 請於劃位時選日期重查。大阪往關西機場的 HARUKA 現行使用地下 21 號月台，以當日看板為準；D3 晚或 D4 早餐後再核對車次與指定席。",
+          "text": "以下為現行週末班次的規劃參考，2027/2/7 請於劃位時選日期重查。大阪往關西機場的 HARUKA 現行使用地下 21 號月台，以當日看板為準；D3 晚或 D4 早餐後再核對車次與指定席。"
         },
         {
           "type": "table",
@@ -4357,8 +4421,8 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "<strong>主行程與臨空城備用日程都從這裡接續。</strong>第一次出國請依序完成；『退稅商品持出確認』和『一般出境海關申報』是兩件不同的事。",
-          "text": "主行程與臨空城備用日程都從這裡接續。第一次出國請依序完成；『退稅商品持出確認』和『一般出境海關申報』是兩件不同的事。"
+          "html": "<strong>兩套行程都從這裡接續。</strong>持出確認與一般海關申報不同。出境稅通常由機票代收（現行原則 3,000 日圓；舊契約可能 1,000，以可樂明細為準），不在現場另繳。",
+          "text": "兩套行程都從這裡接續。持出確認與一般海關申報不同。出境稅通常由機票代收（現行原則 3,000 日圓；舊契約可能 1,000，以可樂明細為準），不在現場另繳。"
         },
         {
           "type": "table",
@@ -4381,7 +4445,7 @@
             [
               "<strong>3｜託運前先做</strong>",
               "VJW 線上或免稅手續終端（Tax Refund Kiosk）二選一",
-              "A：在安檢前連專用 Wi‑Fi「Customs_WiFi_For_TaxRefund」，密碼「jcustoms」，登入 VJW 的 Refund Procedure；該線上畫面目前只有英語。B：用終端掃護照。不會操作 VJW 就改用終端。 <a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund/vjw.html\" target=\"_blank\" rel=\"noopener noreferrer\">官方操作</a>"
+              "A：在安檢前連專用 Wi‑Fi「Customs_WiFi_For_TaxRefund」，密碼「jcustoms」，先確認 VJW 已補登入國許可資訊，再開 Refund Procedure；該線上畫面目前只有英語。B：用終端掃護照。VJW 維護、不會操作或缺入境資料就改用終端；沒有購買紀錄不等於全部已確認。 <a href=\"https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002/onlinetetsuzuki/guidetwn.htm\" target=\"_blank\" rel=\"noopener noreferrer\">繁中圖解</a>"
             ],
             [
               "<strong>4｜確認完成後</strong>",
@@ -4402,14 +4466,9 @@
               "<strong>7｜一般海關申報</strong>",
               "有申報物才填／走申報動線",
               "退稅持出確認不等於一般申報。攜帶外國貨物、等值超過 100 萬日圓的現金等支付工具或其他規定物品時依指示申報；被詢問照實回答。"
-            ],
-            [
-              "<strong>8｜日本出境稅</strong>",
-              "通常已隨機票代收",
-              "國際觀光旅客稅自 2026/7/1 起原則每次出境 3,000 日圓；符合過渡規則的舊運送契約可能仍為 1,000 日圓。通常由航空公司隨票價代收，不在機場另填退稅單；本團以可樂最終費用明細為準。"
             ]
           ],
-          "text": "順序 | 要做什麼 | 五人操作與提醒\n1｜進第一航廈 4F | 找退稅／税関標示與航班看板 | 確認 AK177、Taipei／TPE、20:55 與櫃檯區；持出確認在第一航廈 4F、B 或 E 櫃台附近，託運及安檢前先辦。依後附官方圖及現場 Tax Refund／税関標示；勿與出境後領現區混淆。\n2｜持出確認前 | 每人整理護照、本人商品與退款資料 | 護照、本人全部商品、收據／交易與退款設定先核對，託運箱別先交走。若 JPrefund 想領現，先確認店家支援，並在持出確認前選「機場現金領取」；原已選線上退款者不要等過關後才改。超過 100 mL 退稅液體也先保持可取。\n3｜託運前先做 | VJW 線上或免稅手續終端（Tax Refund Kiosk）二選一 | A：在安檢前連專用 Wi‑Fi「Customs_WiFi_For_TaxRefund」，密碼「jcustoms」，登入 VJW 的 Refund Procedure；該線上畫面目前只有英語。B：用終端掃護照。不會操作 VJW 就改用終端。 官方操作\n4｜確認完成後 | 看 Green／Red 結果，再去 AK | Green／Completed：持出確認完成。Red／Not Completed：本人帶護照與該護照名下全部商品到海關查驗區（Customs Inspection Area）查驗。完成後才到 AK 櫃檯；17:20 仍未完成時以不錯過航班為優先。\n5｜託運 | 拿登機證、貼行李條並託運 | 最晚 18:25 前依確認單到 AK 櫃檯；核對姓名、AK177、關西機場(KIX)→桃園國際機場(TPE)、日期、座位與登機門。退稅持出確認完成後才交含退稅品的箱子；五張行李收據集中拍照。\n6｜確認退款狀態 | 保留憑證，等店家／業者返款 | 線上資料與海關確認皆完成，依原店／業者規則等入帳，不必再排現金機。缺購物紀錄或款項未到，保留收據及交易編號找原店／業者；海關不代查款。若未完成海關確認，回台補收款資料不能取代此步。\n7｜一般海關申報 | 有申報物才填／走申報動線 | 退稅持出確認不等於一般申報。攜帶外國貨物、等值超過 100 萬日圓的現金等支付工具或其他規定物品時依指示申報；被詢問照實回答。\n8｜日本出境稅 | 通常已隨機票代收 | 國際觀光旅客稅自 2026/7/1 起原則每次出境 3,000 日圓；符合過渡規則的舊運送契約可能仍為 1,000 日圓。通常由航空公司隨票價代收，不在機場另填退稅單；本團以可樂最終費用明細為準。",
+          "text": "順序 | 要做什麼 | 五人操作與提醒\n1｜進第一航廈 4F | 找退稅／税関標示與航班看板 | 確認 AK177、Taipei／TPE、20:55 與櫃檯區；持出確認在第一航廈 4F、B 或 E 櫃台附近，託運及安檢前先辦。依後附官方圖及現場 Tax Refund／税関標示；勿與出境後領現區混淆。\n2｜持出確認前 | 每人整理護照、本人商品與退款資料 | 護照、本人全部商品、收據／交易與退款設定先核對，託運箱別先交走。若 JPrefund 想領現，先確認店家支援，並在持出確認前選「機場現金領取」；原已選線上退款者不要等過關後才改。超過 100 mL 退稅液體也先保持可取。\n3｜託運前先做 | VJW 線上或免稅手續終端（Tax Refund Kiosk）二選一 | A：在安檢前連專用 Wi‑Fi「Customs_WiFi_For_TaxRefund」，密碼「jcustoms」，先確認 VJW 已補登入國許可資訊，再開 Refund Procedure；該線上畫面目前只有英語。B：用終端掃護照。VJW 維護、不會操作或缺入境資料就改用終端；沒有購買紀錄不等於全部已確認。 繁中圖解\n4｜確認完成後 | 看 Green／Red 結果，再去 AK | Green／Completed：持出確認完成。Red／Not Completed：本人帶護照與該護照名下全部商品到海關查驗區（Customs Inspection Area）查驗。完成後才到 AK 櫃檯；17:20 仍未完成時以不錯過航班為優先。\n5｜託運 | 拿登機證、貼行李條並託運 | 最晚 18:25 前依確認單到 AK 櫃檯；核對姓名、AK177、關西機場(KIX)→桃園國際機場(TPE)、日期、座位與登機門。退稅持出確認完成後才交含退稅品的箱子；五張行李收據集中拍照。\n6｜確認退款狀態 | 保留憑證，等店家／業者返款 | 線上資料與海關確認皆完成，依原店／業者規則等入帳，不必再排現金機。缺購物紀錄或款項未到，保留收據及交易編號找原店／業者；海關不代查款。若未完成海關確認，回台補收款資料不能取代此步。\n7｜一般海關申報 | 有申報物才填／走申報動線 | 退稅持出確認不等於一般申報。攜帶外國貨物、等值超過 100 萬日圓的現金等支付工具或其他規定物品時依指示申報；被詢問照實回答。",
           "columnCount": 3
         },
         {
@@ -4427,27 +4486,27 @@
           ],
           "rows": [
             [
-              "<strong>9｜安全檢查</strong>",
+              "<strong>8｜安全檢查</strong>",
               "第一航廈 4F 國際線出發口",
               "登機證＋護照備妥；隨身液體單瓶不超過 100 mL 並放透明袋，行動電源只可隨身。初二旅客多時，不把免稅店排隊排進緩衝。"
             ],
             [
-              "<strong>10｜出境審查</strong>",
+              "<strong>9｜出境審查</strong>",
               "依指標往出境審查",
               "符合現場條件可用臉部辨識閘門；不會操作就走人工櫃檯。過關後護照與登機證放回固定位置，五人在約定點集合。"
             ],
             [
-              "<strong>11｜領現(選用)</strong>",
-              "3F 出境審查後 Cash Japan 退款站",
+              "<strong>10｜領現(選用)</strong>",
+              "3F 出境後 Cash Japan；現列 07:00–24:00",
               "只限合作業者且該交易可領現；現行名單為 J&amp;J、JPrefund、Global Blue，PIE 不用這台。先看扣費後實領額；額外標準領現費為業者指示退款額 10%，另有最低／最高費及 50 日圓級距。JPrefund 另限每趟合計 100,000 日圓，不是反覆刷機即可超領。不延後 20:25 集合。 <a href=\"https://www.cashjapan.com/get-your-refund/\" target=\"_blank\" rel=\"noopener noreferrer\">合作名單</a>"
             ],
             [
-              "<strong>12｜登機門</strong>",
+              "<strong>11｜登機門</strong>",
               "先找門，再吃飯／購物",
               "出境後先找登機門與步行時間；20:25 前五人在門口集合。AK177 依最新確認單預定 20:55 起飛，實際關門時間以登機證／地勤為準；廣播優先。"
             ]
           ],
-          "text": "順序 | 要做什麼 | 五人操作與提醒\n9｜安全檢查 | 第一航廈 4F 國際線出發口 | 登機證＋護照備妥；隨身液體單瓶不超過 100 mL 並放透明袋，行動電源只可隨身。初二旅客多時，不把免稅店排隊排進緩衝。\n10｜出境審查 | 依指標往出境審查 | 符合現場條件可用臉部辨識閘門；不會操作就走人工櫃檯。過關後護照與登機證放回固定位置，五人在約定點集合。\n11｜領現(選用) | 3F 出境審查後 Cash Japan 退款站 | 只限合作業者且該交易可領現；現行名單為 J&J、JPrefund、Global Blue，PIE 不用這台。先看扣費後實領額；額外標準領現費為業者指示退款額 10%，另有最低／最高費及 50 日圓級距。JPrefund 另限每趟合計 100,000 日圓，不是反覆刷機即可超領。不延後 20:25 集合。 合作名單\n12｜登機門 | 先找門，再吃飯／購物 | 出境後先找登機門與步行時間；20:25 前五人在門口集合。AK177 依最新確認單預定 20:55 起飛，實際關門時間以登機證／地勤為準；廣播優先。",
+          "text": "順序 | 要做什麼 | 五人操作與提醒\n8｜安全檢查 | 第一航廈 4F 國際線出發口 | 登機證＋護照備妥；隨身液體單瓶不超過 100 mL 並放透明袋，行動電源只可隨身。初二旅客多時，不把免稅店排隊排進緩衝。\n9｜出境審查 | 依指標往出境審查 | 符合現場條件可用臉部辨識閘門；不會操作就走人工櫃檯。過關後護照與登機證放回固定位置，五人在約定點集合。\n10｜領現(選用) | 3F 出境後 Cash Japan；現列 07:00–24:00 | 只限合作業者且該交易可領現；現行名單為 J&J、JPrefund、Global Blue，PIE 不用這台。先看扣費後實領額；額外標準領現費為業者指示退款額 10%，另有最低／最高費及 50 日圓級距。JPrefund 另限每趟合計 100,000 日圓，不是反覆刷機即可超領。不延後 20:25 集合。 合作名單\n11｜登機門 | 先找門，再吃飯／購物 | 出境後先找登機門與步行時間；20:25 前五人在門口集合。AK177 依最新確認單預定 20:55 起飛，實際關門時間以登機證／地勤為準；廣播優先。",
           "columnCount": 3
         }
       ]
@@ -4474,8 +4533,8 @@
         },
         {
           "type": "paragraph",
-          "html": "3F：出境審查後靠左，在 KIX CURRENCY EXCHANGE 旁；橘色為櫃台，深藍色為退款終端。",
-          "text": "3F：出境審查後靠左，在 KIX CURRENCY EXCHANGE 旁；橘色為櫃台，深藍色為退款終端。"
+          "html": "3F：出境審查後靠左，在 KIX CURRENCY EXCHANGE 旁。橘色領現櫃台、深藍色終端；第一航廈現列 07:00–24:00，設有人櫃台，以現場為準。",
+          "text": "3F：出境審查後靠左，在 KIX CURRENCY EXCHANGE 旁。橘色領現櫃台、深藍色終端；第一航廈現列 07:00–24:00，設有人櫃台，以現場為準。"
         },
         {
           "type": "paragraph",
@@ -4484,8 +4543,13 @@
         },
         {
           "type": "paragraph",
-          "html": "<a href=\"https://prtimes.jp/main/html/rd/p/000000422.000045236.html\" target=\"_blank\" rel=\"noopener noreferrer\">機場公告與原圖</a>　<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund.htm\" target=\"_blank\" rel=\"noopener noreferrer\">日本海關</a>　<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund/vjw.html\" target=\"_blank\" rel=\"noopener noreferrer\">VJW 專用 Wi-Fi</a>　<a href=\"https://www.cashjapan.com/get-your-refund/\" target=\"_blank\" rel=\"noopener noreferrer\">Cash Japan 地點／時間</a>",
-          "text": "機場公告與原圖　日本海關　VJW 專用 Wi-Fi　Cash Japan 地點／時間"
+          "html": "位置圖：關西機場營運公司 2026/10/19 公告，2026/12/22 重核；現場指標優先。",
+          "text": "位置圖：關西機場營運公司 2026/10/19 公告，2026/12/22 重核；現場指標優先。"
+        },
+        {
+          "type": "paragraph",
+          "html": "<a href=\"https://prtimes.jp/main/html/rd/p/000000422.000045236.html\" target=\"_blank\" rel=\"noopener noreferrer\">機場原圖</a>　<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund.htm\" target=\"_blank\" rel=\"noopener noreferrer\">海關新制</a>　<a href=\"https://www.customs.go.jp/kaigairyoko/taxrefund/vjw.html\" target=\"_blank\" rel=\"noopener noreferrer\">VJW Wi-Fi</a>　<a href=\"https://www.cashjapan.com/get-your-refund/\" target=\"_blank\" rel=\"noopener noreferrer\">領現地點／時間</a>",
+          "text": "機場原圖　海關新制　VJW Wi-Fi　領現地點／時間"
         }
       ]
     },
@@ -4829,8 +4893,8 @@
         },
         {
           "type": "paragraph",
-          "html": "主辦現行最後入場為 21:30；本團仍以 19:30 入場、21:00 前完成入場為保守規劃，不壓截止。雨天照常，惡劣天候可能停辦；購票前看公告／退改條款，一般天守閣票或白天庭園票不是燈會票。",
-          "text": "主辦現行最後入場為 21:30；本團仍以 19:30 入場、21:00 前完成入場為保守規劃，不壓截止。雨天照常，惡劣天候可能停辦；購票前看公告／退改條款，一般天守閣票或白天庭園票不是燈會票。"
+          "html": "主辦現列最後入場 21:15，部分官方通路仍列 21:00；21:30 是點燈結束，不能當入場截止。本團仍規劃 19:30 入場，保守以 21:00 前完成入場為限。惡劣天候可能停辦；看當日公告／票面與退改條款，白天票不等於燈會票。",
+          "text": "主辦現列最後入場 21:15，部分官方通路仍列 21:00；21:30 是點燈結束，不能當入場截止。本團仍規劃 19:30 入場，保守以 21:00 前完成入場為限。惡劣天候可能停辦；看當日公告／票面與退改條款，白天票不等於燈會票。"
         },
         {
           "type": "paragraph",
@@ -5012,7 +5076,7 @@
             ],
             [
               "<strong>D3<br>2/6（六）<br>初一</strong>",
-              "08:00 線上取券後離店→道頓堀／心齋橋、PARCO／HANDS→梅田 SOUTH 三店。午晚餐店家(選去)。<br>18:40 超市回報、18:55 飯店 9F 集合、21:50 回房；御旅社恢復授與才選去。",
+              "08:00 離店（取券視當日）→道頓堀／心齋橋、PARCO／HANDS→梅田 SOUTH 三店。午晚餐店家(選去)。<br>18:40 超市回報、18:55 飯店 9F 集合、21:50 回房；御旅社恢復授與才選去。",
               "薄長袖＋可脫中層＋外套、長褲；怕熱不穿厚發熱衣。<br>入館脫外套，仍熱再脫中層；晚間戶外穿回。"
             ],
             [
@@ -5021,7 +5085,7 @@
               "乾淨內搭＋可脫中層＋外套、長褲。<br>列車、機場與機上依體感脫層；外套隨手可取。"
             ]
           ],
-          "text": "日期 | 精簡行程與關鍵時間 | 當日建議穿搭\nD1\n2/4（四）\n小年夜 | 07:30 出發住家→桃園第一航廈；13:10 前報到。\nAK176 15:40–19:30→關西機場(KIX)；HARUKA→梅田飯店。便利商店宵夜後休息。 | 薄長袖＋開襟中層＋防風保暖外套、長褲。\n機上熱就脫外套／中層，出航廈前穿回。\nD2\n2/5（五）\n除夕 | 08:00 飯店→伏見稻荷→清水寺／東山→梅田大阪燒；空中庭園(選去)／附近採買。\n京阪一日券＋ICOCA；上山可分搭 2 台計程車。 | 薄內搭（排汗／發熱擇一）＋中層＋外套、長褲；備圍巾手套。\n車內與餐廳脫外套，上坡散熱。\nD3\n2/6（六）\n初一 | 08:00 線上取券後離店→道頓堀／心齋橋、PARCO／HANDS→梅田 SOUTH 三店。午晚餐店家(選去)。\n18:40 超市回報、18:55 飯店 9F 集合、21:50 回房；御旅社恢復授與才選去。 | 薄長袖＋可脫中層＋外套、長褲；怕熱不穿厚發熱衣。\n入館脫外套，仍熱再脫中層；晚間戶外穿回。\nD4\n2/7（日）\n初二 | 07:35 退房寄物；08:00 大阪城；11:00 梅田午餐。15:03 HARUKA 目標（最晚 15:33）→關西機場(KIX)。\n託運前辦退稅持出確認；18:25 前櫃檯報到。AK177 20:55–23:15。 | 乾淨內搭＋可脫中層＋外套、長褲。\n列車、機場與機上依體感脫層；外套隨手可取。",
+          "text": "日期 | 精簡行程與關鍵時間 | 當日建議穿搭\nD1\n2/4（四）\n小年夜 | 07:30 出發住家→桃園第一航廈；13:10 前報到。\nAK176 15:40–19:30→關西機場(KIX)；HARUKA→梅田飯店。便利商店宵夜後休息。 | 薄長袖＋開襟中層＋防風保暖外套、長褲。\n機上熱就脫外套／中層，出航廈前穿回。\nD2\n2/5（五）\n除夕 | 08:00 飯店→伏見稻荷→清水寺／東山→梅田大阪燒；空中庭園(選去)／附近採買。\n京阪一日券＋ICOCA；上山可分搭 2 台計程車。 | 薄內搭（排汗／發熱擇一）＋中層＋外套、長褲；備圍巾手套。\n車內與餐廳脫外套，上坡散熱。\nD3\n2/6（六）\n初一 | 08:00 離店（取券視當日）→道頓堀／心齋橋、PARCO／HANDS→梅田 SOUTH 三店。午晚餐店家(選去)。\n18:40 超市回報、18:55 飯店 9F 集合、21:50 回房；御旅社恢復授與才選去。 | 薄長袖＋可脫中層＋外套、長褲；怕熱不穿厚發熱衣。\n入館脫外套，仍熱再脫中層；晚間戶外穿回。\nD4\n2/7（日）\n初二 | 07:35 退房寄物；08:00 大阪城；11:00 梅田午餐。15:03 HARUKA 目標（最晚 15:33）→關西機場(KIX)。\n託運前辦退稅持出確認；18:25 前櫃檯報到。AK177 20:55–23:15。 | 乾淨內搭＋可脫中層＋外套、長褲。\n列車、機場與機上依體感脫層；外套隨手可取。",
           "columnCount": 3
         },
         {

@@ -9,12 +9,15 @@ const groupMeta = {
   before:{label:'出發前',eyebrow:'BEFORE YOU GO',title:'準備好，再輕鬆出發。',description:'行前提醒、票券、入境、預算與第一次去日本的實用操作。',tags:['飯店早餐固定','每人一張實體 ICOCA','訂位資料離線備份']},
   day1:{label:'第一天',eyebrow:'DAY 01 · 02.04 THU',title:'抵達大阪，今晚早點休息。',description:'住家出發、桃園報到、關西機場入境與 HARUKA。入住後只買便利商店宵夜。',tags:['小年夜','07:30 出發','AK176 15:40–19:30'],photo:'city'},
   day2:{label:'第二天',eyebrow:'DAY 02 · 02.05 FRI',title:'在京都，把腳步放慢。',description:'伏見稻荷、清水寺與東山散步；晚上回梅田，一起吃大阪燒。',tags:['除夕','08:00 離店','京阪京都、大阪一日券'],photo:'inari'},
-  day3:{label:'第三天',eyebrow:'DAY 03 · 02.06 SAT',title:'購物日，各逛各的也很好。',description:'早上道頓堀與心齋橋，下午梅田三店。正餐選去，累了就分流，不為排隊延誤集合。',tags:['初一','08:00 線上取券','18:55 飯店 9F 集合'],photo:'city'},
+  day3:{label:'第三天',eyebrow:'DAY 03 · 02.06 SAT',title:'購物日，各逛各的也很好。',description:'早上道頓堀與心齋橋，下午梅田購物；三店入店依當日券況。正餐選去，累了就分流，不為排隊延誤集合。',tags:['初一','08:00 離店・需券再領','18:55 飯店 9F 集合'],photo:'city'},
   day4:{label:'第四天',eyebrow:'DAY 04 · 02.07 SUN',title:'先逛大阪城，從容去機場。',description:'11:00 開始午餐；回程首選 HARUKA，為退稅持出確認、報到與出境留好時間。',tags:['初二','08:00 離店','AK177 20:55–23:15'],photo:'castle'},
   quick:{label:'行程・穿搭速查',eyebrow:'YOUR POCKET GUIDE',title:'四天行程，衣物也一起看。',description:'每天去哪、怎麼穿，放在同一張速查表。下方件數只計另外放進行李，不重複算身上穿的。',tags:['每日行程','室內暖氣可脫層','每人行李件數']},
   extra:{label:'備用行程',eyebrow:'PLAN B, NO PRESSURE',title:'留一點，可以改變的空間。',description:'臨空城是 D4 的整套替代方案；大阪城夜景是 D3 的自願支線，不與原行程硬疊加。',tags:['整套替換，不重複加總','夜景自願參加','天候差就取消']}
 };
 let handbook = null, photos = [], places = [], routeMaps = [], currentPage = 'home', searchItems = [], mapsFilter = 'all';
+const handbookVersion = () => escapeText(handbook?.sourceVersion || 'V33');
+const handbookDate = value => /^\d{4}-\d{2}-\d{2}$/.test(String(value || '')) ? escapeText(String(value).replaceAll('-','/')) : '尚待核對';
+function sourceStatusHTML(){return `來源：${handbookVersion()} 手冊，資料核對至 ${handbookDate(handbook?.verifiedAt)}。網站整理於 ${handbookDate(handbook?.convertedAt)}。<br>2027 指定日班表、票價與入場規則，仍以官方及現場公告為準。`;}
 const app = $('#app');
 const route = () => {const [page='home', section=''] = location.hash.replace(/^#\/?/,'').split('/');return {page,section};};
 const sectionLink = s => `#/${s.group}/${s.id}`;
@@ -29,18 +32,19 @@ function home() {
   const cards=[
     ['day1','01','2/4・四','抵達關西，梅田入住','07:30 住家出發。HARUKA 到大阪，便利商店宵夜後休息。','搭機日','plane'],
     ['day2','02','2/5・五','京都散步，大阪燒晚餐','伏見稻荷、清水寺。坡道不勉強，空中庭園選去。','京都步行日','train'],
-    ['day3','03','2/6・六','心齋橋與梅田，彈性購物','HANDS 買鞋墊、SOUTH 三店；午晚餐隨大家喜好。','自由分流日','bag'],
+    ['day3','03','2/6・六','心齋橋與梅田，彈性購物','HANDS 買鞋墊、SOUTH 三店視當日券況；午晚餐隨大家喜好。','自由分流日','bag'],
     ['day4','04','2/7・日','大阪城，午餐後回機場','11:00 午餐，HARUKA 首選。託運前先做退稅持出確認。','返程日','plane']
   ];
   app.innerHTML=`<section class="home-intro"><div class="hero-text"><p class="eyebrow">KANSAI, AT OUR OWN PACE.</p><h1>大阪・京都<br><span>我們的四天三夜。</span></h1><p class="hero-copy">五人同行，三晚不換飯店。<br>行程有方向，走法留彈性。第一次出國，也能慢慢來。</p><div class="hero-actions"><a class="button button--primary" href="#/quick">打開隨身速查</a><a class="button button--secondary" href="#/before">先看出發準備</a></div><p class="hero-note">2027.02.04–02.07　大阪・京都自由行</p></div><div class="hero-visual"><img src="${escapeText(photo('castle')?.src || 'assets/hero.svg')}" alt="大阪城與城市景色" width="1280" height="853"><span class="hero-visual-label">OSAKA / KYOTO</span></div></section>
   ${photo('castle')?`<p class="hero-photo-credit">首頁照片：<a href="${escapeText(photo('castle').sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(photo('castle').author)}</a>，<a href="${escapeText(photo('castle').licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(photo('castle').license)}</a>。歷史景觀參考，非 2027 冬季當日照片。</p>`:''}
-  <section class="trip-facts" aria-label="旅行重要資訊"><div><small>同行人數</small><strong>5 位成人</strong><span>含 2 位 50+ 團員</span></div><div><small>住宿基地</small><strong>阪急大阪龍仕柏飯店</strong><span>三晚同飯店，梅田出發</span></div><div><small>每日節奏</small><strong>早餐後 08:00 出門</strong><span>D1 接送 07:30 出發</span></div><div><small>資料版本</small><strong>手冊 V32 網站版</strong><span>核對日 2026/12/7</span></div></section>
+  <section class="trip-facts" aria-label="旅行重要資訊"><div><small>同行人數</small><strong>5 位成人</strong><span>含 2 位 50+ 團員</span></div><div><small>住宿基地</small><strong>阪急大阪龍仕柏飯店</strong><span>三晚同飯店，梅田出發</span></div><div><small>每日節奏</small><strong>早餐後 08:00 出門</strong><span>D1 接送 07:30 出發</span></div><div><small>資料版本</small><strong data-meta-version>手冊 ${handbookVersion()} 網站版</strong><span data-meta-verified>核對日 ${handbookDate(handbook.verifiedAt)}</span></div></section>
   <section class="home-section"><div class="section-heading"><div><p class="eyebrow">FOUR DAYS, ONE GOOD TRIP</p><h2>每天怎麼走</h2></div><a href="#/quick">查看行程與穿搭速查</a></div><div class="day-card-grid">${cards.map(([g,n,date,title,desc,tag,ic])=>`<a class="day-card" href="#/${g}"><div class="day-card-top"><span class="day-number">${n}</span>${icon(ic)}<span class="day-card-date">${date}</span></div><div class="tag-row"><span class="tag">${tag}</span></div><h3>${title}</h3><p>${desc}</p><span class="day-card-time">${groupMeta[g].tags[1]}</span></a>`).join('')}</div></section>
   <section class="home-section"><div class="section-heading"><div><p class="eyebrow">FIND IT FAST</p><h2>出門在外，先找這些</h2></div></div><div class="quick-grid">${[
     ['train','HARUKA 與實體 ICOCA','怎麼買、怎麼進站、班次怎麼看。',shortcut('day1',/HARUKA 怎麼買/)],
-    ['map','D3 取券與購物集合','08:00 申領；館方券與店舖券分清楚。',shortcut('day3',/三店入場/)],
+    ['map','D3 取券與購物集合','08:00 出門；若當日須券再申領，店舖券依個別公告。',shortcut('day3',/三店入場/)],
     ['plane','回程機場與退稅','託運前持出確認，再報到與出境。',shortcut('day4',/抵達關西.*後/)],
     ['map','Google 地圖導航','選地點，從目前位置開啟步行或搭車路線。','#/maps'],
+    ['calendar','QR 憑證怎麼保存','分清入境、購物、車票與飯店寄物的截圖規則。',shortcut('before',/日本入境申報網站/)],
     ['bag','衣服到底帶幾件','身上穿與放行李分開計，不多帶一套。','#/quick']
   ].map(([ic,t,d,url])=>`<a class="quick-link" href="${url}">${icon(ic)}<div><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div></section>
   <aside class="notice home-notice"><strong>最高旅遊原則</strong><p>有人累了、不想跟，可以自己去想去的地方，尤其是第三天。離隊前傳店名、樓層與回報時間，保持網路與定位，平安回飯店。</p></aside>
@@ -134,7 +138,7 @@ function chapter(page, sectionId) {
   if(sectionId) requestAnimationFrame(()=>document.getElementById(sectionId)?.scrollIntoView({block:'start'}));
 }
 function credits(){
-  app.innerHTML=`<section class="chapter-heading"><p class="eyebrow">SOURCES & PRIVACY</p><h1>照片授權與公開版說明</h1><p>網站根據 V32 轉製，保留旅遊操作資訊，私人確認單與公開網站分開保存。</p></section><article class="chapter-content credits-content"><section class="manual-section"><h2>這個網站不會收集什麼</h2><p>不收集護照、訂單、付款卡號或定位，不使用廣告與訪客追蹤。行前清單只存在你的瀏覽器。公開 GitHub Pages 不是私人雲端硬碟，勿把個人憑證提交到儲存庫。</p><h2>照片與插畫</h2><p>手冊內的網友貼文、Google 街景與其他未取得公開重製授權的截圖，沒有重新放上此站；原文參考連結仍在各章。以下風景照片依各自授權使用，插畫與路線圖為本網站繪製。</p><div class="photo-credit-list">${photos.map(p=>`<section class="photo-credit"><img src="${escapeText(p.src||p.remoteUrl||'')}" alt="${escapeText(p.alt)}" loading="lazy" width="600" height="400"><div><h3>${escapeText(p.alt)}</h3><p>作者：${escapeText(p.author)}</p><p><a href="${escapeText(p.sourceUrl)}" target="_blank" rel="noopener noreferrer">原始照片頁</a> · <a href="${escapeText(p.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(p.license)}</a></p><p>${escapeText(p.changes||'依網頁版面等比例顯示；縮圖與裁切以圖片所在區塊為準。')}</p></div></section>`).join('')}</div><h2>資料時效</h2><p>旅遊資料核對日為 2026/12/7，不代表網站整理日重新查證。班次為規劃參考，出發前請用指定日期查官方資訊；匯率 1 日圓＝0.22 台幣僅為原手冊預算估值。</p><p>本網站非飯店、航空公司、鐵路或退款業者官方網站。</p></section></article>`;
+  app.innerHTML=`<section class="chapter-heading"><p class="eyebrow">SOURCES & PRIVACY</p><h1>照片授權與公開版說明</h1><p>網站根據 ${handbookVersion()} 轉製，保留旅遊操作資訊，私人確認單與公開網站分開保存。</p></section><article class="chapter-content credits-content"><section class="manual-section"><h2>這個網站不會收集什麼</h2><p>不收集護照、訂單、付款卡號或定位，不使用廣告與訪客追蹤。行前清單只存在你的瀏覽器。公開 GitHub Pages 不是私人雲端硬碟，勿把個人憑證提交到儲存庫。</p><h2>照片與插畫</h2><p>手冊內的網友貼文、Google 街景與其他未取得公開重製授權的截圖，沒有重新放上此站；原文參考連結仍在各章。以下風景照片依各自授權使用，插畫與路線圖為本網站繪製。</p><div class="photo-credit-list">${photos.map(p=>`<section class="photo-credit"><img src="${escapeText(p.src||p.remoteUrl||'')}" alt="${escapeText(p.alt)}" loading="lazy" width="600" height="400"><div><h3>${escapeText(p.alt)}</h3><p>作者：${escapeText(p.author)}</p><p><a href="${escapeText(p.sourceUrl)}" target="_blank" rel="noopener noreferrer">原始照片頁</a> · <a href="${escapeText(p.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(p.license)}</a></p><p>${escapeText(p.changes||'依網頁版面等比例顯示；縮圖與裁切以圖片所在區塊為準。')}</p></div></section>`).join('')}</div><h2>資料時效</h2><p>旅遊資料核對日為 ${handbookDate(handbook.verifiedAt)}，網站整理日為 ${handbookDate(handbook.convertedAt)}；各段仍以其官方來源與當日公告為準。班次為規劃參考，出發前請用指定日期查官方資訊；匯率 1 日圓＝0.22 台幣僅為原手冊預算估值。</p><p>本網站非飯店、航空公司、鐵路或退款業者官方網站。</p></section></article>`;
 }
 function render(){
   if(!handbook)return;const r=route();currentPage=(r.page==='home'||r.page==='credits'||r.page==='maps'||groupMeta[r.page])?r.page:'home';
@@ -172,6 +176,7 @@ window.addEventListener('scroll',()=>{$('.back-to-top').hidden=window.scrollY<60
 async function init(){
   try{
     const response=await fetch('assets/data/handbook.json');if(!response.ok)throw new Error('手冊檔案讀取失敗');handbook=await response.json();
+    const sourceStatus=$('.source-status');if(sourceStatus)sourceStatus.innerHTML=sourceStatusHTML();
     try{const p=await fetch('assets/data/photo-credits.json');if(p.ok){const data=await p.json();photos=Array.isArray(data)?data:(data.photos||[]);}}catch{}
     try{const p=await fetch('assets/data/places.json');if(p.ok)places=await p.json();}catch{}
     try{const p=await fetch('assets/data/route-maps.json');if(p.ok)routeMaps=await p.json();}catch{}
