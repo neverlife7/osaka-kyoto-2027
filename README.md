@@ -31,7 +31,7 @@ GitHub 儲存庫根目錄是可直接發布的靜態成品，不需要安裝 npm
 - 網頁版面：`index.html`、`styles.css`、`layout.css`。
 - 網頁互動：`app.js`；離線快取：`sw.js`。
 - 照片署名：`assets/data/photo-credits.json`。
-- 導航地點：`assets/data/places.json`；分店／入口需寫清楚，勿加入住家等私人位置。
+- 導航地點：`assets/data/places.json`；分店／入口需寫清楚，勿加入私人位置。
 - 路線圖與標記：`assets/data/route-maps.json`、`assets/maps/`；標記需與手冊章節及導航地點一併核對。
 - `complete.html` 為不使用 JavaScript 的完整文字備案。
 
@@ -49,7 +49,7 @@ Word 存檔不會自動改動網站。建議先另存新版本，再於原聊天
 
 ## 公開版隱私與授權
 
-**GitHub Pages 是公開網站。** 已移除團員姓名、住家資訊、訂單、房間訂位及個別付款明細；原始 Word、PDF、付款截圖與私人確認單不可提交。`noindex` 與 `robots.txt` 只減少搜尋收錄，不是密碼保護。
+**GitHub Pages 是公開網站。** 已移除團員個資、私人安排、訂單及個別付款明細；原始 Word、PDF、付款截圖與私人確認單不可提交。`noindex` 與 `robots.txt` 只減少搜尋收錄，不是密碼保護。
 
 網友貼文、Google 街景與其他未確認公開重製授權的截圖，沒有重新上傳，保留參考連結。風景照片依 Wikimedia Commons 的 **CC BY-SA 4.0** 授權使用，作者、來源、變更與授權連結見網站授權頁及 `photo-credits.json`。照片是歷史實景，不代表 2027 冬季當日天氣。
 

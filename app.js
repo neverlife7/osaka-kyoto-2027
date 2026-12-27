@@ -7,7 +7,7 @@ function icon(name) { return `<svg viewBox="0 0 24 24" width="22" height="22" fi
 document.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
 const groupMeta = {
   before:{label:'出發前',eyebrow:'BEFORE YOU GO',title:'準備好，再輕鬆出發。',description:'行前提醒、票券、入境、預算與第一次去日本的實用操作。',tags:['飯店早餐固定','每人一張實體 ICOCA','訂位資料離線備份']},
-  day1:{label:'第一天',eyebrow:'DAY 01 · 02.04 THU',title:'抵達大阪，今晚早點休息。',description:'住家出發、桃園報到、關西機場入境與 HARUKA。入住後只買便利商店宵夜。',tags:['小年夜','07:30 出發','AK176 15:40–19:30'],photo:'city'},
+  day1:{label:'第一天',eyebrow:'DAY 01 · 02.04 THU',title:'抵達大阪，今晚早點休息。',description:'桃園機場報到、關西機場入境與 HARUKA。入住後只買便利商店宵夜。',tags:['小年夜','桃園第一航廈','AK176 15:40–19:30'],photo:'city'},
   day2:{label:'第二天',eyebrow:'DAY 02 · 02.05 FRI',title:'在京都，把腳步放慢。',description:'伏見稻荷、清水寺與東山散步；晚上回梅田，一起吃大阪燒。',tags:['除夕','08:00 離店','京阪京都、大阪一日券'],photo:'inari'},
   day3:{label:'第三天',eyebrow:'DAY 03 · 02.06 SAT',title:'購物日，各逛各的也很好。',description:'早上道頓堀與心齋橋，下午梅田購物；三店入店依當日券況。正餐選去，累了就分流，不為排隊延誤集合。',tags:['初一','08:00 離店・需券再領','18:55 飯店 9F 集合'],photo:'city'},
   day4:{label:'第四天',eyebrow:'DAY 04 · 02.07 SUN',title:'先逛大阪城，從容去機場。',description:'11:00 開始午餐；回程首選 HARUKA，為退稅持出確認、報到與出境留好時間。',tags:['初二','08:00 離店','AK177 20:55–23:15'],photo:'castle'},
@@ -30,14 +30,14 @@ function matchSection(group, pattern) {return handbook.sections.find(s => s.grou
 function shortcut(group, pattern) {const s=matchSection(group,pattern);return s ? sectionLink(s) : `#/${group}`;}
 function home() {
   const cards=[
-    ['day1','01','2/4・四','抵達關西，梅田入住','07:30 住家出發。HARUKA 到大阪，便利商店宵夜後休息。','搭機日','plane'],
+    ['day1','01','2/4・四','抵達關西，梅田入住','桃園第一航廈搭機，HARUKA 到大阪，便利商店宵夜後休息。','搭機日','plane'],
     ['day2','02','2/5・五','京都散步，大阪燒晚餐','伏見稻荷、清水寺。坡道不勉強，空中庭園選去。','京都步行日','train'],
     ['day3','03','2/6・六','心齋橋與梅田，彈性購物','HANDS 買鞋墊、SOUTH 三店視當日券況；午晚餐隨大家喜好。','自由分流日','bag'],
     ['day4','04','2/7・日','大阪城，午餐後回機場','11:00 午餐，HARUKA 首選。託運前先做退稅持出確認。','返程日','plane']
   ];
   app.innerHTML=`<section class="home-intro"><div class="hero-text"><p class="eyebrow">KANSAI, AT OUR OWN PACE.</p><h1>大阪・京都<br><span>我們的四天三夜。</span></h1><p class="hero-copy">五人同行，三晚不換飯店。<br>行程有方向，走法留彈性。第一次出國，也能慢慢來。</p><div class="hero-actions"><a class="button button--primary" href="#/quick">打開隨身速查</a><a class="button button--secondary" href="#/before">先看出發準備</a></div><p class="hero-note">2027.02.04–02.07　大阪・京都自由行</p></div><div class="hero-visual"><img src="${escapeText(photo('castle')?.src || 'assets/hero.svg')}" alt="大阪城與城市景色" width="1280" height="853"><span class="hero-visual-label">OSAKA / KYOTO</span></div></section>
   ${photo('castle')?`<p class="hero-photo-credit">首頁照片：<a href="${escapeText(photo('castle').sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(photo('castle').author)}</a>，<a href="${escapeText(photo('castle').licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(photo('castle').license)}</a>。歷史景觀參考，非 2027 冬季當日照片。</p>`:''}
-  <section class="trip-facts" aria-label="旅行重要資訊"><div><small>同行人數</small><strong>5 位成人</strong><span>含 2 位 50+ 團員</span></div><div><small>住宿基地</small><strong>阪急大阪龍仕柏飯店</strong><span>三晚同飯店，梅田出發</span></div><div><small>每日節奏</small><strong>早餐後 08:00 出門</strong><span>D1 接送 07:30 出發</span></div><div><small>資料版本</small><strong data-meta-version>手冊 ${handbookVersion()} 網站版</strong><span data-meta-verified>核對日 ${handbookDate(handbook.verifiedAt)}</span></div></section>
+  <section class="trip-facts" aria-label="旅行重要資訊"><div><small>同行人數</small><strong>5 人同行</strong><span>可分組自由活動</span></div><div><small>住宿基地</small><strong>阪急大阪龍仕柏飯店</strong><span>三晚同飯店，梅田出發</span></div><div><small>每日節奏</small><strong>早餐後 08:00 出門</strong><span>第二天至第四天</span></div><div><small>資料版本</small><strong data-meta-version>手冊 ${handbookVersion()} 網站版</strong><span data-meta-verified>核對日 ${handbookDate(handbook.verifiedAt)}</span></div></section>
   <section class="home-section"><div class="section-heading"><div><p class="eyebrow">FOUR DAYS, ONE GOOD TRIP</p><h2>每天怎麼走</h2></div><a href="#/quick">查看行程與穿搭速查</a></div><div class="day-card-grid">${cards.map(([g,n,date,title,desc,tag,ic])=>`<a class="day-card" href="#/${g}"><div class="day-card-top"><span class="day-number">${n}</span>${icon(ic)}<span class="day-card-date">${date}</span></div><div class="tag-row"><span class="tag">${tag}</span></div><h3>${title}</h3><p>${desc}</p><span class="day-card-time">${groupMeta[g].tags[1]}</span></a>`).join('')}</div></section>
   <section class="home-section"><div class="section-heading"><div><p class="eyebrow">FIND IT FAST</p><h2>出門在外，先找這些</h2></div></div><div class="quick-grid">${[
     ['train','HARUKA 購票與劃位','辨認電子票或紙票，查指定席怎麼啟用。',shortcut('day1',/HARUKA 怎麼買/)],
@@ -51,7 +51,7 @@ function home() {
   ].map(([ic,t,d,url])=>`<a class="quick-link" href="${url}">${icon(ic)}<div><h3>${t}</h3><p>${d}</p></div></a>`).join('')}</div></section>
   <aside class="notice home-notice"><strong>最高旅遊原則</strong><p>有人累了、不想跟，可以自己去想去的地方，尤其是第三天。離隊前傳店名、樓層與回報時間，保持網路與定位，平安回飯店。</p></aside>
   <section class="home-section"><div class="section-heading"><div><p class="eyebrow">BEFORE WE LEAVE</p><h2>出發前的小清單</h2></div><a href="#/before">完整行前教學</a></div><div class="checklist" id="prep-checklist"></div><p class="secondary-note">勾選只儲存在這台裝置，不會傳送或同步給其他團員。</p></section>
-  <div class="notice notice--warning"><strong>公開網站不放私人憑證</strong><p>團員姓名、訂單、房間訂位、住家資訊與個別付款明細，請留在私人確認單。此站不提供原始 Word 下載，也不把「隱藏連結」當成密碼保護。</p></div>`;
+  <div class="notice notice--warning"><strong>公開網站不放私人憑證</strong><p>團員資料、訂單與付款明細，請留在私人確認單。此站不提供原始 Word 下載，也不把「隱藏連結」當成密碼保護。</p></div>`;
   const tasks=['檢查護照效期與英文姓名','確認來回航班、20 kg 託運與 7 kg 手提','完成 VJW，保存每人最新 QR','依日期確認 HARUKA 與京阪票券的使用方式','確認 SIM、離線地圖、銀行驗證與網路','衣物依件數裝箱，預留伴手禮空間'];
   let checked={};try{checked=JSON.parse(localStorage.getItem('osaka2027-prep')||'{}');}catch{}
   $('#prep-checklist').innerHTML=tasks.map((t,i)=>`<label class="checklist-item"><input type="checkbox" data-check="${i}" ${checked[i]?'checked':''}><span>${t}</span></label>`).join('');

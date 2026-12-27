@@ -1,6 +1,6 @@
 [
   {"id":"hotel","name":"阪急大阪龍仕柏飯店","query":"Hotel Hankyu RESPIRE OSAKA 大阪市北区大深町1-1","address":"LINKS UMEDA 上方，飯店大廳 9F","mode":"transit","groups":["day1","day2","day3","day4"],"aliases":["阪急大阪龍仕柏飯店","阪急大阪龍仕柏","HOTEL HANKYU RESPIRE OSAKA"],"note":"導航抵達大樓後，請依飯店指標搭電梯至 9F；不是商場任一電梯都直達。"},
-  {"id":"taoyuan-t1","name":"桃園國際機場第一航廈","query":"桃園國際機場第一航廈 出境大廳","address":"第一航廈出境大廳","mode":"driving","groups":["day1"],"aliases":["桃園第一航廈","桃園第一航站","桃園國際機場第一航廈"],"note":"接送已預訂；導航僅供確認航廈，集合與下車點依司機指示。"},
+  {"id":"taoyuan-t1","name":"桃園國際機場第一航廈","query":"桃園國際機場第一航廈 出境大廳","address":"第一航廈出境大廳","mode":"driving","groups":["day1"],"aliases":["桃園第一航廈","桃園第一航站","桃園國際機場第一航廈"],"note":"抵達第一航廈出境大廳後，先查看航班看板，確認 AK176 的報到櫃檯。"},
   {"id":"kansai-t1","name":"關西機場(KIX) 第一航廈","query":"Kansai International Airport Terminal 1 大阪府泉佐野市","address":"第一航廈；報到樓層與櫃台依航班看板","mode":"transit","groups":["day1","day4"],"aliases":["關西機場(KIX)","關西機場（KIX）","關西國際機場"],"note":"回程首選 HARUKA；抵達後依手冊先做退稅持出確認，再託運。勿把導航時間當成報到截止時間。"},
   {"id":"jr-osaka","name":"JR 大阪站","query":"大阪駅 JR 大阪市北区梅田3-1-1","address":"JR 大阪站；HARUKA 使用地下月台","mode":"walking","groups":["day1","day3","day4"],"aliases":["JR 大阪站","JR大阪站"],"note":"不是新大阪站。HARUKA 現行抵達常用地下 24 號月台，往關西機場(KIX)常用 21 號，仍以當日列車看板與指標為準。Google 導航可能只到地面入口，進站後另留步行至地下月台的時間。"},
   {"id":"metro-umeda","name":"大阪地鐵 梅田站 M16","query":"梅田駅 御堂筋線 大阪市北区","address":"Osaka Metro 御堂筋線；與 JR、阪急是不同驗票口","mode":"walking","groups":["day2","day3"],"aliases":["Osaka Metro 梅田站","御堂筋線梅田站"],"note":"找紅色御堂筋線 M 指標；不可直接走進 JR 或阪急驗票口。"},
