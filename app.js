@@ -15,7 +15,7 @@ const groupMeta = {
   extra:{label:'備用行程',eyebrow:'PLAN B, NO PRESSURE',title:'留一點，可以改變的空間。',description:'臨空城是 D4 的整套替代方案；大阪城夜景是 D3 的自願支線，不與原行程硬疊加。',tags:['整套替換，不重複加總','夜景自願參加','天候差就取消']}
 };
 let handbook = null, photos = [], places = [], routeMaps = [], currentPage = 'home', searchItems = [], mapsFilter = 'all';
-const handbookVersion = () => escapeText(handbook?.sourceVersion || 'V34');
+const handbookVersion = () => escapeText(handbook?.sourceVersion || 'V35');
 const handbookDate = value => /^\d{4}-\d{2}-\d{2}$/.test(String(value || '')) ? escapeText(String(value).replaceAll('-','/')) : '尚待核對';
 function sourceStatusHTML(){return `來源：${handbookVersion()} 手冊，資料核對至 ${handbookDate(handbook?.verifiedAt)}。網站整理於 ${handbookDate(handbook?.convertedAt)}。<br>2027 指定日班表、票價與入場規則，仍以官方及現場公告為準。`;}
 const app = $('#app');
