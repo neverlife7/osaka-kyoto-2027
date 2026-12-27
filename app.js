@@ -1,6 +1,7 @@
 /* Static handbook. No trackers, accounts, payment collection, or remote database. */
 'use strict';
 const $ = (selector, root = document) => root.querySelector(selector);
+const PREP_STORAGE_KEY = 'osaka2027-prep-v36';
 const escapeText = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const iconPaths = {search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',print:'<path d="M6 8V3h12v5M6 17H3V9h18v8h-3M6 14h12v7H6z"/>',plane:'<path d="m3 12 7 1 7 8 2-1-4-8 6-8-2-1-8 6-8 1z"/>',train:'<rect x="5" y="3" width="14" height="16" rx="4"/><path d="M5 11h14M9 19l-2 3m8-3 2 3M9 6h6"/><path d="M8 15h1m6 0h1"/>',bag:'<rect x="5" y="7" width="14" height="14" rx="3"/><path d="M9 7V4h6v3M9 12v5m6-5v5"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18"/>',map:'<path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/>'};
 function icon(name) { return `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[name] || iconPaths.map}</svg>`; }
@@ -15,7 +16,7 @@ const groupMeta = {
   extra:{label:'備用行程',eyebrow:'PLAN B, NO PRESSURE',title:'留一點，可以改變的空間。',description:'臨空城是 D4 的整套替代方案；大阪城夜景是 D3 的自願支線，不與原行程硬疊加。',tags:['整套替換，不重複加總','夜景自願參加','天候差就取消']}
 };
 let handbook = null, photos = [], places = [], routeMaps = [], currentPage = 'home', searchItems = [], mapsFilter = 'all';
-const handbookVersion = () => escapeText(handbook?.sourceVersion || 'V35');
+const handbookVersion = () => escapeText(handbook?.sourceVersion || 'V36');
 const handbookDate = value => /^\d{4}-\d{2}-\d{2}$/.test(String(value || '')) ? escapeText(String(value).replaceAll('-','/')) : '尚待核對';
 function sourceStatusHTML(){return `來源：${handbookVersion()} 手冊，資料核對至 ${handbookDate(handbook?.verifiedAt)}。網站整理於 ${handbookDate(handbook?.convertedAt)}。<br>2027 指定日班表、票價與入場規則，仍以官方及現場公告為準。`;}
 const app = $('#app');
@@ -52,8 +53,8 @@ function home() {
   <aside class="notice home-notice"><strong>最高旅遊原則</strong><p>有人累了、不想跟，可以自己去想去的地方，尤其是第三天。離隊前傳店名、樓層與回報時間，保持網路與定位，平安回飯店。</p></aside>
   <section class="home-section"><div class="section-heading"><div><p class="eyebrow">BEFORE WE LEAVE</p><h2>出發前的小清單</h2></div><a href="#/before">完整行前教學</a></div><div class="checklist" id="prep-checklist"></div><p class="secondary-note">勾選只儲存在這台裝置，不會傳送或同步給其他團員。</p></section>
   <div class="notice notice--warning"><strong>公開網站不放私人憑證</strong><p>團員資料、訂單與付款明細，請留在私人確認單。此站不提供原始 Word 下載，也不把「隱藏連結」當成密碼保護。</p></div>`;
-  const tasks=['檢查護照效期與英文姓名','確認來回航班、20 kg 託運與 7 kg 手提','完成 VJW，保存每人最新 QR','依日期確認 HARUKA 與京阪票券的使用方式','確認 SIM、離線地圖、銀行驗證與網路','衣物依件數裝箱，預留伴手禮空間'];
-  let checked={};try{checked=JSON.parse(localStorage.getItem('osaka2027-prep')||'{}');}catch{}
+  const tasks=['檢查護照效期與英文姓名','確認來回航班、20 kg 託運與 7 kg 手提','依飯店規定完成晚到通知，確認預計入住時間','旅平險與不便險依需求投保，保障時間涵蓋實際返家','各自確認日本可用的上網與語音通話方式，保存緊急電話','完成 VJW，保存每人最新 QR','依日期確認 HARUKA 啟用與劃位方式','京阪票券依使用人分單管理，核對各自票券與 QR','檢查退稅商品與退款資料；藥品另查日本及臺灣攜帶規定','衣物依件數裝箱，預留伴手禮空間'];
+  let checked={};try{checked=JSON.parse(localStorage.getItem(PREP_STORAGE_KEY)||'{}');}catch{}
   $('#prep-checklist').innerHTML=tasks.map((t,i)=>`<label class="checklist-item"><input type="checkbox" data-check="${i}" ${checked[i]?'checked':''}><span>${t}</span></label>`).join('');
 }
 function renderTable(b) {
@@ -200,7 +201,7 @@ document.addEventListener('click',event=>{
   }
   const filter=event.target.closest('[data-map-filter]');if(filter){mapsFilter=filter.dataset.mapFilter;document.querySelectorAll('[data-map-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===filter)));mapsCards();}
 });
-document.addEventListener('change',event=>{if(!event.target.matches('[data-check]'))return;let state={};try{state=JSON.parse(localStorage.getItem('osaka2027-prep')||'{}');state[event.target.dataset.check]=event.target.checked;localStorage.setItem('osaka2027-prep',JSON.stringify(state));}catch{}});
+document.addEventListener('change',event=>{if(!event.target.matches('[data-check]'))return;let state={};try{state=JSON.parse(localStorage.getItem(PREP_STORAGE_KEY)||'{}');state[event.target.dataset.check]=event.target.checked;localStorage.setItem(PREP_STORAGE_KEY,JSON.stringify(state));}catch{}});
 $('#handbook-search').addEventListener('input',event=>search(event.target.value));
 document.addEventListener('input',event=>{if(event.target.id==='place-search')mapsCards();});
 $('.search-dialog').addEventListener('click',e=>{if(e.target===$('.search-dialog'))$('.search-dialog').close();});
@@ -209,14 +210,14 @@ window.addEventListener('online',updateConnection);window.addEventListener('offl
 window.addEventListener('scroll',()=>{$('.back-to-top').hidden=window.scrollY<600;},{passive:true});
 async function init(){
   try{
-    const response=await fetch('assets/data/handbook.json');if(!response.ok)throw new Error('手冊檔案讀取失敗');handbook=await response.json();
+    const response=await fetch('assets/data/handbook.json',{cache:'no-store'});if(!response.ok)throw new Error('手冊檔案讀取失敗');handbook=await response.json();
     const sourceStatus=$('.source-status');if(sourceStatus)sourceStatus.innerHTML=sourceStatusHTML();
-    try{const p=await fetch('assets/data/photo-credits.json');if(p.ok){const data=await p.json();photos=Array.isArray(data)?data:(data.photos||[]);}}catch{}
-    try{const p=await fetch('assets/data/places.json');if(p.ok)places=await p.json();}catch{}
-    try{const p=await fetch('assets/data/route-maps.json');if(p.ok)routeMaps=await p.json();}catch{}
+    try{const p=await fetch('assets/data/photo-credits.json',{cache:'no-store'});if(p.ok){const data=await p.json();photos=Array.isArray(data)?data:(data.photos||[]);}}catch{}
+    try{const p=await fetch('assets/data/places.json',{cache:'no-store'});if(p.ok)places=await p.json();}catch{}
+    try{const p=await fetch('assets/data/route-maps.json',{cache:'no-store'});if(p.ok)routeMaps=await p.json();}catch{}
     searchItems=handbook.sections.map(s=>({...s,text:s.blocks.map(b=>b.text||stripHTML(b.html||'')).join(' ')}));
     render();
-    if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
+    if('serviceWorker' in navigator && location.protocol!=='file:')navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(registration=>registration.update()).catch(()=>{});
   }catch(error){app.innerHTML='<div class="empty-state"><h1>暫時無法載入手冊</h1><p>第一次開啟需要網路。請重新整理，或稍後再試。</p><button class="button button--primary" onclick="location.reload()">重新載入</button></div>';console.error(error);}
 }
 init();
