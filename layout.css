@@ -47,6 +47,10 @@
 .manual-section,.route-diagram,.manual-section h3[id] {scroll-margin-top:6px;}
 .route-diagram {margin:25px 0;}
 .route-map-scroll {overflow-x:auto;border:1px solid var(--line);border-radius:12px;}
+@media screen and (max-width:360px){
+  .site-header .brand-title small{display:none;}
+  .site-header .utility-nav{flex-shrink:0;white-space:nowrap;}
+}
 .route-map-scroll img {width:100%;min-width:860px;max-width:none;height:auto;}
 .route-diagram figcaption {font-size:.875rem;color:var(--muted);margin-top:8px;}
 .route-diagram>h3 {font-size:1.125rem;line-height:1.6;margin:20px 0 12px;color:var(--ink);}

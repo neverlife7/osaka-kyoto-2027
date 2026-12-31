@@ -10,13 +10,13 @@ const groupMeta = {
   before:{label:'出發前',eyebrow:'BEFORE YOU GO',title:'準備好，再輕鬆出發。',description:'行前提醒、票券、入境、預算與第一次去日本的實用操作。',tags:['飯店早餐固定','每人一張實體 ICOCA','訂位資料離線備份']},
   day1:{label:'第一天',eyebrow:'DAY 01 · 02.04 THU',title:'抵達大阪，今晚早點休息。',description:'桃園機場報到、關西機場入境與 HARUKA。入住後只買便利商店宵夜。',tags:['小年夜','桃園第一航廈','AK176 15:40–19:30'],photo:'city'},
   day2:{label:'第二天',eyebrow:'DAY 02 · 02.05 FRI',title:'在京都，把腳步放慢。',description:'伏見稻荷、清水寺與東山散步；晚上回梅田，一起吃大阪燒。',tags:['除夕','08:00 離店','京阪京都、大阪一日券'],photo:'inari'},
-  day3:{label:'第三天',eyebrow:'DAY 03 · 02.06 SAT',title:'購物日，各逛各的也很好。',description:'早上道頓堀與心齋橋，下午梅田購物；三店入店依當日券況。正餐選去，累了就分流，不為排隊延誤集合。',tags:['初一','08:00 離店・需券再領','18:55 飯店 9F 集合'],photo:'city'},
+  day3:{label:'第三天',eyebrow:'DAY 03 · 02.06 SAT',title:'購物日，各逛各的也很好。',description:'早上道頓堀與心齋橋，下午梅田購物；三店入店依當日券況。正餐選去，累了就分流，不為排隊延誤集合。',tags:['初一','08:00 離店・需券再領','飯店 9F 櫃檯旁：主線 18:55，夜景組 17:25'],photo:'city'},
   day4:{label:'第四天',eyebrow:'DAY 04 · 02.07 SUN',title:'先逛大阪城，從容去機場。',description:'11:00 開始午餐；回程首選 HARUKA，為退稅持出確認、報到與出境留好時間。',tags:['初二','08:00 離店','AK177 20:55–23:15'],photo:'castle'},
   quick:{label:'行程・穿搭速查',eyebrow:'YOUR POCKET GUIDE',title:'四天行程，衣物也一起看。',description:'每天去哪、怎麼穿，放在同一張速查表。下方件數只計另外放進行李，不重複算身上穿的。',tags:['每日行程','室內暖氣可脫層','每人行李件數']},
   extra:{label:'備用行程',eyebrow:'PLAN B, NO PRESSURE',title:'留一點，可以改變的空間。',description:'臨空城是 D4 的整套替代方案；大阪城夜景是 D3 的自願支線，不與原行程硬疊加。',tags:['整套替換，不重複加總','夜景自願參加','天候差就取消']}
 };
 let handbook = null, photos = [], places = [], routeMaps = [], currentPage = 'home', searchItems = [], mapsFilter = 'all';
-const handbookVersion = () => escapeText(handbook?.sourceVersion || 'V36');
+const handbookVersion = () => escapeText(handbook?.sourceVersion || 'V37');
 const handbookDate = value => /^\d{4}-\d{2}-\d{2}$/.test(String(value || '')) ? escapeText(String(value).replaceAll('-','/')) : '尚待核對';
 function sourceStatusHTML(){return `來源：${handbookVersion()} 手冊，資料核對至 ${handbookDate(handbook?.verifiedAt)}。網站整理於 ${handbookDate(handbook?.convertedAt)}。<br>2027 指定日班表、票價與入場規則，仍以官方及現場公告為準。`;}
 const app = $('#app');
